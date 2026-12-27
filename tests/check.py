@@ -1,6 +1,6 @@
 """Run from repository root with Python, Playwright Chromium and Android SDK."""
 import http.server, os, re, subprocess, sys, tempfile, threading, zipfile, json
-import filecmp
+import filecmp, gzip
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -94,7 +94,7 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
     keys=[]
     for i,src in enumerate([fixture,fixture,*map(Path,sys.argv[1:])]):
         mobile=i%2==1
-        page=browser.new_page(locale="ru-RU",viewport={"width":390 if mobile else 1440,"height":844 if mobile else 960},is_mobile=mobile,has_touch=mobile)
+        page=browser.new_page(locale="ru-RU",color_scheme="light",viewport={"width":390 if mobile else 1440,"height":844 if mobile else 960},is_mobile=mobile,has_touch=mobile)
         requests=[]
         page.on("request",lambda req:requests.append(req.url))
         page.on("requestfailed",lambda req:print(req.url,req.failure))
@@ -106,6 +106,13 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
         initial={u.removeprefix(root) for u in requests}
         assert "lang/ru.js" in initial and not initial-{"","art.svg","pad.svg","style.css","app.js","translations.js","lang/ru.js"},initial
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        light=page.evaluate("getComputedStyle(document.body).backgroundColor")
+        page.emulate_media(color_scheme="dark")
+        dark=page.evaluate("getComputedStyle(document.body).backgroundColor")
+        assert dark!=light and page.evaluate("getComputedStyle(document.documentElement).colorScheme==='dark'")
+        page.emulate_media(color_scheme="light")
+        assert page.evaluate("getComputedStyle(document.body).backgroundColor")==light
+        if mobile:page.emulate_media(color_scheme="dark")
         assert page.title().startswith("kekeke") and page.inner_text("header strong")=="kekeke"
         assert page.get_attribute("#repo","href")=="https://github.com/phys-winner/kekeke"
         assert not page.locator("header a").count() and page.locator("aside a").count()==2
@@ -122,6 +129,12 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
             codes=json.loads(Path("docs/translations.js").read_text(encoding="utf8")[15:])
             locales={code:json.loads(Path("docs/lang",code+".js").read_text(encoding="utf8")[15:]) for code in codes}
             assert len(locales)==76
+            # Reserve 2.5 kB for response headers and a possible second favicon request.
+            def packed(path):
+                return len(gzip.compress(path.read_bytes(),compresslevel=6))
+            shared=sum(packed(Path("docs",name or "index.html")) for name in initial if not name.startswith("lang/"))
+            largest=max(packed(Path("docs/lang",code+".js")) for code in codes)
+            assert shared+largest<=11500,(shared,largest)
             for loc,translation in locales.items():
                 assert translation.keys()==locales["en"].keys() and all(v.strip() for v in translation.values())
                 page.select_option("#lang",loc)
@@ -160,6 +173,10 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
         assert page.get_attribute("#target","readonly") is not None
         check_default(page)
         if i<2:
+            page.emulate_media(color_scheme="light" if mobile else "dark")
+            check_default(page)
+            assert page.inner_text("#filename")==upload.name
+            page.emulate_media(color_scheme="dark" if mobile else "light")
             page.screenshot(path=str(Path(tempfile.gettempdir())/f"kekeke-loaded-{i}.png"),full_page=True)
             before=page.inner_text("#original")
             page.click("#evidence summary")

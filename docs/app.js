@@ -1,17 +1,15 @@
 import locales from './translations.js'
 
-let engine,openAPK,valid,names,groups,dates,lists
+let engine,openAPK,valid,groups,lists,catalog
 function prepare(){
   return engine??=Promise.all([
-    import('./apk.js'),import('./binary.js'),import('./names.js'),
-    import('./profiles.js'),import('./dates.js')
-  ]).then(([apk,binary,n,g,d])=>{
+    import('./apk.js'),import('./binary.js'),import('./profiles.js'),import('./catalog.js')
+  ]).then(([apk,binary,g,c])=>{
     openAPK=apk.openAPK
     valid=binary.valid
-    names=n.default
     groups=g.default
-    dates=d.default
-    lists={quick:popular,...groups,bench:[...new Set([...groups.evaluation,...groups.arvr])]}
+    lists=c.lists
+    catalog=c.bindCatalog({category,profile,target,defaultProfile,remembered:el('remembered')})
   })
 }
 
@@ -21,12 +19,6 @@ const drop=el('drop'),file=el('file'),build=el('build'),save=el('save')
 const status=el('status'),progress=document.querySelector('progress')
 let apk,busy=false,url,source,t,state='',statusKey='',error=false,resultSize
 const defaultProfile={category:'bench',target:'com.antutu.ABenchMark'}
-const popular=['com.mobile.legends','com.tencent.ig','com.activision.callofduty.shooter','com.kiloo.subwaysurf','com.miHoYo.GenshinImpact']
-
-const sections={
-  games:['game','game2','pubg','yuanshen'],
-  power:['power_app_cfg','SUPER CORE','list60_game','list60','game_app_category_emotion','game_app_category_night','packageForNativeThread']
-}
 function match(code){
   try{
     const locale=new Intl.Locale(code)
@@ -86,18 +78,6 @@ function message(key,isError=false){
   if(key==='invalid')status.textContent+=' (A–Z, a–z, 0–9, _ · ≤ 255)'
   status.classList.toggle('error',error)
 }
-function order(a,b){
-  const first=dates[a]?.date||'9999', second=dates[b]?.date||'9999'
-  return first.localeCompare(second)||(names[a]||a).localeCompare(names[b]||b,'en')
-}
-function profiles(){
-  profile.replaceChildren()
-  for(const name of [...(lists[category.value]||[])].sort(order)){
-    profile.add(new Option(names[name]||name,name))
-  }
-  el('apps').hidden=category.value==='custom'
-  target.readOnly=category.value!=='custom'
-}
 let revision=0
 async function language(){
   const token=++revision
@@ -126,24 +106,7 @@ async function language(){
   el('after').textContent=after
   renderFile()
   message(statusKey,error)
-  if(lists)categories()
-}
-function categories(){
-  const current=category.value||defaultProfile.category
-  category.replaceChildren(new Option(t.quick,'quick'),new Option(t.custom,'custom'))
-  for(const [section,items] of Object.entries(sections)){
-    const group=document.createElement('optgroup')
-    group.label=t[section]
-    for(const key of items){
-      const label=key.replace('game_app_category_','Display · ').replace(/^list/,'SmartFPS · list')
-      group.append(new Option((section==='power'?'':t[section]+' · ')+label+' ('+lists[key].length+')',key))
-    }
-    category.append(group)
-    if(section==='games')category.add(new Option(t.bench+' ('+lists.bench.length+')','bench'))
-  }
-  category.value=current
-  profiles()
-  profile.value=lists[current]?.includes(target.value)?target.value:''
+  if(lists)catalog.categories(t)
 }
 lang.onchange=()=>{
   language().then(()=>{
@@ -159,27 +122,6 @@ function problem(){
   if(!valid(target.value))return 'invalid'
   if(apk?.original===target.value)return 'same'
   return ''
-}
-const historyKey=original=>'kekeke.last.'+original
-function restore(original){
-  try{
-    const saved=JSON.parse(localStorage.getItem(historyKey(original)))
-    if(!saved || typeof saved.target!=='string' || typeof saved.category!=='string' ||
-       !valid(saved.target) || original===saved.target)return
-    const key=saved.category
-    if(key!=='custom' && (!Object.hasOwn(lists,key) || !lists[key].includes(saved.target)))return
-    if(!Array.from(category.options).some(option=>option.value===key))return
-    category.value=key
-    profiles()
-    if(key!=='custom')profile.value=saved.target
-    target.value=saved.target
-    el('remembered').hidden=false
-  }catch{} // Storage may be disabled or contain a stale record.
-}
-function remember(original,name,selection){
-  try{
-    localStorage.setItem(historyKey(original),JSON.stringify({target:name,category:selection}))
-  }catch{} // A denied write must not interrupt a download.
 }
 function refresh(){
   if(url)URL.revokeObjectURL(url)
@@ -197,7 +139,7 @@ function refresh(){
   message(issue,!!issue)
   lock(false)
 }
-category.onchange=()=>{profiles();profile.onchange()}
+category.onchange=()=>{catalog.profiles();profile.onchange()}
 profile.onchange=()=>{
   el('remembered').hidden=true
   target.value=profile.value
@@ -221,13 +163,13 @@ async function select(f){
   renderFile()
   try{
     await prepare()
-    categories()
+    catalog.categories(t)
     category.value=defaultProfile.category
-    profiles()
+    catalog.profiles()
     target.value=defaultProfile.target
     profile.value=target.value
     apk=await openAPK(f)
-    restore(apk.original)
+    catalog.restore(apk.original)
     state=''
     refresh()
   }catch(e){
@@ -267,7 +209,7 @@ build.onclick=async()=>{
     save.hidden=false
     build.hidden=true
     resultSize=out.size
-    remember(apk.original,target.value,category.value)
+    catalog.remember(apk.original,target.value,category.value)
     message('ready')
     save.focus()
   }catch{stage='';message('fail',true)}
