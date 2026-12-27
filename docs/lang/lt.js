@@ -49,5 +49,6 @@ export default {
   "official": "Oficiali informacija apie procesorių greitį ir žaidimo režimus.",
   "catalog": "Įrenginyje išvardytos programos pagal paketo pavadinimą.",
   "observation": "Portų autorius pastebėjo, kad kai kuriuose įrenginiuose su HyperOS žaidimai gali veikti lėčiau nei įrenginiuose su panašiais CPU ir GPU bei kita programine aparatine įranga. Kartais padeda paketo pavadinimo keitimas.",
-  "remembered": "Įrašytas ankstesnės versijos pavadinimas"
+  "remembered": "Įrašytas ankstesnės versijos pavadinimas",
+  "sourceCode": "Pirminis kodas"
 }

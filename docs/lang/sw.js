@@ -49,5 +49,6 @@ export default {
   "official": "Habari rasmi kuhusu kasi ya processor na modes mchezo.",
   "catalog": "Firmware huorodhesha programu kwa jina la pakiti.",
   "observation": "Msanidi aliyebadilisha michezo ameona kuwa katika baadhi ya vifaa vya HyperOS michezo inaweza kuwa polepole kuliko kwenye vifaa vyenye CPU na GPU zinazolingana lakini programu dhibiti tofauti. Kubadilisha jina la kifurushi wakati mwingine husaidia.",
-  "remembered": "Jina la toleo lililopita limejazwa"
+  "remembered": "Jina la toleo lililopita limejazwa",
+  "sourceCode": "Msimbo chanzo"
 }

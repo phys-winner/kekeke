@@ -49,5 +49,6 @@ export default {
   "official": "Informații oficiale privind viteza procesorului și modurile de joc.",
   "catalog": "Firmware-ul listează aplicațiile după numele pachetului.",
   "observation": "Autorul portărilor a observat că jocurile pot rula mai lent pe unele dispozitive cu HyperOS decât pe dispozitive cu CPU și GPU similare și alt firmware. Uneori ajută schimbarea numelui pachetului.",
-  "remembered": "S-a completat numele din versiunea anterioară"
+  "remembered": "S-a completat numele din versiunea anterioară",
+  "sourceCode": "Cod sursă"
 }

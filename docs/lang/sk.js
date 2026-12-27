@@ -49,5 +49,6 @@ export default {
   "official": "Oficiálne informácie o rýchlosti procesora a režimoch hry.",
   "catalog": "Firmware uvádza aplikácie podľa názvu balíka.",
   "observation": "Autor portov si všimol, že na niektorých zariadeniach s HyperOS môžu hry bežať pomalšie ako na zariadeniach s porovnateľným CPU a GPU a iným firmvérom. Niekedy pomôže zmena názvu balíka.",
-  "remembered": "Doplnil sa názov z predchádzajúceho zostavenia"
+  "remembered": "Doplnil sa názov z predchádzajúceho zostavenia",
+  "sourceCode": "Zdrojový kód"
 }

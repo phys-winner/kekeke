@@ -49,5 +49,6 @@ export default {
   "official": "Prozesadorearen abiadurari eta joko-eremuei buruzko informazio ofiziala.",
   "catalog": "Firmwareak aplikazioak pakete izenaren arabera zerrendatzen ditu.",
   "observation": "Egokitzapenen egileak ikusi du HyperOS duten gailu batzuetan jokoak motelago ibil daitezkeela antzeko CPU eta GPU eta beste firmware bat duten gailuetan baino. Batzuetan paketearen izena aldatzeak laguntzen du.",
-  "remembered": "Aurreko konpilazioko izena berreskuratu da"
+  "remembered": "Aurreko konpilazioko izena berreskuratu da",
+  "sourceCode": "Iturburu-kodea"
 }

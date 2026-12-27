@@ -49,5 +49,6 @@ export default {
   "official": "Oficiální informace o rychlosti procesoru a režimech hry.",
   "catalog": "Firmware uvádí aplikace podle názvu balíčku.",
   "observation": "Autor portů si všiml, že na některých zařízeních s HyperOS mohou hry běžet pomaleji než na zařízeních se srovnatelným CPU a GPU a jiným firmwarem. Někdy pomůže změna názvu balíčku.",
-  "remembered": "Doplněn název z předchozího sestavení"
+  "remembered": "Doplněn název z předchozího sestavení",
+  "sourceCode": "Zdrojový kód"
 }

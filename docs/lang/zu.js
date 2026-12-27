@@ -49,5 +49,6 @@ export default {
   "official": "Ulwazi olusemthethweni ngesivinini seprosesa nemodi yomdlalo.",
   "catalog": "I-firmware ibhala izinhlelo zokusebenza ngegama lephakethe.",
   "observation": "Umthuthukisi wemidlalo eguquliwe uqaphele ukuthi kwamanye amadivayisi e-HyperOS imidlalo ingase ihambe kancane kunakwamanye ane-CPU ne-GPU efanayo kodwa ane-firmware ehlukile. Ngezinye izikhathi ukushintsha igama lephakheji kuyasiza.",
-  "remembered": "Kufakwe igama lenguqulo edlule"
+  "remembered": "Kufakwe igama lenguqulo edlule",
+  "sourceCode": "Ikhodi yomthombo"
 }

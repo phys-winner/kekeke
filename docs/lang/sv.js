@@ -49,5 +49,6 @@ export default {
   "official": "Officiell information om processorhastighet och spelläge.",
   "catalog": "Firmware listar applikationer efter paketnamn.",
   "observation": "Utvecklaren bakom portningarna har märkt att spel kan gå långsammare på vissa HyperOS-enheter än på enheter med jämförbar CPU och GPU men annan fast programvara. Ibland hjälper det att ändra paketnamnet.",
-  "remembered": "Namnet från föregående version har fyllts i"
+  "remembered": "Namnet från föregående version har fyllts i",
+  "sourceCode": "Källkod"
 }

@@ -49,5 +49,6 @@ export default {
   "official": "Virallinen tieto prosessorin nopeudesta ja pelimatikoista.",
   "catalog": "Firmware lueteltaa sovellukset paketinimellä.",
   "observation": "Pelien siirroista vastannut kehittäjä on huomannut, että joillakin HyperOS-laitteilla pelit voivat toimia hitaammin kuin laitteilla, joissa on vastaava suoritin ja grafiikkasuoritin mutta eri laiteohjelmisto. Paketin nimen vaihtaminen auttaa joskus.",
-  "remembered": "Edellisen koontiversion nimi palautettu"
+  "remembered": "Edellisen koontiversion nimi palautettu",
+  "sourceCode": "Lähdekoodi"
 }

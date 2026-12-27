@@ -49,5 +49,6 @@ export default {
   "official": "Informasi resmi tentang kecepatan prosesor dan mode permainan.",
   "catalog": "Firmware mencantumkan aplikasi berdasarkan nama paket.",
   "observation": "Pengembang port mengamati bahwa di beberapa perangkat HyperOS, gim bisa berjalan lebih lambat daripada di perangkat dengan CPU dan GPU sebanding yang memakai firmware lain. Mengubah nama paket terkadang membantu.",
-  "remembered": "Nama dari build sebelumnya telah diisi"
+  "remembered": "Nama dari build sebelumnya telah diisi",
+  "sourceCode": "Kode sumber"
 }

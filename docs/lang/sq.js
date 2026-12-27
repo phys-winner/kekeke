@@ -49,5 +49,6 @@ export default {
   "official": "Informacione zyrtare për shpejtësinë e procesorit dhe mënyrat e lojës.",
   "catalog": "Firmware renditet aplikacionet sipas emrit të paketës.",
   "observation": "Autori i përshtatjeve ka vënë re se lojërat në disa pajisje me HyperOS mund të punojnë më ngadalë se në pajisje me CPU dhe GPU të ngjashme, por me firmuer tjetër. Ndonjëherë ndihmon ndryshimi i emrit të paketës.",
-  "remembered": "U vendos emri nga versioni i mëparshëm"
+  "remembered": "U vendos emri nga versioni i mëparshëm",
+  "sourceCode": "Kodi burimor"
 }

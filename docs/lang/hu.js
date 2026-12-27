@@ -49,5 +49,6 @@ export default {
   "official": "Hivatalos információ a processzor sebességéről és a játékmódokról.",
   "catalog": "A firmware a csomagnév szerint felsorolja az alkalmazásokat.",
   "observation": "A portok készítője szerint egyes HyperOS-eszközökön lassabban futhatnak a játékok, mint hasonló CPU-val és GPU-val, de más firmware-rel működő eszközökön. Néha segít a csomagnév módosítása.",
-  "remembered": "Az előző összeállítás neve betöltve"
+  "remembered": "Az előző összeállítás neve betöltve",
+  "sourceCode": "Forráskód"
 }

@@ -49,5 +49,6 @@ export default {
   "official": "Oficjalne informacje na temat prędkości procesora i trybów gry.",
   "catalog": "Firmware wykazuje aplikacje według nazwy pakietu.",
   "observation": "Autor portów zauważył, że na niektórych urządzeniach z HyperOS gry mogą działać wolniej niż na urządzeniach z porównywalnymi CPU i GPU oraz innym oprogramowaniem układowym. Czasem pomaga zmiana nazwy pakietu.",
-  "remembered": "Wstawiono nazwę z poprzedniej kompilacji"
+  "remembered": "Wstawiono nazwę z poprzedniej kompilacji",
+  "sourceCode": "Kod źródłowy"
 }

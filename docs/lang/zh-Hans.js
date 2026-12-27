@@ -49,5 +49,6 @@ export default {
   "official": "关于处理器速度和游戏模式的官方信息",
   "catalog": "固件按包名列出应用程序.",
   "observation": "据移植作者观察，在部分 HyperOS 设备上，游戏可能比使用其他固件且 CPU 和 GPU 性能相近的设备运行得更慢。有时更改包名会有所帮助。",
-  "remembered": "已填入上次构建的包名"
+  "remembered": "已填入上次构建的包名",
+  "sourceCode": "源代码"
 }

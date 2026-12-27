@@ -49,5 +49,6 @@ export default {
   "official": "Opisyal na impormasyon tungkol sa bilis ng processor at mga mode ng laro.",
   "catalog": "Ang firmware ay naglalaman ng mga aplikasyon ayon sa pangalan ng pakete.",
   "observation": "Napansin ng gumawa ng mga port na maaaring mas mabagal ang mga laro sa ilang device na may HyperOS kaysa sa mga device na may katulad na CPU at GPU ngunit ibang firmware. Minsan nakakatulong ang pagpapalit ng pangalan ng package.",
-  "remembered": "Ginamit ang pangalan mula sa nakaraang build"
+  "remembered": "Ginamit ang pangalan mula sa nakaraang build",
+  "sourceCode": "Source code"
 }

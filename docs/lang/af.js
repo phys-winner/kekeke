@@ -49,5 +49,6 @@ export default {
   "official": "Amptelike inligting oor verwerker spoed en spelmodusse.",
   "catalog": "Die firmware lys toepassings per pakket naam.",
   "observation": "Die ontwikkelaar van die speletjiepoorte het opgemerk dat speletjies op sommige HyperOS-toestelle stadiger kan loop as op toestelle met soortgelyke verwerkers en grafiese skyfies maar ander firmware. Soms help dit om die pakketnaam te verander.",
-  "remembered": "Naam uit die vorige bouweergawe herstel"
+  "remembered": "Naam uit die vorige bouweergawe herstel",
+  "sourceCode": "Bronkode"
 }

@@ -49,5 +49,6 @@ export default {
   "official": "Offizielle Informationen über Prozessorgeschwindigkeit und Spielmodi.",
   "catalog": "Die Firmware listet Anwendungen nach Paketnamen auf.",
   "observation": "Dem Entwickler der Portierungen zufolge können Spiele auf manchen HyperOS-Geräten langsamer laufen als auf Geräten mit vergleichbarer CPU und GPU und anderer Firmware. Manchmal hilft es, den Paketnamen zu ändern.",
-  "remembered": "Name aus dem letzten Build übernommen"
+  "remembered": "Name aus dem letzten Build übernommen",
+  "sourceCode": "Quellcode"
 }

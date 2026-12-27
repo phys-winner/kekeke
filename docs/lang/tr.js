@@ -49,5 +49,6 @@ export default {
   "official": "İşlemci hızı ve oyun modları hakkında resmi bilgiler.",
   "catalog": "Firmware, uygulamaları paket adıyla listeler.",
   "observation": "Portların geliştiricisine göre bazı HyperOS cihazlarda oyunlar, benzer işlemci ve grafik birimine sahip farklı donanım yazılımı kullanan cihazlardan daha yavaş çalışabilir. Bazen paket adını değiştirmek yardımcı olur.",
-  "remembered": "Önceki derlemenin adı kullanıldı"
+  "remembered": "Önceki derlemenin adı kullanıldı",
+  "sourceCode": "Kaynak kodu"
 }

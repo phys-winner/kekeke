@@ -49,5 +49,6 @@ export default {
   "official": "Maklumat rasmi mengenai kelajuan pemproses dan mod permainan.",
   "catalog": "Perisian firmware menyenaraikan aplikasi mengikut nama pakej.",
   "observation": "Pembangun port mendapati permainan pada sesetengah peranti HyperOS mungkin lebih perlahan berbanding peranti dengan CPU dan GPU setara tetapi perisian tegar lain. Menukar nama pakej kadangkala membantu.",
-  "remembered": "Nama daripada binaan sebelumnya telah diisi"
+  "remembered": "Nama daripada binaan sebelumnya telah diisi",
+  "sourceCode": "Kod sumber"
 }

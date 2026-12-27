@@ -49,5 +49,6 @@ export default {
   "official": "Službene informacije o brzini procesora i načinima igre.",
   "catalog": "Firmware prikazuje aplikacije po nazivu paketa.",
   "observation": "Autor portova primijetio je da na nekim uređajima s HyperOS-om igre mogu raditi sporije nego na uređajima sa sličnim procesorom i grafičkim čipom te drugim firmverom. Ponekad pomaže promjena naziva paketa.",
-  "remembered": "Unesen je naziv iz prethodne verzije"
+  "remembered": "Unesen je naziv iz prethodne verzije",
+  "sourceCode": "Izvorni kod"
 }

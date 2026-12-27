@@ -49,5 +49,6 @@ export default {
   "official": "Oficiāla informācija par procesora ātrumu un spēle režīmu.",
   "catalog": "Firmware sarakstē lietotnes pēc iepakojuma nosaukuma.",
   "observation": "Spēļu pielāgojumu autors novērojis, ka dažās HyperOS ierīcēs spēles var darboties lēnāk nekā ierīcēs ar līdzīgu CPU un GPU, bet citu aparātprogrammatūru. Dažreiz palīdz pakotnes nosaukuma maiņa.",
-  "remembered": "Ievietots iepriekšējās versijas nosaukums"
+  "remembered": "Ievietots iepriekšējās versijas nosaukums",
+  "sourceCode": "Pirmkods"
 }

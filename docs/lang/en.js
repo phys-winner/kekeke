@@ -49,5 +49,6 @@ export default {
   "official": "Official background on CPU frequency management and gaming modes.",
   "catalog": "The firmware groups apps by package name. This does not establish a performance gain.",
   "observation": "The author of the ports has observed that games on some HyperOS devices can run more slowly than on devices with comparable CPUs and GPUs running other firmware. Changing the package name sometimes helps.",
-  "remembered": "Name restored from the previous build"
+  "remembered": "Name restored from the previous build",
+  "sourceCode": "Source code"
 }

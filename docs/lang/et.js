@@ -49,5 +49,6 @@ export default {
   "official": "Ametlik teave protsessorite kiiruse ja mänguviiside kohta.",
   "catalog": "Firmware loetleb rakendused pakendi nimede järgi.",
   "observation": "Portide autor on märganud, et mõnes HyperOS-i seadmes võivad mängud töötada aeglasemalt kui sarnase protsessori ja graafikakiibi ning muu püsivaraga seadmetes. Vahel aitab paketi nime muutmine.",
-  "remembered": "Kasutatakse eelmise järgu nime"
+  "remembered": "Kasutatakse eelmise järgu nime",
+  "sourceCode": "Lähtekood"
 }

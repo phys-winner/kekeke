@@ -49,5 +49,6 @@ export default {
   "official": "Thông tin chính thức về tốc độ xử lý và chế độ chơi game.",
   "catalog": "Phần mềm cố định liệt kê các ứng dụng theo tên gói.",
   "observation": "Theo quan sát của tác giả các bản chuyển nền tảng, trên một số thiết bị HyperOS, trò chơi có thể chạy chậm hơn so với thiết bị có CPU và GPU tương đương dùng phần mềm hệ thống khác. Đôi khi đổi tên gói có thể giúp cải thiện hiệu năng.",
-  "remembered": "Đã điền tên từ bản dựng trước"
+  "remembered": "Đã điền tên từ bản dựng trước",
+  "sourceCode": "Mã nguồn"
 }

@@ -49,5 +49,6 @@ export default {
   "official": "Officiel information om procesors hastighed og spiltilstande.",
   "catalog": "Firmwareen viser applikationer efter pakketnavn.",
   "observation": "Udvikleren af porteringerne har bemærket, at spil på visse HyperOS-enheder kan køre langsommere end på enheder med tilsvarende CPU og GPU og anden firmware. Nogle gange hjælper det at ændre pakkenavnet.",
-  "remembered": "Navnet fra den forrige version er indsat"
+  "remembered": "Navnet fra den forrige version er indsat",
+  "sourceCode": "Kildekode"
 }

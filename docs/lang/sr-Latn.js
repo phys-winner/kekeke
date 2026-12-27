@@ -49,5 +49,6 @@ export default {
   "official": "Oficijalne informacije o brzini procesora i režima igre.",
   "catalog": "Firmaver navodi liste aplikacija po ime paketa.",
   "observation": "Autor portova je primetio da na nekim uređajima sa HyperOS igre mogu raditi sporije nego na uređajima sa sličnim procesorom i grafičkim čipom, a drugim firmverom. Ponekad pomaže promena naziva paketa.",
-  "remembered": "Unet je naziv iz prethodne verzije"
+  "remembered": "Unet je naziv iz prethodne verzije",
+  "sourceCode": "Izvorni kod"
 }

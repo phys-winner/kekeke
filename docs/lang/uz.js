@@ -49,5 +49,6 @@ export default {
   "official": "Prosesor tezligi va o'yin rejimlari to'g'risida rasmiy ma'lumot.",
   "catalog": "Firmware dasturlarni paket nomi bo'yicha ro'yxatga oladi.",
   "observation": "Portlar muallifining kuzatishicha, ayrim HyperOS qurilmalarida oʻyinlar oʻxshash CPU va GPU bilan boshqa proshivkada ishlaydigan qurilmalarga qaraganda sekinroq ishlashi mumkin. Baʼzan paket nomini oʻzgartirish yordam beradi.",
-  "remembered": "Oldingi versiyadagi nom kiritildi"
+  "remembered": "Oldingi versiyadagi nom kiritildi",
+  "sourceCode": "Manba kodi"
 }

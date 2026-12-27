@@ -49,5 +49,6 @@ export default {
   "official": "Officiell informasjon om prosessorhastighet og spillmodus.",
   "catalog": "Firmwareen viser applikasjoner etter pakket navn.",
   "observation": "Utvikleren av porteringene har sett at spill kan kjøre tregere på enkelte HyperOS-enheter enn på enheter med tilsvarende CPU og GPU og annen fastvare. Noen ganger hjelper det å endre pakkenavnet.",
-  "remembered": "Navnet fra forrige bygg er fylt inn"
+  "remembered": "Navnet fra forrige bygg er fylt inn",
+  "sourceCode": "Kildekode"
 }

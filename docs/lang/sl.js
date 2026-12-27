@@ -49,5 +49,6 @@ export default {
   "official": "Uradne informacije o hitrosti procesorja in načinih igre.",
   "catalog": "Firmware seznami aplikacij po imenu paketa.",
   "observation": "Avtor prenosov je opazil, da lahko igre na nekaterih napravah s HyperOS delujejo počasneje kot na napravah s podobnima CPU in GPU ter drugo vdelano programsko opremo. Včasih pomaga sprememba imena paketa.",
-  "remembered": "Vstavljeno je ime iz prejšnje različice"
+  "remembered": "Vstavljeno je ime iz prejšnje različice",
+  "sourceCode": "Izvorna koda"
 }

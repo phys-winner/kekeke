@@ -49,5 +49,6 @@ export default {
   "official": "關於處理器速度和遊戲模式的官方資訊.",
   "catalog": "這個軟件按包名列出應用程式.",
   "observation": "據移植作者觀察，部分 HyperOS 裝置執行遊戲的速度可能比採用其他韌體且 CPU 和 GPU 效能相近的裝置慢。有時變更套件名稱會有所幫助。",
-  "remembered": "已填入上次建置的套件名稱"
+  "remembered": "已填入上次建置的套件名稱",
+  "sourceCode": "原始碼"
 }

@@ -108,10 +108,15 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert page.title().startswith("kekeke") and page.inner_text("header strong")=="kekeke"
         assert page.get_attribute("#repo","href")=="https://github.com/phys-winner/kekeke"
+        assert not page.locator("header a").count() and page.locator("aside a").count()==2
+        github=page.locator("aside > a:last-child")
+        assert github.is_visible() and github.inner_text()=="Исходный код"
+        assert github.get_attribute("href")=="https://github.com/phys-winner/kekeke"
+        assert github.get_attribute("target")=="_blank" and github.get_attribute("rel")=="noopener noreferrer"
         link=page.locator('a[href="https://github.com/stars/phys-winner/lists/pc-to-android-ports"]')
         assert link.count()==1 and link.is_visible() and link.inner_text()=="порты игр от phys-winner"
         assert link.get_attribute("target")=="_blank" and link.get_attribute("rel")=="noopener noreferrer"
-        assert page.inner_text("aside")=="Поддерживаются только порты игр от phys-winner. Другие APK — без гарантий. Эффект профиля зависит от прошивки."
+        assert page.inner_text("aside")=="Поддерживаются только порты игр от phys-winner. Другие APK — без гарантий. Эффект профиля зависит от прошивки. Исходный код"
         if i<2:page.screenshot(path=str(Path(tempfile.gettempdir())/f"kekeke-{i}.png"),full_page=True)
         if i==1:
             codes=json.loads(Path("docs/translations.js").read_text(encoding="utf8")[15:])
@@ -121,6 +126,7 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
                 assert translation.keys()==locales["en"].keys() and all(v.strip() for v in translation.values())
                 page.select_option("#lang",loc)
                 page.wait_for_selector(f"html[lang='{loc}']")
+                assert github.inner_text()==translation["sourceCode"]
                 assert page.get_attribute("html","lang")==loc and 'phys-winner' in link.inner_text()
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),loc
             page.select_option("#lang","ar")

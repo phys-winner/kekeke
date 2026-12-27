@@ -49,5 +49,6 @@ export default {
   "official": "Información oficial sobre la velocidad del procesador y los modos de juego.",
   "catalog": "El firmware enumera las aplicaciones por nombre de paquete.",
   "observation": "El autor de las adaptaciones ha observado que en algunos dispositivos con HyperOS los juegos pueden ir más lentos que en equipos con CPU y GPU similares y otro firmware. A veces ayuda cambiar el nombre del paquete.",
-  "remembered": "Se ha recuperado el nombre de la compilación anterior"
+  "remembered": "Se ha recuperado el nombre de la compilación anterior",
+  "sourceCode": "Código fuente"
 }

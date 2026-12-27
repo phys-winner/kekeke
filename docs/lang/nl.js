@@ -49,5 +49,6 @@ export default {
   "official": "Officiële informatie over de processorsnelheid en de spelmodus.",
   "catalog": "De firmware vermeldt applicaties per pakketnaam.",
   "observation": "De ontwikkelaar van de ports heeft gemerkt dat games op sommige HyperOS-apparaten trager kunnen werken dan op apparaten met vergelijkbare CPU en GPU en andere firmware. Soms helpt het om de pakketnaam te wijzigen.",
-  "remembered": "Naam van de vorige build ingevuld"
+  "remembered": "Naam van de vorige build ingevuld",
+  "sourceCode": "Broncode"
 }

@@ -49,5 +49,6 @@ export default {
   "official": "Ríkislegar upplýsingar um vinnubreytingar og leikleiðir.",
   "catalog": "Vinnugreinin skráir forrit eftir pakknahöfn.",
   "observation": "Höfundur yfirfærslanna hefur tekið eftir því að leikir geta keyrt hægar á sumum HyperOS-tækjum en á tækjum með sambærilegan örgjörva og skjákjarna en annan fastbúnað. Stundum hjálpar að breyta heiti pakkans.",
-  "remembered": "Nafn fyrri útgáfu var sett inn"
+  "remembered": "Nafn fyrri útgáfu var sett inn",
+  "sourceCode": "Frumkóði"
 }

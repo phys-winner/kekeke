@@ -49,5 +49,6 @@ export default {
   "official": "Prosesor sürəti və oyun rejimləri haqqında rəsmi məlumat.",
   "catalog": "Firmware tətbiqləri paket adlarına görə siyahıya alır.",
   "observation": "Portların müəllifinin müşahidəsinə görə, bəzi HyperOS cihazlarında oyunlar oxşar CPU və GPU ilə başqa sistem proqramı işlədən cihazlardan daha yavaş ola bilər. Bəzən paket adını dəyişmək kömək edir.",
-  "remembered": "Əvvəlki yığımdakı ad bərpa edildi"
+  "remembered": "Əvvəlki yığımdakı ad bərpa edildi",
+  "sourceCode": "Mənbə kodu"
 }
