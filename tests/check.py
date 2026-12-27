@@ -11,6 +11,7 @@ def run(tool,*args):
     return subprocess.check_output([str(bt/tool),*map(str,args)],encoding="utf-8",errors="replace")
 
 class Handler(http.server.SimpleHTTPRequestHandler):
+    protocol_version="HTTP/1.1"
     def log_message(self,*args): pass
     def translate_path(self,path):
         if not path.startswith("/project/"): return str(Path("absent"))
@@ -96,9 +97,14 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
         page=browser.new_page(locale="ru-RU",viewport={"width":390 if mobile else 1440,"height":844 if mobile else 960},is_mobile=mobile,has_touch=mobile)
         requests=[]
         page.on("request",lambda req:requests.append(req.url))
+        page.on("requestfailed",lambda req:print(req.url,req.failure))
         page.on("pageerror",lambda e:print(e))
         page.goto(f"http://127.0.0.1:{server.server_port}/project/")
+        page.wait_for_selector("#drop:enabled")
         assert page.is_hidden("#options") and page.is_hidden("#build")
+        root=f"http://127.0.0.1:{server.server_port}/project/"
+        initial={u.removeprefix(root) for u in requests}
+        assert "lang/ru.js" in initial and not initial-{"","art.svg","pad.svg","style.css","app.js","translations.js","lang/ru.js"},initial
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert page.title().startswith("kekeke") and page.inner_text("header strong")=="kekeke"
         assert page.get_attribute("#repo","href")=="https://github.com/phys-winner/kekeke"
@@ -108,15 +114,18 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
         assert page.inner_text("aside")=="Поддерживаются только порты игр от phys-winner. Другие APK — без гарантий. Эффект профиля зависит от прошивки."
         if i<2:page.screenshot(path=str(Path(tempfile.gettempdir())/f"kekeke-{i}.png"),full_page=True)
         if i==1:
-            locales=json.loads(Path("docs/translations.js").read_text(encoding="utf8")[15:])
+            codes=json.loads(Path("docs/translations.js").read_text(encoding="utf8")[15:])
+            locales={code:json.loads(Path("docs/lang",code+".js").read_text(encoding="utf8")[15:]) for code in codes}
             assert len(locales)==76
             for loc,translation in locales.items():
                 assert translation.keys()==locales["en"].keys() and all(v.strip() for v in translation.values())
                 page.select_option("#lang",loc)
+                page.wait_for_selector(f"html[lang='{loc}']")
                 assert page.get_attribute("html","lang")==loc and 'phys-winner' in link.inner_text()
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),loc
             page.select_option("#lang","ar")
             page.reload()
+            page.wait_for_selector("#drop:enabled")
             assert page.get_attribute("html","dir")=="rtl"
         requests.clear()
         if i<2:
@@ -130,6 +139,16 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
         if i<2:
             upload=Path(tmp)/("kekeke"+"longfilename"*8+".apk")
             if not upload.exists():os.link(src,upload)
+        if mobile and i==1:
+            # Exercise the slow document provider path even on a fast desktop.
+            page.evaluate("""() => {
+                const read=Blob.prototype.arrayBuffer
+                let remaining=2
+                Blob.prototype.arrayBuffer=async function(){
+                    if(remaining-->0)await new Promise(r=>setTimeout(r,35))
+                    return read.call(this)
+                }
+            }""")
         page.set_input_files("#file",str(upload))
         page.wait_for_selector("#original.loaded",timeout=60000)
         assert page.get_attribute("#target","readonly") is not None
@@ -169,6 +188,7 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
                 assert page.input_value("#target")==options[0][0]
             for language in ["fr","de","ja","he","zh-Hant","sr-Latn","ar" if mobile else "ru"]:
                 page.select_option("#lang",language)
+                page.wait_for_selector(f"html[lang='{language}']")
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),language
             page.select_option("#category","game")
             assert page.input_value("#target")==page.input_value("#profile")
@@ -193,14 +213,29 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
             page.select_option("#category","quick")
             page.select_option("#profile",name)
         assert not page.locator("#shared").count()
+        modules={root+str(f.relative_to("docs").as_posix()) for f in Path("docs").rglob("*.js")}
+        assert set(requests)<=modules,requests
+        requests.clear()
+        page.evaluate("""() => {
+            window.steps=[]
+            const status=document.querySelector('#status')
+            new MutationObserver(()=>steps.push(status.textContent)).observe(status,{childList:true})
+        }""")
         page.click("#build")
         page.wait_for_selector("#save:visible, #status.error:visible",timeout=120000)
         assert page.is_visible("#save"),page.inner_text("#status")
+        assert not requests,requests
+        steps=page.evaluate("steps")
+        if i==1:assert any("100%" in text and "ZIP" not in text and "SHA-256" not in text for text in steps),steps
+        for stage in ["ZIP","SHA-256","RSA"]:
+            assert any(stage in text for text in steps),steps
+        assert page.is_hidden("progress") and page.locator("#status.active").count()==0
         filename=upload.stem+"-"+name+".apk"
         assert page.locator("a[download]").count()==1
         assert page.inner_text("#save")==page.get_attribute("#save","download")==filename
         if i<2:
             page.select_option("#lang","ru")
+            page.wait_for_selector("html[lang=ru]")
             assert page.inner_text("#status").startswith("APK готов · ")
             assert page.evaluate("""() => {
                 const link=document.querySelector('#save'), box=link.getBoundingClientRect()
@@ -208,7 +243,6 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
                   box.left>=0 && box.right<=innerWidth && link.scrollWidth<=link.clientWidth+1
             }""")
             if mobile:assert page.locator("#save").bounding_box()["height"]>45
-        assert not requests,requests
         with page.expect_download() as dl:page.click("#save")
         assert dl.value.suggested_filename==filename
         dest=Path(tmp)/f"out{i}.apk"
@@ -225,6 +259,7 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
             page.select_option("#category","pubg")
             assert page.is_hidden("#save") and not page.get_attribute("#save","href")
             page.reload()
+            page.wait_for_selector("#drop:enabled")
             page.set_input_files("#file",updated)
             page.wait_for_selector("#remembered")
             assert page.input_value("#target")==name and page.is_editable("#target")==mobile
@@ -257,6 +292,7 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
             assert page.is_disabled("#build") and page.inner_text("#status")
             page.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw new DOMException('Denied','SecurityError')}})")
             page.reload()
+            page.wait_for_selector("#drop:enabled")
             page.set_input_files("#file",updated)
             page.wait_for_selector("#original.loaded")
             check_default(page)

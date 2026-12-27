@@ -26,7 +26,33 @@ async function unpack(blob,size){
   check(pos===size)
   return out
 }
+// Read through the Android document provider once. Flush bounded batches
+// to browser-managed storage so no APK-sized ArrayBuffer is required.
+async function snapshot(file,progress){
+  const reader=file.stream().getReader(), parts=[]
+  let total=0,batch=[],pending=0
+  progress('reading',0,file.size)
+  try{
+    while(true){
+      const {value,done}=await reader.read()
+      if(done)break
+      batch.push(value)
+      pending+=value.length
+      total+=value.length
+      if(pending>=4194304){
+        parts.push(new Blob(batch))
+        batch=[]
+        pending=0
+      }
+      progress('reading',total,file.size)
+    }
+    check(total===file.size)
+    return new Blob([...parts,...batch])
+  }finally{reader.releaseLock()}
+}
+
 export async function openAPK(file){
+  const start=performance.now()
   const tail=await read(file,Math.max(0,file.size-65557),Math.min(file.size,65557))
   let p=tail.length-22
   while(p>=0 && (u32(tail,p)!==0x06054b50 || p+22+u16(tail,p+20)!==tail.length)) p--
@@ -34,6 +60,8 @@ export async function openAPK(file){
   const e=tail.slice(p), cd=u32(e,16), count=u16(e,10)
   check(!u32(e,4) && count===u16(e,8) && count!==65535 && cd+u32(e,12)===file.size-e.length,'Нужен обычный APK без ZIP64.')
   const table=await read(file,cd,u32(e,12)), entries=[], seen=new Set()
+  // Two range reads already tell us whether repeated provider access is costly.
+  const slow=performance.now()-start>40
   let xml
   p=0
   for(let i=0;i<count;i++){
@@ -64,6 +92,8 @@ export async function openAPK(file){
   check(xml && p===table.length,'AndroidManifest.xml не найден. Нужен отдельный APK.')
   const original=manifest(xml)
   return {original,async build(target,progress){
+    if(slow && file instanceof File)file=await snapshot(file,progress)
+    progress('ZIP',0,entries.length)
     const updated=manifest(xml,target), parts=[], headers=[]
     let offset=0
     for(const entry of entries){
@@ -87,6 +117,7 @@ export async function openAPK(file){
       }
       headers.push(c); parts.push(h,extra,data)
       offset+=h.length+padding+data.size
+      progress('ZIP',headers.length,entries.length)
     }
     const central=new Blob(headers), end=e.slice()
     end.set(half(headers.length),8); end.set(half(headers.length),10)

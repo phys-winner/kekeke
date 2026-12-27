@@ -1,9 +1,19 @@
-import {openAPK} from './apk.js'
-import {valid} from './binary.js'
-import names from './names.js'
-import groups from './profiles.js'
-import dates from './dates.js'
-import translations from './translations.js'
+import locales from './translations.js'
+
+let engine,openAPK,valid,names,groups,dates,lists
+function prepare(){
+  return engine??=Promise.all([
+    import('./apk.js'),import('./binary.js'),import('./names.js'),
+    import('./profiles.js'),import('./dates.js')
+  ]).then(([apk,binary,n,g,d])=>{
+    openAPK=apk.openAPK
+    valid=binary.valid
+    names=n.default
+    groups=g.default
+    dates=d.default
+    lists={quick:popular,...groups,bench:[...new Set([...groups.evaluation,...groups.arvr])]}
+  })
+}
 
 const el=id=>document.getElementById(id)
 const profile=el('profile'),target=el('target'),category=el('category'),lang=el('lang')
@@ -12,7 +22,7 @@ const status=el('status'),progress=document.querySelector('progress')
 let apk,busy=false,url,source,t,state='',statusKey='',error=false,resultSize
 const defaultProfile={category:'bench',target:'com.antutu.ABenchMark'}
 const popular=['com.mobile.legends','com.tencent.ig','com.activision.callofduty.shooter','com.kiloo.subwaysurf','com.miHoYo.GenshinImpact']
-const lists={quick:popular,...groups,bench:[...new Set([...groups.evaluation,...groups.arvr])]}
+
 const sections={
   games:['game','game2','pubg','yuanshen'],
   power:['power_app_cfg','SUPER CORE','list60_game','list60','game_app_category_emotion','game_app_category_night','packageForNativeThread']
@@ -24,10 +34,10 @@ function match(code){
     if(base==='zh') return locale.maximize().script==='Hant'?'zh-Hant':'zh-Hans'
     if(base==='sr' && locale.script==='Latn')return 'sr-Latn'
     if(base==='no') return 'nb'
-    if(Object.hasOwn(translations,base))return base
+    if(locales.includes(base))return base
   }catch{}
 }
-const languages=Object.keys(translations).map(id=>{
+const languages=locales.map(id=>{
   const label=new Intl.DisplayNames([id],{type:'language'}).of(id)
   return [id,label]
 }).sort((a,b)=>a[1].localeCompare(b[1]))
@@ -50,13 +60,28 @@ function renderFile(){
   el('original').classList.toggle('loaded',!!apk)
   el('original').dir=apk?'ltr':'auto'
 }
+let stage='',fraction=''
+function stageLabel(){
+  const label=stage==='reading'?'':stage
+  return [label,fraction].filter(Boolean).map(x=>' · '+x).join('')
+}
+function report(name,current,total){
+  const amount=total?Math.floor(100*current/total):null
+  const label=amount===null?'':amount+'%'
+  if(name===stage && label===fraction)return
+  stage=name
+  fraction=label
+  if(amount===null)progress.removeAttribute('value')
+  else progress.value=amount
+  message(name==='reading'?'reading':name==='ZIP'?'zip':'working')
+}
 function message(key,isError=false){
   statusKey=key
   status.parentElement.classList.toggle('ready',key==='ready')
   el('privacy').hidden=!apk || !!key
   document.querySelector('.bottom').hidden=!apk && !key
   error=isError
-  status.textContent=key?t[key]+(key==='working'?' · '+progress.value+'%':key==='ready'?' · '+size(resultSize):''):''
+  status.textContent=key?(key==='zip'?'APK':t[key])+(stage?stageLabel():key==='ready'?' · '+size(resultSize):''):''
   if(key==='crc')status.textContent+=' (CRC-32)'
   if(key==='invalid')status.textContent+=' (A–Z, a–z, 0–9, _ · ≤ 255)'
   status.classList.toggle('error',error)
@@ -73,9 +98,21 @@ function profiles(){
   el('apps').hidden=category.value==='custom'
   target.readOnly=category.value!=='custom'
 }
-function language(){
+let revision=0
+async function language(){
+  const token=++revision
   const id=lang.value||Array.from(navigator.languages||[navigator.language]).map(match).find(Boolean)||'en'
-  t=translations[id]
+  let next
+  try{next=(await import('./lang/'+id+'.js')).default}
+  catch{
+    if(token!==revision)return
+    if(t){lang.value=document.documentElement.lang;return}
+    if(id==='en')throw Error('Missing language module')
+    lang.value='en'
+    return language()
+  }
+  if(token!==revision)return
+  t=next
   document.documentElement.lang=id
   document.documentElement.dir=['ar','fa','he','ur'].includes(id)?'rtl':'ltr'
   document.title='kekeke · '+t.title+' APK'
@@ -87,6 +124,11 @@ function language(){
   el('before').textContent=before
   el('ports').textContent=ports
   el('after').textContent=after
+  renderFile()
+  message(statusKey,error)
+  if(lists)categories()
+}
+function categories(){
   const current=category.value||defaultProfile.category
   category.replaceChildren(new Option(t.quick,'quick'),new Option(t.custom,'custom'))
   for(const [section,items] of Object.entries(sections)){
@@ -102,13 +144,11 @@ function language(){
   category.value=current
   profiles()
   profile.value=lists[current]?.includes(target.value)?target.value:''
-  renderFile()
-  message(statusKey,error)
-
 }
 lang.onchange=()=>{
-  try{localStorage.setItem('kekeke.language',lang.value)}catch{}
-  language()
+  language().then(()=>{
+    try{localStorage.setItem('kekeke.language',lang.value)}catch{}
+  })
 }
 function lock(value){
   busy=value
@@ -149,6 +189,7 @@ function refresh(){
   save.removeAttribute('download')
   save.textContent=''
   build.hidden=!apk
+  if(!groups){message('');return}
   const name=target.value
   el('heat').hidden=!(/antutu/i.test(name)||groups.evaluation.includes(name)||groups.arvr.includes(name))
   target.setAttribute('aria-invalid',String(!!problem()))
@@ -169,19 +210,22 @@ target.oninput=()=>{
   refresh()
 }
 async function select(f){
-  if(!f || busy)return
+  if(!f || busy || !t)return
   el('remembered').hidden=true
-  category.value=defaultProfile.category
-  profiles()
-  target.value=defaultProfile.target
-  profile.value=target.value
   source=f
   apk=null
   refresh()
   lock(true)
   state='reading'
+  el('hint').classList.add('active')
   renderFile()
   try{
+    await prepare()
+    categories()
+    category.value=defaultProfile.category
+    profiles()
+    target.value=defaultProfile.target
+    profile.value=target.value
     apk=await openAPK(f)
     restore(apk.original)
     state=''
@@ -189,10 +233,14 @@ async function select(f){
   }catch(e){
     source=null
     state='empty'
-    message(e.message==='crc'?'crc':'bad',true)
-  }finally{renderFile();lock(false)}
+    if(!groups)engine=null
+    message(!groups?'fail':e.message==='crc'?'crc':'bad',true)
+  }finally{el('hint').classList.remove('active');renderFile();lock(false)}
 }
-drop.onclick=()=>file.click()
+drop.onclick=()=>{
+  file.click()
+  prepare().catch(()=>{engine=null})
+}
 file.onchange=()=>{select(file.files[0]);file.value=''}
 drop.ondragover=e=>{e.preventDefault();drop.classList.add('over')}
 drop.ondragleave=()=>drop.classList.remove('over')
@@ -201,14 +249,17 @@ build.onclick=async()=>{
   if(!apk || busy || problem())return
   lock(true)
   progress.hidden=false
-  progress.value=3
-  message('working')
+  progress.removeAttribute('value')
+  message('zip')
+  status.classList.add('active')
   try{
-    const out=await apk.build(target.value,n=>{
-      if(n===progress.value)return
-      progress.value=n
-      message('working')
+    // Make the busy state visible before starting work, even on a slow phone.
+    await new Promise(resolve=>{
+      const fallback=setTimeout(resolve,100)
+      requestAnimationFrame(()=>requestAnimationFrame(()=>{clearTimeout(fallback);resolve()}))
     })
+    const out=await apk.build(target.value,report)
+    stage=''
     url=URL.createObjectURL(out)
     save.href=url
     save.download=source.name.replace(/\.apk$/i,'')+'-'+target.value+'.apk'
@@ -219,8 +270,9 @@ build.onclick=async()=>{
     remember(apk.original,target.value,category.value)
     message('ready')
     save.focus()
-  }catch{message('fail',true)}
-  finally{lock(false);progress.hidden=true}
+  }catch{stage='';message('fail',true)}
+  finally{status.classList.remove('active');lock(false);progress.hidden=true}
 }
-language()
+await language()
+drop.disabled=false
 refresh()

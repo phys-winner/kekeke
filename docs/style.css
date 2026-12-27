@@ -115,3 +115,7 @@ select{max-width:100%}
 #save:focus-visible{outline-offset:3px}
 @media(max-width:520px){.bottom{gap:10px}.bottom #status:not(:empty){text-align:center}.bottom.ready{justify-items:center;text-align:center;gap:4px}}
 #remembered{margin-top:7px;color:#22745f;font-size:13px}
+
+.active::before{content:"";display:inline-block;width:.8em;height:.8em;margin-inline-end:.6em;border:2px solid currentColor;border-inline-end-color:transparent;border-radius:50%;vertical-align:-.08em;animation:spin .85s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.active::before{animation:none}}

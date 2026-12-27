@@ -17,15 +17,20 @@ async function identity(){
 export async function signed(local,central,eocd,progress){
   check(globalThis.crypto?.subtle,'Откройте сайт через HTTPS или localhost.')
   const chunks=[], step=1048576
+  let processed=0
+  const total=local.size+central.size+eocd.length
+  progress('SHA-256',0,total)
   for(const section of [local,central,new Blob([eocd])]){
     for(let i=0;i<section.size;i+=step){
       const data=new Uint8Array(await section.slice(i,i+step).arrayBuffer())
       chunks.push(await hash(join(bytes(0xa5),word(data.length),data)))
-      if(section===local) progress(10+Math.floor(84*i/local.size))
+      processed+=data.length
+      progress('SHA-256',processed,total)
     }
   }
-  progress(95)
+
   const digest=await hash(join(bytes(0x5a),word(chunks.length),...chunks))
+  progress('RSA')
   const {key,cert,spki}=await identity()
   const record=b=>lp(lp(join(word(0x103),lp(b))))
   async function scheme(id,range,attributes){
