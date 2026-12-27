@@ -1,53 +1,55 @@
+[Читать на русском](README.ru.md)
+
 # kekeke
 
-[Открыть редактор](https://phys-winner.github.io/kekeke/) · [Исходный код](https://github.com/phys-winner/kekeke)
+[Open the editor](https://phys-winner.github.io/kekeke/) · [Source code](https://github.com/phys-winner/kekeke)
 
-Статический редактор имени пакета для [портов игр от phys-winner](https://github.com/stars/phys-winner/lists/pc-to-android-ports). Сайт размещается целиком из каталога `docs`. Для других приложений нет гарантий и фильтра по списку. APK обрабатывается в браузере. Сервер, сборщик, npm, CDN, аналитика и серверная подпись не нужны.
+kekeke is a static web app for changing the Android package name of [game ports by phys-winner](https://github.com/stars/phys-winner/lists/pc-to-android-ports). You can try other apps too. The editor has no allowlist, but compatibility with other apps is not guaranteed. Your browser processes and signs the APK locally. Everything needed to host the site is in `docs`. There’s no backend, build step, npm dependency, CDN, analytics service, or server-side signing.
 
-## Как открыть
+## Running the editor
 
-Из корня проекта в PowerShell
+From the project root, run this command in PowerShell.
 
 ```powershell
 python -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
 
-Перейдите на [localhost](http://localhost:8080/). Открытие двойным щелчком через file:// не подходит для ES-модулей. Для проверки подпути запустите из корня `python -m http.server 8080 --bind 127.0.0.1` и откройте [подкаталог](http://localhost:8080/docs/). Web Crypto требует HTTPS либо localhost. На телефоне обычный HTTP по адресу компьютера в локальной сети для подписи не подходит.
+Open [localhost](http://localhost:8080/). Double-clicking the HTML file won’t work because the browser needs to load ES modules over HTTP or HTTPS. To test hosting under a subpath, run `python -m http.server 8080 --bind 127.0.0.1` from the project root and open the [docs subdirectory](http://localhost:8080/docs/). Web Crypto requires HTTPS or localhost. If you open the site on your phone over plain HTTP using your computer’s local network address, signing won’t work.
 
-Для GitHub Pages поместите проект в репозиторий, затем в Settings → Pages → Deploy from a branch выберите свою ветку и каталог /docs. Адрес проекта будет вида `https://OWNER.github.io/REPO/`. Все внутренние ссылки относительные, есть `.nojekyll`. В каталог сайта не нужно копировать APK, прошивки, инструменты или личные ключи.
+To deploy on GitHub Pages, add the project to a repository. Under **Settings → Pages → Deploy from a branch**, select your branch and the `/docs` folder. The project URL will look like `https://OWNER.github.io/REPO/`. All internal links are relative, and the folder includes `.nojekyll`. Keep APKs, firmware, tools, and personal signing keys out of the site folder.
 
-## Работа
+## Using the editor
 
-1. Выберите один APK или перетащите его в область выбора. Проверяются каталог ZIP, единственность AndroidManifest.xml, декомпрессия, длина и CRC-32 манифеста, бинарный XML и исходный package. Полного сканирования данных и проверки подписи источника при открытии нет.
-2. Выберите категорию и приложение. Поле пакета доступно только для чтения. Категория «Своё имя пакета» включает ручной ввод. Допускаются минимум два сегмента, первый символ каждого — латинская буква, далее латинские буквы, цифры и подчёркивания. Регулярное выражение `^[a-zA-Z][a-zA-Z0-9_]*(\.[a-zA-Z][a-zA-Z0-9_]*)+$`. Ограничение длины 255 символов. [Правила Android](https://developer.android.com/build/configure-app-module#application-id).
-3. Нажмите «Собрать APK», затем нажмите на имя файла под строкой «APK готов». Для замены файла нажмите на его имя. При замене файла, профиля или пакета предыдущая ссылка скачивания аннулируется.
+1. Select one APK or drag it onto the drop area. The editor checks the ZIP central directory and looks for exactly one `AndroidManifest.xml`. It decompresses the manifest, verifies its length and CRC-32, parses the binary XML, and checks the original package name. Opening a file does not scan the entire archive or verify its original signature.
+2. Choose a category and an app. The package name field is read-only until you select **Custom package name**. Enter at least two dot-separated segments. Each segment must start with an ASCII letter and may contain more ASCII letters, digits, or underscores. The editor uses `^[a-zA-Z][a-zA-Z0-9_]*(\.[a-zA-Z][a-zA-Z0-9_]*)+$` and limits the name to 255 characters. See the [Android application ID rules](https://developer.android.com/build/configure-app-module#application-id).
+3. Select **Build APK**, then select the filename under **APK is ready** to download the copy. To replace the input file, select its name. Changing the file, profile, or package name invalidates the previous download link.
 
-Поле исходного пакета показывает application ID. Название под значком не меняется. Файл остаётся на устройстве. После загрузки страницы все нужные данные уже в модулях. Сетевые подключения из скриптов запрещены политикой CSP. В localStorage сохраняются выбор языка и последнее успешно собранное соответствие пакетов для каждой игры. Внешние ссылки открываются по действию пользователя.
+The original package field shows the application ID. The label under the app icon stays the same. Your file stays on your device. Once the page loads, its modules contain all the data the editor needs. The Content Security Policy (CSP) blocks network connections from scripts. The browser stores your language preference and the last successful package mapping for each game in `localStorage`. External links open only when you follow them.
 
-## Повторная сборка
+## Building another copy
 
-При успешной сборке браузер запоминает категорию и целевой ID под ключом `kekeke.last.<исходный пакет>`. Выбор из списка или набор текста сами по себе ничего не сохраняют. Следующая версия с тем же исходным ID получит прежнее имя и режим ввода. Об этом сообщает строка «Подставлено имя из прошлой сборки». Чтобы выбрать другое имя, достаточно сменить профиль или изменить ручной ввод. Автосборки нет.
+After a successful build, the browser saves the category and target ID under `kekeke.last.<original package>`. Selecting an app or typing a name alone saves nothing. When you open another version with the same original ID, the editor restores the previous name and input mode and displays **Name restored from the previous build**. You can switch profiles or edit a custom name. Builds always start manually.
 
-Файл APK, имя файла и его содержимое в localStorage не записываются. Записи доступны в пределах origin браузера. На GitHub Pages разные проекты одного владельца могут иметь общий origin. Очистка данных сайта удалит соответствия. Если хранилище недоступно, можно продолжить без сохранения. Повторное нажатие на имя файла скачивает уже собранную копию.
+The editor never writes the APK, its filename, or its contents to `localStorage`. Storage is scoped to the browser origin. Different GitHub Pages projects owned by the same account may share an origin. Clearing site data removes saved mappings. If storage is unavailable, you can still build copies without saving your choices. Select the output filename again to download the same copy without rebuilding.
 
-В меню 335 уникальных пакетов. «Бенчмарки и тесты» объединяют два списка, исходные привязки сохранены. Для 303 идентификаторов найдены названия в открытых источниках, для 9 указаны технические обозначения семейства, ещё 23 отображаются точным ID. [Привязки названий к источникам](catalog-sources.json) и [примеры реальных настроек](FIRMWARE.md) прилагаются.
+The menu contains 335 unique packages. **Benchmarks and tests** combines two lists while preserving the original profile mappings. Public sources provide names for 303 IDs. Another 9 entries use technical labels for the corresponding app families, and the remaining 23 show the exact package ID. See the [sources for app names](catalog-sources.json) and [examples of actual firmware settings](FIRMWARE.md).
 
-## Установка и ключ
+## Installation and signing
 
-Выбирайте свободный пакет для каждой игры. Android рассматривает совпадающий application ID как тот же пакет. При чужой подписи установка обычно завершается конфликтом. При одинаковой подписи и подходящей версии копия может заменить другую игру. Не удаляйте оригиналы и данные ради совпадения имени. С другим ID приложение устанавливается отдельно и может снова запросить разрешения. Общие сохранения редактор не переносит. Сохраните резервную копию перед удалением приложения. [Правила обновления Android](https://developer.android.com/google/play/app-updates).
+Choose an unused package name for each game. Android treats apps with the same application ID as the same package. A different signing certificate usually causes an installation conflict. With a matching certificate and a compatible version, your copy could replace another game. Avoid deleting original apps or their data just to free up a name. A different ID installs the app separately, and it may request permissions again. The editor does not migrate shared saves. Back up your data before uninstalling any app. See [Android’s update rules](https://developer.android.com/google/play/app-updates).
 
-Каждая копия автоматически подписывается одним публичным тестовым RSA-ключом из `docs/test-key.js`. У него нет секретности. Любой человек может подписать подходящее обновление вашей копии. Устанавливайте только доверенные сборки. Для личного ключа переподпишите файл отдельно до первой установки и используйте тот же ключ для последующих обновлений. Не помещайте личный ключ в сайт. `tests/debug.py` документирует генерацию тестовой пары, запуск перезапишет ключ и нарушит совместимость обновлений.
+Every copy is automatically signed with the same public RSA test key from `docs/test-key.js`. **Anyone can use this key to sign a compatible update for your copy.** Install only builds you trust. To use your own key, re-sign the APK separately before installing it for the first time and use that same key for future updates. Keep your personal key out of the site. The script `tests/debug.py` documents how to generate a test key pair. Running it overwrites the key and breaks update compatibility.
 
-## Что меняется
+## What changes in the APK
 
-- `manifest.js` дописывает строки в пул AXML, оставляет прежние индексы, обновляет размеры и адреса, rawValue и typedValue. Поддержаны UTF-8 и UTF-16. Относительные имена классов компонентов и ссылки на них раскрываются через исходный пакет. Полные имена остаются прежними. Глобальной замены строк нет.
-- `apk.js` сохраняет полезные данные остальных записей без повторной компрессии. Удаляются прежний блок подписи, JAR-подписи и метка source stamp. Пересобираются заголовки ZIP, смещения, каталог, CRC и выравнивание несжатых записей на 4 байта, несжатых .so на 16 КиБ. Это не меняет выравнивание сегментов ELF.
-- `sign.js` формирует [APK Signature Scheme v2](https://source.android.com/docs/security/features/apksigning/v2) и [v3.0](https://source.android.com/docs/security/features/apksigning/v3) с RSA PKCS#1 v1.5 и SHA-256 через Web Crypto. Хеширование идёт блоками до 1 МиБ, большие записи остаются срезами Blob. Исходный файл не перезаписывается.
-- Поддерживается обычный самостоятельный ZIP32 APK со Stored/Deflate и бинарным манифестом. Нужен современный браузер с DecompressionStream deflate-raw. Один файл содержит v2 и v3.0. Для проверки v2 нужен Android 7+, для v3.0 Android 9+. Требование minSdk самого порта сохраняется. Если APK декларирует поддержку старых версий, apksigner может требовать v1. Нет поддержки ZIP64, зашифрованных архивов, наборов split APK, AAB, XAPK и APKS. Размер не ограничен искусственно, доступная память и место зависят от браузера.
-- DEX, resources.arsc, native-код, имена провайдеров authorities, permissions, проверки лицензии и жёстко заданные пути не адаптируются. Изменение package и сертификата может нарушить работу таких приложений. Нет проверки безопасности содержимого APK.
+- `manifest.js` appends strings to the AXML string pool, preserves existing indices, and updates sizes, offsets, `rawValue`, and `typedValue`. It supports UTF-8 and UTF-16. The editor resolves relative component class names and references against the original package and leaves fully qualified names intact. It performs no global string replacement.
+- `apk.js` preserves the payloads of other entries without recompressing them. It removes the old signing block, JAR signatures, and source stamp. It rebuilds ZIP headers, offsets, the central directory, CRC values, and alignment padding. Uncompressed entries are aligned to 4 bytes and uncompressed `.so` files to 16 KiB. ELF segment alignment stays unchanged.
+- `sign.js` uses Web Crypto with RSA PKCS#1 v1.5 and SHA-256 to generate [APK Signature Scheme v2](https://source.android.com/docs/security/features/apksigning/v2) and [v3.0](https://source.android.com/docs/security/features/apksigning/v3) signatures. It hashes chunks of up to 1 MiB and keeps large entries as `Blob` slices. The original file is never overwritten.
+- The editor supports standalone ZIP32 APKs with Stored or Deflate entries and a binary manifest. You need a modern browser with `DecompressionStream` support for `deflate-raw`. Both v2 and v3.0 signatures go into one APK. Android 7 and later can verify v2, and Android 9 and later can verify v3.0. The port’s original `minSdk` still applies. If the APK declares support for older versions, `apksigner` may require v1. ZIP64, encrypted archives, split APK sets, AAB, XAPK, and APKS are unsupported. The editor imposes no file size cap. Available memory and storage depend on the browser.
+- The editor leaves DEX files, `resources.arsc`, native code, provider authorities, permissions, license checks, and hardcoded paths untouched. Changing the package name and signing certificate can break apps that depend on them. The editor does not check whether the APK contents are safe.
 
-См. [источники и каталог прошивки](FIRMWARE.md) и [отчёт о проверках и языках](CHECKS.md).
+See the [firmware sources and catalog](FIRMWARE.md) and the [test and language coverage report](CHECKS.md).
 
-## Лицензия
+## License
 
-Copyright © 2026 phys-winner. Проект распространяется по [GNU Affero General Public License версии 3](LICENSE), только эта версия (`AGPL-3.0-only`).
+Copyright © 2026 phys-winner. This project is licensed under the [GNU Affero General Public License, version 3](LICENSE) only (`AGPL-3.0-only`).
