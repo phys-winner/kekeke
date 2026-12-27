@@ -1,0 +1,1704 @@
+{
+  "android.test.app": {
+    "name": "Android CTS · Sustained Performance Test",
+    "source": "https://android.googlesource.com/platform/cts/%2B/15905fc2fb6a6fe98a9d5e531f9ca66d83960a1c/hostsidetests/sustainedperf/src/android/SustainedPerformance/cts/SustainedPerformanceHostTest.java",
+    "type": "reference"
+  },
+  "cn.amazon.mShop.android": {
+    "listed": "亚马逊购物-开盒海淘新惊喜",
+    "name": "Amazon Shopping · CN",
+    "source": "https://app.mi.com/details?id=cn.amazon.mShop.android",
+    "type": "Xiaomi"
+  },
+  "cn.wsds.gamemaster": {
+    "listed": "迅游加速器-送三角洲喷漆枪皮",
+    "name": "迅游加速器 · Xunyou Game Booster",
+    "source": "https://app.mi.com/details?id=cn.wsds.gamemaster",
+    "type": "Xiaomi"
+  },
+  "co.brainly": {
+    "listed": "Brainly: AI Homework Helper",
+    "name": "Brainly – Home Learning & Homework Help",
+    "source": "https://play.google.com/store/apps/details?id=co.brainly&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.UCMobile": {
+    "listed": "UC浏览器-随心搜&middot;免费看",
+    "name": "UC Browser · CN",
+    "source": "https://app.mi.com/details?id=com.UCMobile",
+    "type": "Xiaomi"
+  },
+  "com.activision.callofduty.shooter": {
+    "listed": "Call of Duty: Mobile",
+    "name": "Call of Duty: Mobile · Global",
+    "source": "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ak.ta.dainikbhaskar.activity": {
+    "listed": "Hindi News by Dainik Bhaskar",
+    "name": "Dainik Bhaskar:Hindi News Paper App, ePaper, Video",
+    "source": "https://play.google.com/store/apps/details?id=com.ak.ta.dainikbhaskar.activity&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.alibaba.aliexpresshd": {
+    "listed": "AliExpress - Shopping App",
+    "name": "AliExpress",
+    "source": "https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.alien.shooter.galaxy.attack": {
+    "listed": "Galaxy Attack: Shooting Game",
+    "name": "Galaxy Attack: Alien Shooter",
+    "source": "https://play.google.com/store/apps/details?id=com.alien.shooter.galaxy.attack&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.amazon.mShop.android.shopping": {
+    "listed": "Amazon Shopping",
+    "name": "Amazon Shopping - Search, Find, Ship, and Save",
+    "source": "https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.android.calendar": {
+    "name": "Android Calendar",
+    "source": "https://stackoverflow.com/questions/22513380/android-calendar-broadcastreceiver-host-com-android-calendar-vs-com-google-and",
+    "type": "reference"
+  },
+  "com.android.camera": {
+    "name": "Android Camera",
+    "source": "https://android.googlesource.com/platform/packages/apps/Camera/%2B/refs/heads/froyo/AndroidManifest.xml",
+    "type": "reference"
+  },
+  "com.android.chrome": {
+    "listed": "Google Chrome",
+    "name": "Google Chrome: Fast & Secure",
+    "source": "https://play.google.com/store/apps/details?id=com.android.chrome&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.android.deskclock": {
+    "name": "Android DeskClock",
+    "source": "https://android.googlesource.com/platform/packages/apps/DeskClock/%2B/fa954248b41b567dfa2ddd7bd063d3936a51758e",
+    "type": "reference"
+  },
+  "com.android.gputest": {
+    "name": "Android CTS · GPU Test",
+    "source": "https://android.googlesource.com/platform/cts/%2B/a80ec58980ce8268709926490a708d4a93c4e437/hostsidetests/sustainedperf/src/android/SustainedPerformance/cts/SustainedPerformanceHostTest.java",
+    "type": "reference"
+  },
+  "com.android.incallui": {
+    "name": "Android InCallUI",
+    "source": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/issues/716",
+    "type": "reference"
+  },
+  "com.android.settings": {
+    "name": "Android Settings",
+    "source": "https://android.googlesource.com/platform/packages/apps/Settings/%2B/c586786/AndroidManifest.xml",
+    "type": "reference"
+  },
+  "com.android.soundrecorder": {
+    "name": "Android Sound Recorder",
+    "source": "https://android.googlesource.com/platform/packages/apps/SoundRecorder/%2B/refs/heads/main/AndroidManifest.xml",
+    "type": "reference"
+  },
+  "com.andromeda.androbench2": {
+    "listed": "Androbench (Storage Benchmark)",
+    "name": "AndroBench",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part1.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.antutu.ABenchMark": {
+    "listed": "安兔兔评测",
+    "name": "AnTuTu Benchmark",
+    "source": "https://app.mi.com/details?id=com.antutu.ABenchMark",
+    "type": "Xiaomi"
+  },
+  "com.antutu.ABenchMark.GL2": {
+    "name": "AnTuTu Benchmark · GL2",
+    "source": "FIRMWARE.md#catalog-ids",
+    "type": "family"
+  },
+  "com.antutu.ABenchMark.lite": {
+    "name": "AnTuTu Go · Lite",
+    "source": "https://reameizu.com/release-antutu-go-benchmark/",
+    "type": "reference"
+  },
+  "com.antutu.ABenchMark5": {
+    "name": "AnTuTu Benchmark · ABenchMark5",
+    "source": "FIRMWARE.md#catalog-ids",
+    "type": "family"
+  },
+  "com.antutu.aibenchmark": {
+    "listed": "安兔兔AI评测",
+    "name": "AITUTU Benchmark",
+    "source": "https://app.mi.com/details?id=com.antutu.aibenchmark",
+    "type": "Xiaomi"
+  },
+  "com.antutu.benchmark.bench64": {
+    "name": "AnTuTu Benchmark · 64-bit",
+    "source": "https://www.myandroid.org/apps/com-antutu-benchmark-bench64",
+    "type": "reference"
+  },
+  "com.antutu.benchmark.full": {
+    "listed": "安兔兔评测3D",
+    "name": "AnTuTu 3DBench",
+    "source": "https://app.mi.com/details?id=com.antutu.benchmark.full",
+    "type": "Xiaomi"
+  },
+  "com.antutu.tester": {
+    "name": "AnTuTu Tester",
+    "source": "https://apkfab.com/antutu-tester/com.antutu.tester",
+    "type": "reference"
+  },
+  "com.antutu.videobench": {
+    "name": "AnTuTu Video Tester",
+    "source": "https://s-max.jp/archives/1680044.html",
+    "type": "reference"
+  },
+  "com.app.dream11Pro": {
+    "name": "Dream11",
+    "source": "https://comecomdream11.org/dream11-apk-download-uptodown-latest-old-versions/",
+    "type": "reference"
+  },
+  "com.application.zomato": {
+    "listed": "Zomato: Food Delivery & Dining",
+    "name": "Zomato - Online Food Delivery & Restaurant Reviews",
+    "source": "https://play.google.com/store/apps/details?id=com.application.zomato&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.aurorasoftworks.quadrant.ui.advanced": {
+    "name": "Quadrant Advanced",
+    "source": "https://arstechnica.com/gadgets/2013/10/galaxy-note-3s-benchmarking-adjustments-inflate-scores-by-up-to-20/",
+    "type": "reference"
+  },
+  "com.aurorasoftworks.quadrant.ui.standard": {
+    "name": "Quadrant Standard",
+    "source": "https://www.ndss-symposium.org/wp-content/uploads/2017/09/02_5_1.pdf#page=15",
+    "type": "reference"
+  },
+  "com.avito.android": {
+    "listed": "Авито: авто, квартиры, услуги, работа, резюме",
+    "name": "Авито",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part2.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.axlebolt.standoff2": {
+    "name": "Standoff 2",
+    "source": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.blizzard.diablo.immortal": {
+    "name": "Diablo Immortal",
+    "source": "https://play.google.com/store/apps/details?id=com.blizzard.diablo.immortal&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.camerasideas.instashot": {
+    "listed": "Video Editor & Maker - InShot",
+    "name": "InShot",
+    "source": "https://play.google.com/store/apps/details?id=com.camerasideas.instashot&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.carrot.carrotfantasy": {
+    "listed": "保卫萝卜",
+    "name": "Carrot Fantasy · 保卫萝卜",
+    "source": "https://app.mi.com/details?id=com.carrot.carrotfantasy",
+    "type": "Xiaomi"
+  },
+  "com.cisco.webex.meetings": {
+    "listed": "Webex Meet",
+    "name": "Cisco Webex Meetings",
+    "source": "https://app.mi.com/details?id=com.cisco.webex.meetings",
+    "type": "Xiaomi"
+  },
+  "com.cpuid.cpu_z": {
+    "name": "CPU-Z",
+    "source": "https://play.google.com/store/apps/details?id=com.cpuid.cpu_z&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.dragon.read": {
+    "name": "番茄免费小说",
+    "source": "https://app.mi.com/details?id=com.dragon.read",
+    "type": "Xiaomi"
+  },
+  "com.dreamgames.royalkingdom": {
+    "name": "Royal Kingdom",
+    "source": "https://play.google.com/store/apps/details?id=com.dreamgames.royalkingdom&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.dreamgames.royalmatch": {
+    "name": "Royal Match",
+    "source": "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.dts.freefiremax": {
+    "name": "Free Fire MAX",
+    "source": "https://play.google.com/store/apps/details?id=com.dts.freefiremax&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.dts.freefireth": {
+    "listed": "Free Fire: Winterlands",
+    "name": "Garena Free Fire - Rampage",
+    "source": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.duokan.phone.remotecontroller": {
+    "listed": "Mi Remote controller - for TV,",
+    "name": "Mi Remote",
+    "source": "https://play.google.com/store/apps/details?id=com.duokan.phone.remotecontroller&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.duolingo": {
+    "listed": "Duolingo: Learn Languages",
+    "name": "Duolingo",
+    "source": "https://play.google.com/store/apps/details?id=com.duolingo&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ea.gp.fifamobile": {
+    "listed": "EA SPORTS FC Soccer Mobile 27",
+    "name": "EA SPORTS FC Mobile",
+    "source": "https://play.google.com/store/apps/details?id=com.ea.gp.fifamobile&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.eembc.coremark": {
+    "name": "EEMBC CoreMark",
+    "source": "https://lred.ru/inetsecurity/33266-samsung-%D0%BF%D1%80%D0%B5%D0%BA%D1%80%D0%B0%D1%82%D0%B8%D0%BB%D0%B0-%D0%BD%D0%B0%D0%BA%D1%80%D1%83%D1%82%D0%BA%D1%83-%D0%B1%D0%B5%D0%BD%D1%87%D0%BC%D0%B0%D1%80%D0%BA%D0%BE%D0%B2-%D0%B2-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B5%D0%BC-%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8-android-4-4",
+    "type": "reference"
+  },
+  "com.eg.android.AlipayGphone": {
+    "name": "Alipay",
+    "source": "https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.epicgames.fortnite": {
+    "name": "Fortnite",
+    "source": "https://play.google.com/store/apps/details?id=com.epicgames.fortnite&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.estrongs.android.pop.pro": {
+    "name": "ES File Explorer Pro",
+    "source": "https://simturax.com/apps/es-file-explorer-pro/",
+    "type": "reference"
+  },
+  "com.evozi.deviceid": {
+    "listed": "Device ID",
+    "name": "Device ID · Evozi",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part3.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.facemoji.lite.xiaomi": {
+    "name": "Emoji Keyboard",
+    "source": "https://play.google.com/store/apps/details?id=com.facemoji.lite.xiaomi&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.fancyforce.happywheels": {
+    "name": "Happy Wheels",
+    "source": "https://play.google.com/store/apps/details?id=com.fancyforce.happywheels&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.finalwire.aida64": {
+    "name": "AIDA64",
+    "source": "https://play.google.com/store/apps/details?id=com.finalwire.aida64&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.firsttouchgames.dls7": {
+    "listed": "Dream League Soccer 2027",
+    "name": "Dream League Soccer 2021",
+    "source": "https://play.google.com/store/apps/details?id=com.firsttouchgames.dls7&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.flatfish.cal.privacy": {
+    "listed": "HideX – Calculator Lock , App Hider & Photo Vault",
+    "name": "HideX · Calculator Lock",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part2.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.flipkart.android": {
+    "name": "Flipkart Online Shopping App",
+    "source": "https://play.google.com/store/apps/details?id=com.flipkart.android&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.fungames.sniper3d": {
+    "listed": "Sniper 3D：Gun Shooting Games",
+    "name": "Sniper 3D",
+    "source": "https://play.google.com/store/apps/details?id=com.fungames.sniper3d&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.futuremark.dmandroid.application": {
+    "listed": "3DMark — The Gamer's Benchmark",
+    "name": "3DMark",
+    "source": "https://play.google.com/store/apps/details?id=com.futuremark.dmandroid.application&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.fy.jldzz.mi": {
+    "listed": "精灵大作战",
+    "name": "精灵大作战 · Xiaomi",
+    "source": "https://app.mi.com/details?id=com.fy.jldzz.mi",
+    "type": "Xiaomi"
+  },
+  "com.game.space.shooter2": {
+    "listed": "Space shooter - Galaxy attack",
+    "name": "Space shooter - Galaxy attack - Galaxy shooter",
+    "source": "https://play.google.com/store/apps/details?id=com.game.space.shooter2&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.gamebench.metricscollector": {
+    "name": "GameBench Community Edition",
+    "source": "https://droidinformer.org/tools/gamebench-fps-counter-without-root/",
+    "type": "reference"
+  },
+  "com.gamehivecorp.taptitans2": {
+    "listed": "Tap Titans 2: Clicker Idle RPG",
+    "name": "Tap Titans 2",
+    "source": "https://play.google.com/store/apps/details?id=com.gamehivecorp.taptitans2&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.gamelion.ck": {
+    "name": "Crazy Kangaroo",
+    "source": "https://www.apkturbo.com/games/crazy-kangaroo/com.gamelion.ck/",
+    "type": "reference"
+  },
+  "com.gameloft.android.ANMP.GloftA8HM": {
+    "listed": "Asphalt 8 - Car Racing Game",
+    "name": "Asphalt 8",
+    "source": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA8HM&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.gameloft.android.ANMP.GloftA9HM": {
+    "listed": "Asphalt Legends - Racing Game",
+    "name": "Asphalt Legends",
+    "source": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.gameloft.android.ANMP.GloftM5HM": {
+    "listed": "Modern Combat 5: mobile FPS",
+    "name": "Modern Combat 5",
+    "source": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftM5HM&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.garena.game.codm": {
+    "listed": "Call of Duty: Mobile - Garena",
+    "name": "Call of Duty: Mobile · Garena",
+    "source": "https://play.google.com/store/apps/details?id=com.garena.game.codm&hl=en&gl=PH",
+    "type": "Google Play"
+  },
+  "com.garena.game.fctw": {
+    "listed": "Garena Speed Drifters",
+    "name": "Garena Speed Drifters · TW",
+    "source": "https://play.google.com/store/apps/details?id=com.garena.game.fctw&hl=en&gl=TW",
+    "type": "Google Play"
+  },
+  "com.garena.game.kgid": {
+    "listed": "Garena AOV: Ace of Destiny",
+    "name": "Arena of Valor · ID",
+    "source": "https://play.google.com/store/apps/details?id=com.garena.game.kgid&hl=en&gl=ID",
+    "type": "Google Play"
+  },
+  "com.garena.game.kgsam": {
+    "name": "Garena Arena of Valor · SAM",
+    "source": "https://apkpure.net/garena-aov-arena-of-valor/com.garena.game.kgsam/download",
+    "type": "reference"
+  },
+  "com.garena.game.kgth": {
+    "listed": "Garena RoV: Abyssal Rift",
+    "name": "Garena RoV · TH",
+    "source": "https://play.google.com/store/apps/details?id=com.garena.game.kgth&hl=en&gl=TH",
+    "type": "Google Play"
+  },
+  "com.garena.game.kgtw": {
+    "listed": "Garena 傳說對決：十週年裂隙穿梭版本",
+    "name": "Arena of Valor · TW",
+    "source": "https://play.google.com/store/apps/details?id=com.garena.game.kgtw&hl=en&gl=TW",
+    "type": "Google Play"
+  },
+  "com.garena.game.kgvn": {
+    "listed": "Garena Liên Quân Mobile",
+    "name": "Liên Quân Mobile · VN",
+    "source": "https://play.google.com/store/apps/details?id=com.garena.game.kgvn&hl=en&gl=VN",
+    "type": "Google Play"
+  },
+  "com.garena.game.kgvntest": {
+    "name": "Liên Quân Thử Nghiệm · VN",
+    "source": "https://www.apkmirror.com/apk/tencent-games/arena-of-valor-experiment-lien-quan-thu-nghiem/arena-of-valor-experiment-lien-quan-thu-nghiem-1-55-1-1-release/arena-of-valor-experiment-lien-quan-thu-nghiem-1-55-1-1-android-apk-download/",
+    "type": "reference"
+  },
+  "com.garena.game.nfsm": {
+    "listed": "極速快感：集結",
+    "name": "Need for Speed Mobile · 極速快感",
+    "source": "https://play.google.com/store/apps/details?id=com.garena.game.nfsm&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.glbenchmark.glbenchmark27": {
+    "name": "GFXBench Benchmark",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part2.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.gojek.partner": {
+    "listed": "Gojek Driver",
+    "name": "GoPartner",
+    "source": "https://play.google.com/store/apps/details?id=com.gojek.partner&hl=en&gl=ID",
+    "type": "Google Play"
+  },
+  "com.google.android.apps.classroom": {
+    "name": "Google Classroom",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.classroom&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.google.android.apps.docs": {
+    "name": "Google Drive",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.google.android.apps.maps": {
+    "listed": "Google Maps",
+    "name": "Google Maps - Navigate & Explore",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.google.android.apps.nbu.paisa.user": {
+    "listed": "Google Pay: Save and Pay",
+    "name": "Google Pay · IN",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.paisa.user&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.google.android.apps.tachyon": {
+    "listed": "Google Meet",
+    "name": "Google Duo - High Quality Video Calls",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.apps.tachyon&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.google.android.calendar": {
+    "name": "Google Calendar",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.calendar&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.google.android.gm": {
+    "name": "Gmail",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.gm&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.google.android.googlequicksearchbox": {
+    "name": "Google",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.google.android.youtube": {
+    "name": "YouTube",
+    "source": "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.greenecomputing.linpack": {
+    "name": "Linpack for Android",
+    "source": "https://www.ibr.cs.tu-bs.de/papers/buesching-icdcs2012.pdf?lang=en%2F#page=2",
+    "type": "reference"
+  },
+  "com.happyelements.AndroidAnimal.qq": {
+    "name": "Anipop · 开心消消乐 · QQ",
+    "source": "https://www.kxdw.com/android/163827.html",
+    "type": "reference"
+  },
+  "com.hshuochairenwangzhe.mi": {
+    "name": "火柴人王者 · Xiaomi",
+    "source": "https://manguge.com/xiazai/132553/",
+    "type": "reference"
+  },
+  "com.huahua.test": {
+    "name": "手机性能评测",
+    "source": "https://m.itmop.com/downinfo/58579.html",
+    "type": "reference"
+  },
+  "com.hx.xftl.mi": {
+    "name": "旋风陀螺 · Xiaomi",
+    "source": "https://m-ali.gamehub.wiki/xftl/",
+    "type": "reference"
+  },
+  "com.imangi.templerun2": {
+    "name": "Temple Run 2",
+    "source": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.imo.android.imoim": {
+    "listed": "imo-International Calls & Chat",
+    "name": "imo free video calls and chat",
+    "source": "https://play.google.com/store/apps/details?id=com.imo.android.imoim&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.instagram.android": {
+    "name": "Instagram",
+    "source": "https://play.google.com/store/apps/details?id=com.instagram.android&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.instagram.lite": {
+    "name": "Instagram Lite",
+    "source": "https://play.google.com/store/apps/details?id=com.instagram.lite&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.instander.android": {
+    "name": "Instander",
+    "source": "https://instander.org/",
+    "type": "reference"
+  },
+  "com.jc.mgss.mi": {
+    "name": "宿舍躺平模拟器 · Xiaomi",
+    "source": "https://m-ali.gamehub.wiki/sstpmnq/",
+    "type": "reference"
+  },
+  "com.je.skgame": {
+    "name": "Super Sus · 太空行动",
+    "source": "https://www.cisis.com.cn/azgame/135.html",
+    "type": "reference"
+  },
+  "com.jingdong.app.mall": {
+    "listed": "JD.com",
+    "name": "京东-不负每一份热爱",
+    "source": "https://play.google.com/store/apps/details?id=com.jingdong.app.mall&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.kiloo.subwaysurf": {
+    "name": "Subway Surfers",
+    "source": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.kmxs.reader": {
+    "name": "七猫免费小说",
+    "source": "https://app.mi.com/details?id=com.kmxs.reader",
+    "type": "Xiaomi"
+  },
+  "com.kurogame.wutheringwaves.global": {
+    "name": "Wuthering Waves",
+    "source": "https://play.google.com/store/apps/details?id=com.kurogame.wutheringwaves.global&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.lazada.android": {
+    "listed": "Lazada 12.12 Sale",
+    "name": "Lazada - #1 Online Shopping App",
+    "source": "https://play.google.com/store/apps/details?id=com.lazada.android&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.lemon.lvoverseas": {
+    "name": "CapCut - Video Editor",
+    "source": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.lenovo.anyshare.gps": {
+    "listed": "SHAREit - Transfer & Share",
+    "name": "SHAREit",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part1.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.levelinfinite.sgameGlobal": {
+    "listed": "Honor of Kings",
+    "name": "Honor of Kings · Global",
+    "source": "https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=en&gl=BR",
+    "type": "Google Play"
+  },
+  "com.levelinfinite.sgameGlobal.midaspay": {
+    "name": "Honor of Kings · MidasPay",
+    "source": "https://www.ourplay.net/find/detail/202272",
+    "type": "reference"
+  },
+  "com.ludashi.aibench": {
+    "listed": "鲁大师AI评测",
+    "name": "AImark",
+    "source": "https://app.mi.com/details?id=com.ludashi.aibench",
+    "type": "Xiaomi"
+  },
+  "com.ludashi.benchmark": {
+    "listed": "鲁大师",
+    "name": "鲁大师 · Lu Master",
+    "source": "https://app.mi.com/details?id=com.ludashi.benchmark",
+    "type": "Xiaomi"
+  },
+  "com.ludashi.benchmark2": {
+    "name": "LDS 3D Bench",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part2.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.maleo.bussimulatorid": {
+    "name": "Bus Simulator Indonesia",
+    "source": "https://play.google.com/store/apps/details?id=com.maleo.bussimulatorid&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.meesho.supply": {
+    "listed": "Meesho: Online Shopping App",
+    "name": "Meesho - Resell, Work From Home, Earn Money Online",
+    "source": "https://play.google.com/store/apps/details?id=com.meesho.supply&hl=en&gl=IN",
+    "type": "Google Play"
+  },
+  "com.mengguitg.mi": {
+    "name": "猛鬼特工 · Xiaomi",
+    "source": "https://m-ali.gamer.dog/mengguitegong/",
+    "type": "reference"
+  },
+  "com.mercadolibre": {
+    "listed": "Mercado Libre: Compras online",
+    "name": "Mercado Libre: compra fácil y rápido",
+    "source": "https://play.google.com/store/apps/details?id=com.mercadolibre&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.mi.globalbrowser": {
+    "listed": "Mi Browser",
+    "name": "Mi Browser Pro - Video Download, Free, Fast&Secure",
+    "source": "https://play.google.com/store/apps/details?id=com.mi.globalbrowser&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.miHoYo.GenshinImpact": {
+    "also": "FIRMWARE.md#audio",
+    "listed": "Genshin Impact",
+    "name": "Genshin Impact · Global",
+    "source": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.miHoYo.Nap": {
+    "also": "FIRMWARE.md#audio",
+    "name": "Zenless Zone Zero · CN",
+    "source": "https://support.huaweicloud.com/bestpractice-cph/cph-bestpractice-pdf.pdf#page=61",
+    "type": "reference"
+  },
+  "com.miHoYo.Yuanshen": {
+    "also": "FIRMWARE.md#audio",
+    "name": "Genshin Impact · CN",
+    "source": "https://fastcdn.mihoyo.com/static-resource-v2/2024/02/20/d6975930addc3eda5f428e67755e7720_4323919509095077294.pdf#page=1",
+    "type": "reference"
+  },
+  "com.miHoYo.bh3.bilibili": {
+    "name": "Honkai Impact 3rd · Bilibili",
+    "source": "https://www.ppzy.com/shouyou/8817.html",
+    "type": "reference"
+  },
+  "com.miHoYo.bh3.mi": {
+    "listed": "崩坏3-天外孑行",
+    "name": "Honkai Impact 3rd · Xiaomi",
+    "source": "https://app.mi.com/details?id=com.miHoYo.bh3.mi",
+    "type": "Xiaomi"
+  },
+  "com.miHoYo.bh3.uc": {
+    "name": "Honkai Impact 3rd · UC",
+    "source": "https://www.kxdw.com/android/122079.html",
+    "type": "reference"
+  },
+  "com.miHoYo.enterprise.HK4E": {
+    "name": "Genshin Impact · HK4E Test",
+    "source": "https://www.hackhome.com/game/1176400.html",
+    "type": "reference"
+  },
+  "com.miHoYo.hkrpg": {
+    "name": "Honkai: Star Rail · CN",
+    "source": "https://www.haodou.com/down/1172.html",
+    "type": "reference"
+  },
+  "com.miHoYo.ys.bilibili": {
+    "name": "Genshin Impact · Bilibili",
+    "source": "https://www.dianlut.com/soft/705144.html",
+    "type": "reference"
+  },
+  "com.miHoYo.ys.mi": {
+    "name": "Genshin Impact · Xiaomi",
+    "source": "https://www.minecraftxz.com/app/259067.html",
+    "type": "reference"
+  },
+  "com.microsoft.office.outlook": {
+    "listed": "Microsoft Outlook",
+    "name": "Microsoft Outlook",
+    "source": "https://play.google.com/store/apps/details?id=com.microsoft.office.outlook&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.microsoft.teams": {
+    "name": "Microsoft Teams",
+    "source": "https://play.google.com/store/apps/details?id=com.microsoft.teams&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.miui.cit": {
+    "name": "Xiaomi CIT",
+    "source": "https://androidapks.com/cit/com-miui-cit/",
+    "type": "reference"
+  },
+  "com.miui.cleaner": {
+    "name": "Xiaomi Cleaner · MIUI",
+    "source": "https://www.apklinker.com/apk/xiaomi-inc/xiaomi-cleaner/",
+    "type": "reference"
+  },
+  "com.miui.cleanmaster": {
+    "name": "Xiaomi Cleaner · CleanMaster",
+    "source": "https://rom.123wen.cn/en/xms/apps/com.miui.cleanmaster/",
+    "type": "reference"
+  },
+  "com.miui.home": {
+    "name": "HyperOS Launcher",
+    "source": "https://hyperoslauncher.com/",
+    "type": "reference"
+  },
+  "com.miui.huanji": {
+    "name": "Mi Mover",
+    "source": "https://play.google.com/store/apps/details?id=com.miui.huanji&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.miui.player": {
+    "name": "Mi Music",
+    "source": "https://play.google.com/store/apps/details?id=com.miui.player&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.miui.securitycenter": {
+    "name": "Xiaomi Security",
+    "source": "https://rom.123wen.cn/en/xms/apps/com.miui.securitycenter/",
+    "type": "reference"
+  },
+  "com.mobiin.gp": {
+    "name": "Moba Legends: 5v5!",
+    "source": "https://apkpure.net/moba-legends-5v5/com.mobiin.gp/download",
+    "type": "reference"
+  },
+  "com.mobile.legends": {
+    "name": "Mobile Legends: Bang Bang",
+    "source": "https://play.google.com/store/apps/details?id=com.mobile.legends&hl=en&gl=PH",
+    "type": "Google Play"
+  },
+  "com.mobilechess.gp": {
+    "name": "Magic Chess: Go Go",
+    "source": "https://chrome-stats.com/d/com.mobilechess.gp",
+    "type": "reference"
+  },
+  "com.mobilelegends.mi": {
+    "name": "Mobile Legends · MI",
+    "source": "FIRMWARE.md#catalog-ids",
+    "type": "family"
+  },
+  "com.mojang.minecraftpe": {
+    "listed": "Minecraft: Dream it, Build it!",
+    "name": "Minecraft",
+    "source": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.msf.angelmobile": {
+    "listed": "Angel One: Stocks, Mutual Fund",
+    "name": "Angel Broking Demat Account & Stock Trading App",
+    "source": "https://play.google.com/store/apps/details?id=com.msf.angelmobile&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.myntra.android": {
+    "listed": "Myntra - Fashion Shopping App",
+    "name": "Myntra Online Shopping App - Shop Fashion & more",
+    "source": "https://play.google.com/store/apps/details?id=com.myntra.android&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.netease.aceracer": {
+    "also": "FIRMWARE.md#audio",
+    "name": "Ace Racer · NetEase",
+    "source": "https://www.cisis.com.cn/azgame/1154.html",
+    "type": "reference"
+  },
+  "com.netease.aceracer.mi": {
+    "name": "Ace Racer · Xiaomi",
+    "source": "https://www.962.net/azgame/511090.html",
+    "type": "reference"
+  },
+  "com.netease.dwrg": {
+    "name": "Identity V · NetEase",
+    "source": "https://m.ali213.net/dwrg/",
+    "type": "reference"
+  },
+  "com.netease.dwrg.mi": {
+    "name": "Identity V · Xiaomi",
+    "source": "https://www.xlhs.com/azgame/72493.html",
+    "type": "reference"
+  },
+  "com.netease.h48": {
+    "name": "神都夜行录 · NetEase",
+    "source": "https://www.kxdw.com/android/119767.html",
+    "type": "reference"
+  },
+  "com.netease.h48.mi": {
+    "name": "神都夜行录 · Xiaomi",
+    "source": "https://m.uc129.com/android/5676.html",
+    "type": "reference"
+  },
+  "com.netease.harrypotter.bilibili": {
+    "name": "Harry Potter: Magic Awakened · Bilibili",
+    "source": "https://www.k73.com/down/android/602222.html",
+    "type": "reference"
+  },
+  "com.netease.harrypotter.mi": {
+    "name": "Harry Potter: Magic Awakened · Xiaomi",
+    "source": "https://www.xzaz.com/app/24175.html",
+    "type": "reference"
+  },
+  "com.netease.hyxd": {
+    "name": "Knives Out · NetEase",
+    "source": "https://www.downxia.com/downinfo/172819.html",
+    "type": "reference"
+  },
+  "com.netease.hyxd.mi": {
+    "name": "Knives Out · Xiaomi",
+    "source": "https://m.danji100.com/game/66.html",
+    "type": "reference"
+  },
+  "com.netease.lx12": {
+    "name": "流星群侠传 · NetEase",
+    "source": "https://www.downxia.com/downinfo/426199.html",
+    "type": "reference"
+  },
+  "com.netease.lx12.mi": {
+    "name": "流星群侠传 · Xiaomi",
+    "source": "https://www.downkuai.com/android/143016.html",
+    "type": "reference"
+  },
+  "com.netease.mc.mi": {
+    "name": "Minecraft · Xiaomi",
+    "source": "https://www.2265.com/game/484505.html",
+    "type": "reference"
+  },
+  "com.netease.mrzh": {
+    "name": "LifeAfter · NetEase",
+    "source": "https://www.j9p.com/game/596772.html",
+    "type": "reference"
+  },
+  "com.netease.mrzh.mi": {
+    "name": "LifeAfter · Xiaomi",
+    "source": "https://m.gamepingce.com/game/60567.html",
+    "type": "reference"
+  },
+  "com.netease.onmyoji": {
+    "name": "Onmyoji · NetEase",
+    "source": "https://www.downxia.com/downinfo/356778.html",
+    "type": "reference"
+  },
+  "com.netease.onmyoji.mi": {
+    "name": "Onmyoji · Xiaomi",
+    "source": "https://www.xlhs.com/azgame/72761.html",
+    "type": "reference"
+  },
+  "com.netease.sky": {
+    "name": "Sky: Children of the Light · CN",
+    "source": "https://www.lcks.com.cn/game/372.html",
+    "type": "reference"
+  },
+  "com.netflix.mediaclient": {
+    "name": "Netflix",
+    "source": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.netmarble.kofg": {
+    "name": "The King of Fighters ALLSTAR",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part3.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.netmarble.penta": {
+    "listed": "펜타스톰",
+    "name": "Arena of Valor · KR (펜타스톰)",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part1.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.ngame.allstar.eu": {
+    "listed": "Arena of Valor",
+    "name": "Arena of Valor: 5v5 Arena Game",
+    "source": "https://play.google.com/store/apps/details?id=com.ngame.allstar.eu&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.nianticlabs.pokemongo": {
+    "name": "Pokémon GO",
+    "source": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.offshore.pikashow": {
+    "name": "Pikashow",
+    "source": "https://pikashowdownlod.info/",
+    "type": "reference"
+  },
+  "com.olacabs.oladriver": {
+    "name": "Ola Driver",
+    "source": "https://play.google.com/store/apps/details?id=com.olacabs.oladriver&hl=en&gl=IN",
+    "type": "Google Play"
+  },
+  "com.olx.southasia": {
+    "listed": "OLX: Buy & Sell Near You",
+    "name": "OLX: Buy & Sell Near You with Online Classifieds",
+    "source": "https://play.google.com/store/apps/details?id=com.olx.southasia&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.os.airforce": {
+    "listed": "1945 Air Force: Plane Shooter",
+    "name": "1945 Air Force",
+    "source": "https://play.google.com/store/apps/details?id=com.os.airforce&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.os.space.force.galaxy.alien": {
+    "listed": "Galaxiga: Galaxy Arcade Game",
+    "name": "Galaxiga",
+    "source": "https://play.google.com/store/apps/details?id=com.os.space.force.galaxy.alien&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.outfit7.herodash.mi": {
+    "listed": "汤姆猫英雄跑酷",
+    "name": "Talking Tom Hero Dash · Xiaomi",
+    "source": "https://app.mi.com/details?id=com.outfit7.herodash.mi",
+    "type": "Xiaomi"
+  },
+  "com.outfit7.mytalkingtomfriends.mi": {
+    "listed": "汤姆猫总动员-冬日魔法派对",
+    "name": "My Talking Tom Friends · Xiaomi",
+    "source": "https://app.mi.com/details?id=com.outfit7.mytalkingtomfriends.mi",
+    "type": "Xiaomi"
+  },
+  "com.pay4vend.pay4vend": {
+    "name": "Pay4Vend",
+    "source": "https://play.google.com/store/apps/details?id=com.pay4vend.pay4vend&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.phoenix.read": {
+    "name": "红果免费短剧",
+    "source": "https://app.mi.com/details?id=com.phoenix.read",
+    "type": "Xiaomi"
+  },
+  "com.phonepe.app": {
+    "listed": "PhonePe UPI, Personal Loan App",
+    "name": "PhonePe – UPI, Recharges, Investments & Insurance",
+    "source": "https://play.google.com/store/apps/details?id=com.phonepe.app&hl=en&gl=IN",
+    "type": "Google Play"
+  },
+  "com.pinterest": {
+    "name": "Pinterest",
+    "source": "https://play.google.com/store/apps/details?id=com.pinterest&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.playrix.township": {
+    "name": "Township",
+    "source": "https://play.google.com/store/apps/details?id=com.playrix.township&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.pokemon.awakening.mi": {
+    "listed": "口袋觉醒",
+    "name": "口袋觉醒 · Xiaomi",
+    "source": "https://app.mi.com/details?id=com.pokemon.awakening.mi",
+    "type": "Xiaomi"
+  },
+  "com.primatelabs.geekbench": {
+    "name": "Geekbench · Primate Labs",
+    "source": "https://www.apkmirror.com/apk/primate-labs-inc/geekbench/geekbench-3-3-4-1-release/geekbench-3-3-4-1-android-apk-download/",
+    "type": "reference"
+  },
+  "com.primatelabs.geekbench3": {
+    "name": "Geekbench 3",
+    "source": "https://github.com/ARM-software/workload-automation/blob/master/wa/workloads/geekbench/__init__.py",
+    "type": "reference"
+  },
+  "com.primatelabs.geekbench4.corporate": {
+    "name": "Geekbench 4 Corporate",
+    "source": "https://github.com/ARM-software/workload-automation/blob/master/wa/workloads/geekbench/__init__.py",
+    "type": "reference"
+  },
+  "com.primatelabs.geekbench5": {
+    "name": "Geekbench 5",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part2.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.primatelabs.geekbench5.corporate": {
+    "name": "Geekbench 5 Corporate",
+    "source": "https://github.com/ARM-software/workload-automation/blob/master/wa/workloads/geekbench/__init__.py",
+    "type": "reference"
+  },
+  "com.primatelabs.geekbench5c": {
+    "name": "Geekbench · 5c",
+    "source": "FIRMWARE.md#catalog-ids",
+    "type": "family"
+  },
+  "com.primatelabs.geekbench6": {
+    "name": "Geekbench 6",
+    "source": "https://appcatalog.cloud/apps/geekbench-6",
+    "type": "reference"
+  },
+  "com.primatelabs.geekbench6.corporate": {
+    "name": "Geekbench 6 · Corporate",
+    "source": "FIRMWARE.md#catalog-ids",
+    "type": "family"
+  },
+  "com.prisbank.app": {
+    "listed": "Pridnestrovian Sberbank",
+    "name": "Приднестровский Сбербанк",
+    "source": "https://play.google.com/store/apps/details?id=com.prisbank.app&hl=en&gl=BR",
+    "type": "Google Play"
+  },
+  "com.protopop.brightridge": {
+    "name": "Nimian Legends : BrightRidge",
+    "source": "https://play.google.com/store/apps/details?id=com.protopop.brightridge&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.proxima.dfm": {
+    "name": "Delta Force",
+    "source": "https://play.google.com/store/apps/details?id=com.proxima.dfm&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.pubg.imobile": {
+    "listed": "BGMI: FPS Battle Royale",
+    "name": "Battlegrounds Mobile India",
+    "source": "https://play.google.com/store/apps/details?id=com.pubg.imobile&hl=en&gl=IN",
+    "type": "Google Play"
+  },
+  "com.pubg.krmobile": {
+    "listed": "PUBG Mobile",
+    "name": "PUBG Mobile · KR",
+    "source": "https://play.google.com/store/apps/details?id=com.pubg.krmobile&hl=en&gl=KR",
+    "type": "Google Play"
+  },
+  "com.qidian.dldl.mi": {
+    "listed": "新斗罗大陆-海神贺八载",
+    "name": "新斗罗大陆 · Xiaomi",
+    "source": "https://app.mi.com/details?id=com.qidian.dldl.mi",
+    "type": "Xiaomi"
+  },
+  "com.qihoo360.ludashi.cooling": {
+    "name": "鲁大师降温神器",
+    "source": "https://www.danji100.com/app/149556.html",
+    "type": "reference"
+  },
+  "com.qiqi.game.dmmtwo.mi": {
+    "listed": "恐怖躲猫猫2",
+    "name": "恐怖躲猫猫 2 · Xiaomi",
+    "source": "https://app.mi.com/details?id=com.qiqi.game.dmmtwo.mi",
+    "type": "Xiaomi"
+  },
+  "com.qqgame.hlddz": {
+    "name": "欢乐斗地主",
+    "source": "https://app.mi.com/details?id=com.qqgame.hlddz",
+    "type": "Xiaomi"
+  },
+  "com.quicinc.vellamo": {
+    "name": "Vellamo",
+    "source": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Day_One_Master_Deck_Print_Final_v2.pdf#page=52",
+    "type": "reference"
+  },
+  "com.rekoo.pubgm": {
+    "listed": "PUBG MOBILE：絕地求生M",
+    "name": "PUBG Mobile · TW",
+    "source": "https://play.google.com/store/apps/details?id=com.rekoo.pubgm&hl=en&gl=TW",
+    "type": "Google Play"
+  },
+  "com.rightware.BasemarkOSII": {
+    "name": "Basemark OS II",
+    "source": "https://apkpure.net/basemark-os-platform-benchmark/com.rightware.BasemarkOSII/download",
+    "type": "reference"
+  },
+  "com.riotgames.league.wildrift": {
+    "listed": "League of Legends: Wild Rift",
+    "name": "Wild Rift · Global",
+    "source": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrift&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.riotgames.league.wildrifttw": {
+    "listed": "《英雄聯盟：激鬥峽谷》",
+    "name": "Wild Rift · TW",
+    "source": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrifttw&hl=en&gl=TW",
+    "type": "Google Play"
+  },
+  "com.riotgames.league.wildriftvn": {
+    "listed": "LMHT: Tốc Chiến",
+    "name": "Wild Rift · VN",
+    "source": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildriftvn&hl=en&gl=VN",
+    "type": "Google Play"
+  },
+  "com.roblox.client": {
+    "name": "Roblox",
+    "source": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.rubygames.assassin": {
+    "name": "Hunter Assassin",
+    "source": "https://play.google.com/store/apps/details?id=com.rubygames.assassin&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.sahibinden": {
+    "listed": "sahibinden #AlSatKiralaKesfet",
+    "name": "sahibinden.com: Emlak,Araba,Alışveriş ve Diğerleri",
+    "source": "https://play.google.com/store/apps/details?id=com.sahibinden&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.schibsted.bomnegocio.androidApp": {
+    "listed": "OLX: Compras Online e Vendas",
+    "name": "OLX · BR",
+    "source": "https://play.google.com/store/apps/details?id=com.schibsted.bomnegocio.androidApp&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.shopee.br": {
+    "listed": "Shopee: Compre de Tudo Online",
+    "name": "Shopee · BR",
+    "source": "https://play.google.com/store/apps/details?id=com.shopee.br&hl=en&gl=BR",
+    "type": "Google Play"
+  },
+  "com.shopee.id": {
+    "listed": "Shopee Indonesia",
+    "name": "Shopee · ID",
+    "source": "https://play.google.com/store/apps/details?id=com.shopee.id&hl=en&gl=ID",
+    "type": "Google Play"
+  },
+  "com.shopee.my": {
+    "listed": "Shopee CNY Huat Huat Sale",
+    "name": "Shopee · MY",
+    "source": "https://play.google.com/store/apps/details?id=com.shopee.my&hl=en&gl=MY",
+    "type": "Google Play"
+  },
+  "com.shopee.ph": {
+    "listed": "Shopee PH: Shop Online",
+    "name": "Shopee · PH",
+    "source": "https://play.google.com/store/apps/details?id=com.shopee.ph&hl=en&gl=PH",
+    "type": "Google Play"
+  },
+  "com.snapchat.android": {
+    "name": "Snapchat",
+    "source": "https://play.google.com/store/apps/details?id=com.snapchat.android&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.spotify.music": {
+    "listed": "Spotify: Music and Podcasts",
+    "name": "Spotify",
+    "source": "https://play.google.com/store/apps/details?id=com.spotify.music&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ss.android.article.news": {
+    "listed": "今日头条",
+    "name": "Toutiao · 今日头条",
+    "source": "https://app.mi.com/details?id=com.ss.android.article.news",
+    "type": "Xiaomi"
+  },
+  "com.ss.android.yumme.video": {
+    "listed": "抖音精选",
+    "name": "Douyin Select · 抖音精选",
+    "source": "https://app.mi.com/details?id=com.ss.android.yumme.video",
+    "type": "Xiaomi"
+  },
+  "com.studiowildcard.wardrumstudios.ark": {
+    "name": "ARK: Survival Evolved",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part2.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.studiowildcard.wardrumstudios.ark.ncr": {
+    "name": "ARK: Survival Evolved · NCR",
+    "source": "https://www.cr173.com/azyx/1485690.html",
+    "type": "reference"
+  },
+  "com.supercell.brawlstars": {
+    "listed": "Brawl Stars",
+    "name": "Brawl Stars · Global",
+    "source": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.supercell.hayday": {
+    "name": "Hay Day",
+    "source": "https://play.google.com/store/apps/details?id=com.supercell.hayday&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.t2ksports.nba2k18and": {
+    "name": "NBA 2K18",
+    "source": "https://www.wikidata.org/wiki/Q30203644",
+    "type": "reference"
+  },
+  "com.t2ksports.nba2k19and": {
+    "name": "NBA 2K19",
+    "source": "https://www.2kspecialist.net/2019/06/download-nba-2k19-for-android-mobile.html",
+    "type": "reference"
+  },
+  "com.taobao.taobao": {
+    "listed": "Taobao",
+    "name": "手机淘宝",
+    "source": "https://play.google.com/store/apps/details?id=com.taobao.taobao&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.tap4fun.ape.gplay": {
+    "listed": "Age of Apes",
+    "name": "🐒Age of Apes",
+    "source": "https://play.google.com/store/apps/details?id=com.tap4fun.ape.gplay&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.taxsee.driver": {
+    "name": "Taxsee Driver",
+    "source": "https://play.google.com/store/apps/details?id=com.taxsee.driver&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.tencent.af": {
+    "listed": "王牌战士",
+    "name": "王牌战士 · Ace Force",
+    "source": "https://sj.qq.com/appdetail/com.tencent.af",
+    "type": "Tencent"
+  },
+  "com.tencent.ig": {
+    "listed": "PUBG MOBILE",
+    "name": "PUBG Mobile · Global",
+    "source": "https://play.google.com/store/apps/details?id=com.tencent.ig&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.tencent.igce": {
+    "name": "PUBG Mobile · Beta",
+    "source": "https://www.myandroid.org/apps/com-tencent-igce",
+    "type": "reference"
+  },
+  "com.tencent.jkchess": {
+    "name": "金铲铲之战",
+    "source": "https://app.mi.com/details?id=com.tencent.jkchess",
+    "type": "Xiaomi"
+  },
+  "com.tencent.lolm": {
+    "listed": "英雄联盟手游",
+    "name": "League of Legends: Wild Rift · CN",
+    "source": "https://app.mi.com/details?id=com.tencent.lolm",
+    "type": "Xiaomi"
+  },
+  "com.tencent.mtt": {
+    "listed": "QQ浏览器",
+    "name": "QQ Browser",
+    "source": "https://app.mi.com/details?id=com.tencent.mtt",
+    "type": "Xiaomi"
+  },
+  "com.tencent.shootgame": {
+    "listed": "魂斗罗：归来",
+    "name": "Contra: Return · CN",
+    "source": "https://app.mi.com/details?id=com.tencent.shootgame",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.WePop": {
+    "name": "跑跑卡丁车官方竞速版",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.WePop",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.aceracer": {
+    "also": "FIRMWARE.md#audio",
+    "name": "Ace Racer · Tencent",
+    "source": "https://www.kxdw.com/android/75332.html",
+    "type": "reference"
+  },
+  "com.tencent.tmgp.bh3": {
+    "name": "Honkai Impact 3rd · Tencent",
+    "source": "https://www.apkmirror.com/apk/mihoyo-limited/%E5%B4%A9%E5%9D%8F3-2/%E5%B4%A9%E5%9D%8F3-2-8-0-0-release/%E5%B4%A9%E5%9D%8F3-8-0-0-android-apk-download/",
+    "type": "reference"
+  },
+  "com.tencent.tmgp.bh3.bilibili": {
+    "name": "Honkai Impact 3rd · Tencent / Bilibili",
+    "source": "FIRMWARE.md#catalog-ids",
+    "type": "family"
+  },
+  "com.tencent.tmgp.bh3.mi": {
+    "name": "Honkai Impact 3rd · Tencent / Xiaomi",
+    "source": "FIRMWARE.md#catalog-ids",
+    "type": "family"
+  },
+  "com.tencent.tmgp.cf": {
+    "listed": "穿越火线-枪战王者（火线新生）",
+    "name": "CrossFire · 枪战王者",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.cf",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.cod": {
+    "listed": "使命召唤手游",
+    "name": "Call of Duty: Mobile · CN",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.cod",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.codev": {
+    "also": "FIRMWARE.md#audio",
+    "listed": "无畏契约：源能行动",
+    "name": "VALORANT Mobile · CN",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.codev",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.codty": {
+    "name": "Call of Duty: Mobile · CN Test",
+    "source": "https://www.gamenice.com/azyx/476.html",
+    "type": "reference"
+  },
+  "com.tencent.tmgp.dwrg": {
+    "name": "Identity V · Tencent",
+    "source": "https://www.kxdw.com/android/89128.html",
+    "type": "reference"
+  },
+  "com.tencent.tmgp.projectg": {
+    "name": "和平精英 · Project G",
+    "source": "https://www.haodou.com/down/3055.html",
+    "type": "reference"
+  },
+  "com.tencent.tmgp.pubgm": {
+    "name": "PUBG: Marching · 全军出击",
+    "source": "https://www.apkmirror.com/apk/timi-studio-group/pubg-marching-%E7%BB%9D%E5%9C%B0%E6%B1%82%E7%94%9F-%E5%85%A8%E5%86%9B%E5%87%BA%E5%87%BB-formerly-pubg-army-attack/pubg-marching-%E7%BB%9D%E5%9C%B0%E6%B1%82%E7%94%9F-%E5%85%A8%E5%86%9B%E5%87%BA%E5%87%BB-formerly-pubg-army-attack-1-0-17-1-0-release/pubg-marching-%E7%BB%9D%E5%9C%B0%E6%B1%82%E7%94%9F-%E5%85%A8%E5%86%9B%E5%87%BA%E5%87%BB-formerly-pubg-army-attack-1-0-17-1-0-android-apk-download/",
+    "type": "reference"
+  },
+  "com.tencent.tmgp.pubgmhd": {
+    "also": "FIRMWARE.md#audio",
+    "listed": "和平精英：雪战冬日版本上线",
+    "name": "Game for Peace · 和平精英",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.pubgmhd",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.pubgmhdce": {
+    "name": "PUBG · PUBGMHDCE",
+    "source": "FIRMWARE.md#catalog-ids",
+    "type": "family"
+  },
+  "com.tencent.tmgp.qqx5": {
+    "listed": "QQ炫舞",
+    "name": "QQ 炫舞",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.qqx5",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.sgame": {
+    "listed": "王者荣耀",
+    "name": "Honor of Kings · CN",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.sgame",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.sgamece": {
+    "name": "Honor of Kings · CN Preview",
+    "source": "https://www.chushou.tv/room/680.html",
+    "type": "reference"
+  },
+  "com.tencent.tmgp.speedmobile": {
+    "listed": "QQ飞车",
+    "name": "QQ Speed · CN",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.speedmobile",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.speedmobileEx": {
+    "name": "QQ Speed · CN Preview",
+    "source": "https://www.vkxiazai.com/game/4724.html",
+    "type": "reference"
+  },
+  "com.tencent.tmgp.sskgame": {
+    "listed": "圣斗士星矢-官方正版(腾讯)",
+    "name": "Saint Seiya · Tencent",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.sskgame",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.supercell.brawlstars": {
+    "listed": "荒野乱斗",
+    "name": "Brawl Stars · Tencent",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.supercell.brawlstars",
+    "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.wdsj666": {
+    "name": "Minecraft · Tencent",
+    "source": "https://www.kxdw.com/android/85808.html",
+    "type": "reference"
+  },
+  "com.tencent.tmgp.wuxia": {
+    "listed": "天涯明月刀&middot;世界",
+    "name": "天涯明月刀 · 世界",
+    "source": "https://app.mi.com/details?id=com.tencent.tmgp.wuxia",
+    "type": "Xiaomi"
+  },
+  "com.tencent.videolite.android": {
+    "name": "Tencent Video Lite",
+    "source": "https://apkpure.net/cn/teng-xun-shi-pin-ji-su-ban/com.tencent.videolite.android/download",
+    "type": "reference"
+  },
+  "com.tiltingpoint.oregon.trail.settlers": {
+    "name": "The Oregon Trail: Boom Town",
+    "source": "https://chrome-stats.com/d/com.tiltingpoint.oregon.trail.settlers",
+    "type": "reference"
+  },
+  "com.tokopedia.tkpd": {
+    "listed": "Tokopedia Selalu Ada Selalu Bisa",
+    "name": "Tokopedia",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part3.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.truecaller": {
+    "listed": "Truecaller: Spam Call Blocker",
+    "name": "Truecaller: ID & spam block",
+    "source": "https://play.google.com/store/apps/details?id=com.truecaller&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.twitter.android": {
+    "listed": "X",
+    "name": "X (Twitter)",
+    "source": "https://play.google.com/store/apps/details?id=com.twitter.android&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ubercab": {
+    "listed": "Uber: Rides, eats, hotels",
+    "name": "Uber",
+    "source": "https://play.google.com/store/apps/details?id=com.ubercab&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ubercab.driver": {
+    "listed": "Uber - Driver: Drive & Deliver",
+    "name": "Uber Driver",
+    "source": "https://play.google.com/store/apps/details?id=com.ubercab.driver&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.unacademyapp": {
+    "listed": "Unacademy: Learn & Crack Exams",
+    "name": "Unacademy Learning App",
+    "source": "https://play.google.com/store/apps/details?id=com.unacademyapp&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.uzywpq.cqlzahm": {
+    "name": "AnTuTu Officer",
+    "source": "https://www.apkmirror.com/apk/antutu/antutu-officer/antutu-officer-4-3-android-apk-download/",
+    "type": "reference"
+  },
+  "com.viber.voip": {
+    "listed": "Rakuten Viber Messenger",
+    "name": "Viber Messenger - Free Video Calls & Group Chats",
+    "source": "https://play.google.com/store/apps/details?id=com.viber.voip&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.vitastudio.mahjong": {
+    "name": "Vita Mahjong",
+    "source": "https://play.google.com/store/apps/details?id=com.vitastudio.mahjong&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.vng.codmvn": {
+    "listed": "Call Of Duty: Mobile VN",
+    "name": "Call of Duty: Mobile · VN",
+    "source": "https://play.google.com/store/apps/details?id=com.vng.codmvn&hl=en&gl=VN",
+    "type": "Google Play"
+  },
+  "com.vng.pubgmobile": {
+    "listed": "PUBG Mobile VN",
+    "name": "PUBG Mobile · VN",
+    "source": "https://play.google.com/store/apps/details?id=com.vng.pubgmobile&hl=en&gl=VN",
+    "type": "Google Play"
+  },
+  "com.vuclip.viu": {
+    "listed": "Viu: Dramas, TV Shows & Movies",
+    "name": "Viu - Korean Dramas, Variety Shows, Originals",
+    "source": "https://play.google.com/store/apps/details?id=com.vuclip.viu&hl=en&gl=ID",
+    "type": "Google Play"
+  },
+  "com.whatsapp": {
+    "listed": "WhatsApp",
+    "name": "WhatsApp Messenger",
+    "source": "https://play.google.com/store/apps/details?id=com.whatsapp&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.whereismytrain.android": {
+    "listed": "Where is my Train",
+    "name": "Where is my Train : Indian Railway Train Status",
+    "source": "https://play.google.com/store/apps/details?id=com.whereismytrain.android&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.whereismytraingadi.trainstatus.livetrainlocation": {
+    "name": "Where Is My Train Live Status",
+    "source": "https://livetrainlocation.andro.io/",
+    "type": "reference"
+  },
+  "com.wildberries.ru": {
+    "name": "Wildberries",
+    "source": "https://play.google.com/store/apps/details?id=com.wildberries.ru&hl=en&gl=RU",
+    "type": "Google Play"
+  },
+  "com.wingjoy.massive": {
+    "name": "重返深渊",
+    "source": "https://www.downxia.com/downinfo/445517.html",
+    "type": "reference"
+  },
+  "com.xiaomi.calendar": {
+    "listed": "Mi Calendar",
+    "name": "Xiaomi Calendar",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part3.csv.tar.gz",
+    "type": "dataset"
+  },
+  "com.xiaomi.gamecenter": {
+    "listed": "游戏中心",
+    "name": "Xiaomi Game Center",
+    "source": "https://app.mi.com/details?id=com.xiaomi.gamecenter",
+    "type": "Xiaomi"
+  },
+  "com.xiaomi.scanner": {
+    "listed": "AI扫描",
+    "name": "Xiaomi Scanner",
+    "source": "https://app.mi.com/details?id=com.xiaomi.scanner",
+    "type": "Xiaomi"
+  },
+  "com.xunmeng.pinduoduo": {
+    "listed": "拼多多",
+    "name": "Pinduoduo",
+    "source": "https://app.mi.com/details?id=com.xunmeng.pinduoduo",
+    "type": "Xiaomi"
+  },
+  "com.youku.phone": {
+    "listed": "优酷视频-《疾风劲草》全网独播",
+    "name": "Youku",
+    "source": "https://app.mi.com/details?id=com.youku.phone",
+    "type": "Xiaomi"
+  },
+  "com.youzu.bs.mi": {
+    "listed": "荒野乱斗账号绑定工具",
+    "name": "荒野乱斗账号绑定工具 · Xiaomi",
+    "source": "https://app.mi.com/details?id=com.youzu.bs.mi",
+    "type": "Xiaomi"
+  },
+  "com.zeptolab.cats.google": {
+    "listed": "CATS: Crash Arena Turbo Stars",
+    "name": "CATS: Crash Arena Turbo Stars",
+    "source": "https://play.google.com/store/apps/details?id=com.zeptolab.cats.google&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.zouchumigong02.mi": {
+    "name": "走出迷宫 · Xiaomi",
+    "source": "https://m.ali213.net/android/492381.html",
+    "type": "reference"
+  },
+  "com.zynga.starwars.hunters": {
+    "name": "Star Wars: Hunters",
+    "source": "https://chrome-stats.com/d/com.zynga.starwars.hunters",
+    "type": "reference"
+  },
+  "com.zzkko": {
+    "listed": "SHEIN-Shopping Online",
+    "name": "SHEIN-Fashion Shopping Online",
+    "source": "https://play.google.com/store/apps/details?id=com.zzkko&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "eu.chainfire.cfbench": {
+    "name": "CF-Bench",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part1.csv.tar.gz",
+    "type": "dataset"
+  },
+  "eu.chainfire.perfmon": {
+    "listed": "PerfMon - Performance Monitor",
+    "name": "PerfMon · Chainfire",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part2.csv.tar.gz",
+    "type": "dataset"
+  },
+  "idm.internet.download.manager": {
+    "listed": "1DM: Browser & Video Download",
+    "name": "1DM: Privacy Browser, Video & Torrent Downloader",
+    "source": "https://play.google.com/store/apps/details?id=idm.internet.download.manager&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "iflix.play": {
+    "listed": "iflix: Asian & Local Dramas",
+    "name": "iflix - Movies & TV Series",
+    "source": "https://play.google.com/store/apps/details?id=iflix.play&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "in.amazon.mShop.android.shopping": {
+    "name": "Amazon India Shop, Pay, miniTV",
+    "source": "https://play.google.com/store/apps/details?id=in.amazon.mShop.android.shopping&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "in.upstox.app": {
+    "name": "Upstox Stocks IPO Mutual Funds",
+    "source": "https://play.google.com/store/apps/details?id=in.upstox.app&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "ir.divar": {
+    "name": "Divar",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part3.csv.tar.gz",
+    "type": "dataset"
+  },
+  "ir.medu.shad": {
+    "name": "SHAD · شاد",
+    "source": "https://t.me/s/Razavi_edu/31641",
+    "type": "reference"
+  },
+  "jp.konami.pesam": {
+    "listed": "eFootball",
+    "name": "eFootball PES 2021",
+    "source": "https://play.google.com/store/apps/details?id=jp.konami.pesam&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "jp.ne.ibis.ibispaintx.app": {
+    "name": "ibis Paint X",
+    "source": "https://play.google.com/store/apps/details?id=jp.ne.ibis.ibispaintx.app&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "mjtgylc.adh.mi": {
+    "name": "梦境甜瓜游乐场 · Xiaomi",
+    "source": "https://m-ali.gamehub.wiki/mjtgylc/",
+    "type": "reference"
+  },
+  "mrt.battery.health": {
+    "name": "Battery Doctor, Battery Life",
+    "source": "https://www.gamespot.com.cn/en/apps/6546",
+    "type": "reference"
+  },
+  "net.froemling.bombsquad": {
+    "name": "BombSquad",
+    "source": "https://play.google.com/store/apps/details?id=net.froemling.bombsquad&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "net.kishonti.gfxbench.gl.v40001.corporate": {
+    "name": "GFXBench GL · Corporate 40001",
+    "source": "FIRMWARE.md#catalog-ids",
+    "type": "family"
+  },
+  "net.kishonti.gfxbench.vulkan.v50000.corporate": {
+    "name": "GFXBench Vulkan · Corporate 50000",
+    "source": "https://github.com/Kishonti-Opensource/gfxbench/blob/main/doc/common/running_from_command_line.txt",
+    "type": "reference"
+  },
+  "net.kishonti.gfxbench.vulkan.v50005.corporate": {
+    "name": "GFXBench Vulkan · Corporate 50005",
+    "source": "https://android.googlesource.com/platform/frameworks/base/%2B/refs/tags/android-17.0.0_r1/core/res/res/values/config.xml",
+    "type": "reference"
+  },
+  "org.benchmark.demo": {
+    "name": "AI Benchmark",
+    "source": "https://play.google.com/store/apps/details?id=org.benchmark.demo&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "org.telegram.messenger": {
+    "name": "Telegram",
+    "source": "https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "org.xbet.client1": {
+    "name": "1xBet",
+    "source": "https://alphavi.co/guide/android-app-files/",
+    "type": "reference"
+  },
+  "org.zwanoo.android.speedtest": {
+    "name": "Speedtest by Ookla",
+    "source": "https://play.google.com/store/apps/details?id=org.zwanoo.android.speedtest&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "org.zwanoo.android.speedtest.china": {
+    "name": "Speedtest by Ookla · CN",
+    "source": "https://www.32r.com/app/111968.html",
+    "type": "reference"
+  },
+  "rs.in.luka.android.pi": {
+    "name": "Pi · Luka",
+    "source": "https://www.cs.cmu.edu/~satya/docdir/CMU-CS-15-139.pdf#page=16",
+    "type": "reference"
+  },
+  "ru.ozon.app.android": {
+    "listed": "OZON: товары, одежда, билеты",
+    "name": "OZON",
+    "source": "https://play.google.com/store/apps/details?id=ru.ozon.app.android&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "ru.yandex.yandexmaps": {
+    "listed": "Yandex Maps and Navigator",
+    "name": "Yandex.Maps – Transport, Navigation, City Guide",
+    "source": "https://play.google.com/store/apps/details?id=ru.yandex.yandexmaps&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "skynet.cputhrottlingtest": {
+    "name": "CPU Throttling Test",
+    "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part1.csv.tar.gz",
+    "type": "dataset"
+  },
+  "tldhz.adh.mi": {
+    "name": "套龙的汉子 · Xiaomi",
+    "source": "https://app-ali.gamehub.homes/android/541595.html",
+    "type": "reference"
+  },
+  "trendyol.com": {
+    "listed": "Trendyol - Online Alışveriş",
+    "name": "Trendyol - Online Shopping",
+    "source": "https://play.google.com/store/apps/details?id=trendyol.com&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "us.zoom.videomeetings": {
+    "listed": "Zoom Workplace",
+    "name": "ZOOM Cloud Meetings",
+    "source": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "xtdyd.adh.mi": {
+    "name": "夏天的乐队 · Xiaomi",
+    "source": "https://m-ali.gamehub.wiki/xtdld/",
+    "type": "reference"
+  },
+  "xyz.penpencil.physicswala": {
+    "listed": "PW - India's Learning Platform",
+    "name": "Physics Wallah",
+    "source": "https://play.google.com/store/apps/details?id=xyz.penpencil.physicswala&hl=en&gl=US",
+    "type": "Google Play"
+  }
+}

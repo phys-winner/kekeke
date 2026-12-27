@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.before.port">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+  <application android:label="org.before.port">
+    <activity android:name=".MainActivity" android:parentActivityName="Parent"/>
+    <activity android:name="MainActivity"/>
+    <activity android:name="Parent"/>
+    <activity android:name="org.other.Absolute"/>
+    <activity-alias android:name=".Alias" android:targetActivity=".MainActivity"/>
+    <activity-alias android:name="AliasTwo" android:targetActivity="Parent"/>
+    <meta-data android:name="MainActivity" android:value=".MainActivity"/>
+  </application>
+</manifest>

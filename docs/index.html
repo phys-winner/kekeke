@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>kekeke — смена пакета APK</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./pad.svg">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header><div class="wrap"><strong><img src="./pad.svg" alt="">kekeke</strong><span class="safe"><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6q1 7 9 10 8-3 9-10V6Z M8 12l3 3 5-6"/></svg><span data-i="local"></span></span><label class="locale"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span id="langLabel"></span><select id="lang"></select></label></div></header>
+<main class="wrap">
+<section class="hero">
+<div><h1><span data-i="title"></span> <em>APK</em></h1>
+<p data-i="intro"></p></div>
+<img src="./art.svg" alt="">
+</section>
+<div class="panel">
+<div class="grid single">
+<section>
+<h2><b>1</b><span data-i="source"></span></h2>
+<button id="drop" type="button">
+<svg viewBox="0 0 48 48"><path d="M11 5h17l10 10v26a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z" fill="white"/><path d="M27 5v11h11M23 35V21m-6 6 6-6 6 6"/></svg>
+<span id="filename"></span><span id="hint"></span>
+</button>
+<input type="file" id="file" accept=".apk,application/vnd.android.package-archive" hidden>
+<div id="info" hidden><label data-i="original"></label><output dir="ltr" id="original"></output></div>
+</section>
+<section id="options" hidden>
+<h2><b>2</b><span data-i="new"></span></h2>
+<label for="category" data-i="category"></label><select id="category"></select>
+<div id="apps"><label for="profile" data-i="profile"></label><select id="profile" dir="ltr"></select></div>
+<label for="target" data-i="name"></label>
+<input readonly id="target" dir="ltr" placeholder="org.example.game" autocomplete="off" autocapitalize="off" spellcheck="false">
+
+<p id="remembered" data-i="remembered" hidden></p><p class="warning" id="heat" data-i="heat" hidden></p>
+
+</section>
+</div>
+<div class="bottom" hidden>
+<p id="privacy" data-i="offline" hidden></p>
+<div role="status" id="status"></div>
+<button id="build" class="action" disabled hidden><span data-i="build"></span> <span>→</span></button>
+<a id="save" dir="ltr" hidden></a>
+</div>
+<progress hidden max="100"></progress>
+</div>
+<aside><span id="before"></span><a id="ports" href="https://github.com/stars/phys-winner/lists/pc-to-android-ports" target="_blank" rel="noopener noreferrer"></a><span id="after"></span></aside>
+<details id="evidence"><summary data-i="evidence"></summary>
+<p data-i="observation"></p>
+<ul>
+<li><a href="https://www.reddit.com/r/EmulationOnAndroid/comments/1xblifq/case_study_on_android_and_hyperos_cpu_boosting/" target="_blank" rel="noopener noreferrer">Xiaomi 17T Pro · HyperOS 3 · CPU Throttling Test</a>
+<p data-i="report"></p>
+</li>
+<li><a href="https://www.reddit.com/r/EmulationMediatekMali/comments/1y08bi1/i_changed_sakuras_package_name_to_antutu_on_my/" target="_blank" rel="noopener noreferrer">POCO X7 Pro · HyperOS 3 · Sakura → AnTuTu</a>
+<p data-i="story"></p><p data-i="caution"></p></li>
+<li>Xiaomi · POCO X7 Pro · <a href="https://www.mi.com/global/support/faq/details/KA-527973/" target="_blank" rel="noopener noreferrer">WildBoost</a> · <a href="https://www.mi.com/global/support/faq/details/KA-528038/" target="_blank" rel="noopener noreferrer">Game Turbo</a>
+<p data-i="official"></p></li>
+<li><a href="https://techxiaomi.com.br/en/firmware/51597" target="_blank" rel="noopener noreferrer">PowerKeeper · OS4.0.2.0.XOJMIXM · thermal_group</a>
+<p data-i="catalog"></p></li>
+</ul>
+<p data-i="limits"></p>
+</details>
+<details><summary data-i="help"></summary>
+<p dir="ltr"><a id="repo" href="https://github.com/phys-winner/kekeke" target="_blank" rel="noopener noreferrer">GitHub · phys-winner/kekeke</a> · <a href="https://github.com/phys-winner/kekeke/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a></p>
+<p data-i="support"></p><p data-i="about"></p>
+<p dir="ltr">Xiaomi / POCO / Redmi · POCO X7 Pro (rodin) · Global OS4.0.2.0.XOJMIXM · Android 17</p>
+<p data-i="groups"></p><code dir="ltr">PowerKeeper · rodin_intl · thermal_group</code>
+<p data-i="power"></p><code dir="ltr">power_app_cfg · SUPER CORE · SmartFPS · displayconfig · audio_thread_sched</code>
+</details>
+<details><summary data-i="risk"></summary>
+<p data-i="conflict"></p><p data-i="key" class="warning"></p><p data-i="private"></p><p data-i="update"></p><p data-i="data"></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://developer.android.com/google/play/app-updates">Android Developers</a></p></details>
+</main></body></html>
