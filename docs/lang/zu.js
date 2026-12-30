@@ -32,6 +32,7 @@ export default {
   "power": "Izilungiselelo zokusebenza",
   "games": "Imidlalo",
   "bench": "Ama-benchmarks kanye nokuhlolwa",
+  "rest": "Okunye",
   "risk": "Ukufakwa nokuvuselelwa",
   "key": "Wonke amakhophi asebenzisa ukhiye ofanayo wokuhlola womphakathi. Noma ubani angabhalisela ikhophi yakho. Faka kuphela amafayela onethemba lawo.",
   "private": "Ungaphinde usayine ikhophi ngesihluthulelo sakho usebenzisa amanye amathuluzi ngaphambi kokufakwa.",

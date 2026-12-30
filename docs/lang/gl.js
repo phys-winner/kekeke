@@ -32,6 +32,7 @@ export default {
   "power": "Configuración de rendemento",
   "games": "Xogos",
   "bench": "Probas de rendemento e tests",
+  "rest": "Outros",
   "risk": "Instalación e actualizacións",
   "key": "Todas as copias utilizan a mesma clave de proba pública. Calquera pode firmar unha actualización para a súa copia. Instala só arquivos en que confíes.",
   "private": "Pode firmar a copia de novo coa súa propia chave usando outras ferramentas antes da instalación.",

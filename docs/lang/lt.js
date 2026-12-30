@@ -32,6 +32,7 @@ export default {
   "power": "Darbo nustatymai",
   "games": "Žaidimai",
   "bench": "Našumo matavimai ir testai",
+  "rest": "Kita",
   "risk": "Įstatymas ir atnaujinimas",
   "key": "Visos kopijos naudoja tą patį viešą bandymo raktą. Kiekvienas gali pasirašyti jūsų kopijos atnaujinimą. Įdėkite tik patikimus failus.",
   "private": "Prieš įdiegdami kopiją galite vėl pasirašyti savo raktą naudodami kitus įrankius.",

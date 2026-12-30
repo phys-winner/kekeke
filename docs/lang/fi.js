@@ -32,6 +32,7 @@ export default {
   "power": "Toiminnan asetukset",
   "games": "Peliä",
   "bench": "Suorituskykymittaukset ja testit",
+  "rest": "Muut",
   "risk": "Asennus ja päivitys",
   "key": "Kaikilla kopioilla on sama avain. Kuka tahansa voi allekirjoittaa päivityksen. Aseta vain luotettavia tiedostoja.",
   "private": "Voit allekirjoittaa kopion omalla avaimellasi käyttämällä muita työkaluja ennen asennusta.",

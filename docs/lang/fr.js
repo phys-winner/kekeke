@@ -32,6 +32,7 @@ export default {
   "power": "Paramètres de performance",
   "games": "Jeux",
   "bench": "Benchmarks et tests",
+  "rest": "Autres",
   "risk": "Installation et mises à jour",
   "key": "Toutes les copies utilisent la même clé d'essai publique. Tout le monde peut signer une mise à jour pour votre copie. Installez uniquement des fichiers auxquels vous avez confiance.",
   "private": "Vous pouvez signer la copie à nouveau avec votre propre clé en utilisant d'autres outils avant l'installation.",

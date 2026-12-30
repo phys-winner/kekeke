@@ -32,6 +32,7 @@ export default {
   "power": "Nastavení výkonu",
   "games": "Hry",
   "bench": "Benchmarky a testy",
+  "rest": "Ostatní",
   "risk": "Instalace a aktualizace",
   "key": "Všechny kopie používají stejný veřejný testovací klíč. Každý může podepsat aktualizaci pro vaši kopii. Instalujte pouze soubory, kterým věříte.",
   "private": "Před instalací můžete kopii znovu podepsat vlastním klíčem pomocí jiných nástrojů.",

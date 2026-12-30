@@ -32,6 +32,7 @@ export default {
   "power": "Ustawienia wydajności",
   "games": "Gry",
   "bench": "Benchmarki i testy",
+  "rest": "Inne",
   "risk": "Instalacja i aktualizacje",
   "key": "Wszystkie kopie używają tego samego publicznego klucza testowego. Każdy może podpisać aktualizację. Zainstaluj tylko pliki, którym ufasz.",
   "private": "Możesz ponownie podpisywać kopię własnym kluczem za pomocą innych narzędzi przed instalacją.",

@@ -32,6 +32,7 @@ export default {
   "power": "Mga setting ng performance",
   "games": "Mga laro",
   "bench": "Mga benchmark at pagsubok",
+  "rest": "Iba pa",
   "risk": "Pag-install at pag-update",
   "key": "Ang lahat ng kopya ay gumagamit ng parehong pampublikong test key. Ang sinuman ay maaaring mag-sign ng isang update para sa iyong kopya. I-install lamang ang mga file na pinagkakatiwalaan mo.",
   "private": "Maaari mong siginhin muli ang kopya gamit ang iyong sariling susi gamit ang iba pang mga tool bago i-install.",

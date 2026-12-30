@@ -32,6 +32,7 @@ export default {
   "power": "A teljesítmény beállítása",
   "games": "Játékok",
   "bench": "Teljesítménymérések és tesztek",
+  "rest": "Egyéb",
   "risk": "Beépítés és frissítés",
   "key": "Minden másolat ugyanazt a nyilvános tesztkulcsot használja. Bárki aláírhatja a másolatát. Csak olyan fájlokat telepíts, amiben megbízol.",
   "private": "Újra aláírhatja a másolatot a saját kulcsával más eszközökkel a telepítés előtt.",

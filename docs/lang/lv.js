@@ -32,6 +32,7 @@ export default {
   "power": "Darbības iestatījumi",
   "games": "Spēles",
   "bench": "Veiktspējas mērījumi un testi",
+  "rest": "Citi",
   "risk": "Installacija un atjaunināšanās",
   "key": "Visos eksemplāros izmanto viens un tas pats publisko testu atslēgas. Katrs var parakstīt jūsu kopijas atjauninājumu. Instālējiet tikai failu, kam uzticēsiet.",
   "private": "Pirms uzstādīšanas varat atkārtoti parakstīt kopiju ar savu pašu atslēgu, izmantojot citus rīkus.",

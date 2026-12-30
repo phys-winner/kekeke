@@ -32,6 +32,7 @@ export default {
   "power": "Vendosjet e performancës",
   "games": "Lojra",
   "bench": "Vlerësimet dhe testet",
+  "rest": "Të tjera",
   "risk": "Instalimi dhe përditësimet",
   "key": "Të gjitha kopjat përdorin të njëjtin çelës publik të provës. Kushdo mund të nënshkruajë një përditësim për kopjen tuaj. Instalo vetëm skedarët që i besoni.",
   "private": "Ju mund ta nënshkroni përsëri kopjen me çelësin tuaj duke përdorur mjete të tjera para instalimit.",

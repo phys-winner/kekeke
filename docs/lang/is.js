@@ -32,6 +32,7 @@ export default {
   "power": "Uppfærslustöðvar",
   "games": "Leikir",
   "bench": "Mælingar og prófanir",
+  "rest": "Annað",
   "risk": "Uppsetning og uppfærslur",
   "key": "Allar afrit nota sama opinbera próf lykil. Allir geta skrifað undir uppfærslu fyrir afrit þitt. Settu aðeins skrá sem þú treystir.",
   "private": "Þú getur skrifað undir afrit aftur með eigin lykli með öðrum verkfærum áður en sett er upp.",

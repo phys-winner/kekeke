@@ -32,6 +32,7 @@ export default {
   "power": "Prestasieinstellings",
   "games": "Spele",
   "bench": "Benchmarks en toetse",
+  "rest": "Ander",
   "risk": "Installasie en opdaterings",
   "key": "Alle kopieë gebruik dieselfde openbare toetsleutel. Enigiemand kan 'n opdatering vir jou kopie onderteken. Installeer net lêers wat jy vertrou.",
   "private": "Jy kan die kopie weer met jou eie sleutel onderteken deur ander gereedskap te gebruik voordat jy dit installeer.",

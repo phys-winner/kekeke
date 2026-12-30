@@ -32,6 +32,7 @@ export default {
   "power": "Performans ayarları",
   "games": "Oyunlar",
   "bench": "Performans ölçümleri ve testler",
+  "rest": "Diğer",
   "risk": "Kurulum ve güncellemeler",
   "key": "Tüm kopyalar aynı kamu test anahtarını kullanıyor. Herkes kopya için bir güncelleme imzalayabilir. Sadece güvendiğin dosyaları yükle.",
   "private": "Kurulmadan önce başka araçlar kullanarak kendi anahtarınızla kopya tekrar imzalayabilirsiniz.",

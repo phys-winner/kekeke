@@ -1,14 +1,13 @@
 import locales from './translations.js'
 
-let engine,openAPK,valid,groups,lists,catalog
+let engine,openAPK,valid,benchmarks,catalog
 function prepare(){
   return engine??=Promise.all([
-    import('./apk.js'),import('./binary.js'),import('./profiles.js'),import('./catalog.js')
-  ]).then(([apk,binary,g,c])=>{
+    import('./apk.js'),import('./binary.js'),import('./catalog.js')
+  ]).then(([apk,binary,c])=>{
     openAPK=apk.openAPK
     valid=binary.valid
-    groups=g.default
-    lists=c.lists
+    benchmarks=c.benchmarks
     catalog=c.bindCatalog({category,profile,target,defaultProfile,refresh,remembered:el('remembered')})
   })
 }
@@ -41,7 +40,7 @@ function size(n){
   return new Intl.NumberFormat(document.documentElement.lang,{maximumFractionDigits:1}).format(n/(small?1024:1048576))+(small?' KiB':' MiB')
 }
 function renderFile(){
-  for(const area of [el('options'),el('info')])area.hidden=!apk
+  for(const area of [el('options'),el('info'),document.querySelector('.filters')])area.hidden=!apk
   document.querySelector('.grid').classList.toggle('single',!apk)
   build.hidden=!apk || !!url
   el('privacy').hidden=!apk || !!statusKey
@@ -106,7 +105,7 @@ async function language(){
   el('after').textContent=after
   renderFile()
   message(statusKey,error)
-  if(lists)catalog.categories(t)
+  if(catalog)catalog.categories(t)
 }
 lang.onchange=()=>{
   language().then(()=>{
@@ -131,9 +130,9 @@ function refresh(){
   save.removeAttribute('download')
   save.textContent=''
   build.hidden=!apk
-  if(!groups){message('');return}
+  if(!catalog){message('');return}
   const name=target.value
-  el('heat').hidden=!(/antutu/i.test(name)||lists.bench.includes(name)||lists['OnePlus · bench'].includes(name))
+  el('heat').hidden=!(/antutu/i.test(name)||benchmarks.has(name))
   target.setAttribute('aria-invalid',String(!!problem()))
   const issue=apk?problem():''
   message(issue,!!issue)
@@ -148,7 +147,6 @@ profile.onchange=()=>{
 }
 target.oninput=()=>{
   el('remembered').hidden=true
-  profile.value=lists[category.value]?.includes(target.value)?target.value:''
   refresh()
 }
 async function select(f){
@@ -173,8 +171,8 @@ async function select(f){
   }catch(e){
     source=null
     state='empty'
-    if(!groups)engine=null
-    message(!groups?'fail':e.message==='crc'?'crc':'bad',true)
+    if(!catalog)engine=null
+    message(!catalog?'fail':e.message==='crc'?'crc':'bad',true)
   }finally{el('hint').classList.remove('active');renderFile();lock(false)}
 }
 drop.onclick=()=>{

@@ -17,11 +17,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if not path.startswith("/project/"): return str(Path("absent"))
         return super().translate_path("/docs/"+path[9:])
 
-STAR=" ⭐"
+STAR="⭐ "
 def check_default(page):
     assert page.input_value("#category")=="bench"
     assert page.input_value("#profile")==page.input_value("#target")=="com.antutu.ABenchMark"
-    assert page.locator("#profile option:checked").inner_text()=="AnTuTu Benchmark"+STAR
+    assert page.locator("#profile option:checked").inner_text()==STAR+"AnTuTu Benchmark"
     assert not page.is_editable("#target") and page.is_hidden("#remembered")
     assert page.is_visible("#heat")
 
@@ -116,8 +116,8 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
         if mobile:page.emulate_media(color_scheme="dark")
         assert page.title().startswith("kekeke") and page.inner_text("header strong")=="kekeke"
         assert page.locator('a[href="https://github.com/phys-winner/kekeke"]').count()==1
-        assert page.is_checked("#hyper") and page.is_checked("#plus")
-        assert page.evaluate("document.querySelector('.filters').getBoundingClientRect().top>=document.querySelector('.panel').getBoundingClientRect().bottom")
+        assert page.is_hidden(".filters") and page.is_checked("#hyper") and page.is_checked("#oxygen")
+        assert not page.locator('a[href$="LICENSE"]').count()
         assert not page.locator("header a").count() and page.locator("aside a").count()==2
         github=page.locator("aside > a:last-child")
         assert github.is_visible() and github.inner_text()=="Исходный код"
@@ -195,68 +195,82 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
                 assert page.inner_text("#original")==before and page.is_visible("#options")
             page.click("#evidence summary")
             dates=json.loads(Path('docs/dates.js').read_text(encoding="utf8")[15:])
-            categories=page.locator("#category option").evaluate_all("items=>items.map(x=>x.value)")
-            assert not set(categories).intersection(["class0","camera","navigation","video","demo","huanji","evaluation","arvr"])
-            assert categories.count("bench")==1
+            menu=lambda:page.locator("#category option").evaluate_all("items=>items.map(x=>x.value)")
+            state=lambda:(page.input_value("#category"),page.input_value("#target"))
+            categories=menu()
             names=json.loads(Path("docs/names.js").read_text(encoding="utf8")[15:])
             groups=json.loads(Path("docs/profiles.js").read_text(encoding="utf8")[15:])
             oneplus=json.loads(Path("docs/oneplus.js").read_text(encoding="utf8")[15:])
-            assert {"OnePlus · "+key for key in oneplus}<=set(categories)
-            assert page.locator('[data-i="sign"]').count()==0
-            hidden=["class0","camera","navigation","video","demo","huanji"]
-            both=set(sum((v for k,v in groups.items() if k not in hidden),[]))&set(sum(oneplus.values(),[]))
-            assert "com.antutu.ABenchMark" in both
-            for category in categories:
-                if category=="custom":continue
-                page.select_option("#category",category)
-                options=page.locator("#profile option").evaluate_all("items=>items.map(x=>[x.value,x.text])")
-                order=[dates.get(package,{}).get("date","9999") for package,_ in options]
-                assert order==sorted(order) and not any(re.search(r'\d{4}-\d{2}',s) for _,s in options)
-                assert all(names.get(k,k)+(STAR if k in both else "")==label for k,label in options)
-                assert len(options)==len(set(k for k,_ in options))
-                if category=="bench":
-                    assert set(k for k,_ in options)==set(groups["evaluation"]+groups["arvr"])
-                if category.startswith("OnePlus · "):
-                    assert set(k for k,_ in options)==set(oneplus[category.removeprefix("OnePlus · ")])
-                    assert page.is_visible("#heat") or category!="OnePlus · bench"
-                assert page.input_value("#target")==options[0][0]
+            pick=lambda source,*keys:set(sum((source[key] for key in keys),[]))
+            only={"HyperOS":["power_app_cfg","SUPER CORE","game_app_category_emotion","game_app_category_night","packageForNativeThread"],"OxygenOS":["Refresh Rate","ColorX"]}
+            lists={"games":{"HyperOS":pick(groups,"game","game2","pubg","yuanshen"),"OxygenOS":pick(oneplus,"thermal_control","Game Space")},
+                   "bench":{"HyperOS":pick(groups,"evaluation","arvr"),"OxygenOS":pick(oneplus,"bench")}}
+            lists.update({key:{"HyperOS":set(groups[key])} for key in only["HyperOS"]})
+            lists.update({key:{"OxygenOS":set(oneplus[key])} for key in only["OxygenOS"]})
+            known={firmware:set().union(*(item.get(firmware,set()) for item in lists.values())) for firmware in only}
+            both=known["HyperOS"]&known["OxygenOS"]
+            popular={"com.mobile.legends","com.tencent.ig","com.activision.callofduty.shooter","com.kiloo.subwaysurf","com.miHoYo.GenshinImpact"}
+            lists["quick"]={firmware:popular&known[firmware] for firmware in only}
+            assert "com.antutu.ABenchMark" in both and popular<=known["HyperOS"]|known["OxygenOS"]
+            assert categories==["quick","custom","games","bench",*only["HyperOS"],*only["OxygenOS"]]
+            assert page.locator("#category optgroup").count()==1
+            assert page.is_visible(".filters") and page.is_visible("#both")
+            assert page.evaluate("document.querySelector('.filters').getBoundingClientRect().top>=document.querySelector('.panel').getBoundingClientRect().bottom")
+            def check_lists(firmware):
+                stars=both if len(firmware)==2 else set()
+                for category in menu():
+                    if category=="custom":continue
+                    page.select_option("#category",category)
+                    options=page.locator("#profile option").evaluate_all("items=>items.map(x=>[x.value,x.text])")
+                    ids=[package for package,_ in options]
+                    assert len(ids)==len(set(ids)) and set(ids)==set().union(*(lists[category].get(f,set()) for f in firmware)),category
+                    order=[(package not in stars,dates.get(package,{}).get("date","9999")) for package in ids]
+                    assert order==sorted(order) and not any(re.search(r'\d{4}-\d{2}',label) for _,label in options)
+                    assert all((STAR if package in stars else "")+names.get(package,package)==label for package,label in options)
+                    assert page.input_value("#target")==ids[0]
+                    if category=="bench":assert page.is_visible("#heat")
+            check_lists(["HyperOS","OxygenOS"])
             for language in ["fr","de","ja","he","zh-Hant","sr-Latn","ar" if mobile else "ru"]:
                 page.select_option("#lang",language)
                 page.wait_for_selector(f"html[lang='{language}']")
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),language
-            menu=lambda:page.locator("#category option").evaluate_all("items=>items.map(x=>x.value)")
-            state=lambda:(page.input_value("#category"),page.input_value("#target"))
             page.select_option("#category","bench")
             page.select_option("#profile","com.antutu.ABenchMark")
             page.uncheck("#hyper")
-            assert set(menu())=={"quick","custom"}|{"OnePlus · "+key for key in oneplus}
-            assert state()==("OnePlus · bench","com.antutu.ABenchMark")
-            page.select_option("#profile","com.primatelabs.geekbench7")
+            assert menu()==["quick","custom","games","bench",*only["OxygenOS"]] and page.is_hidden("#both")
+            assert state()==("bench","com.antutu.ABenchMark")
+            check_lists(["OxygenOS"])
+            # Turning off the last firmware turns the other one on.
+            page.click("#oxygen")
+            assert page.is_checked("#hyper") and not page.is_checked("#oxygen")
+            assert menu()==["quick","custom","games","bench",*only["HyperOS"]] and page.input_value("#target")==page.input_value("#profile")!=""
+            check_lists(["HyperOS"])
+            page.click("#hyper")
+            assert page.is_checked("#oxygen") and not page.is_checked("#hyper")
+            page.select_option("#category","custom")
+            page.fill("#target","my.own.name")
             page.check("#hyper")
-            assert menu()==categories and state()==("OnePlus · bench","com.primatelabs.geekbench7")
-            page.uncheck("#plus")
-            assert menu()==[key for key in categories if not key.startswith("OnePlus · ")]
-            assert page.input_value("#category")=="bench" and page.input_value("#target")==page.input_value("#profile")!=""
-            before=page.input_value("#target")
-            page.uncheck("#hyper")
-            assert menu()==["custom"] and state()==("custom",before) and page.is_editable("#target")
-            page.check("#hyper")
-            # A saved name must return even when its filter is off.
+            assert state()==("custom","my.own.name") and page.is_visible("#both") and menu()==categories
+            # Saved names must return with a filter off and from categories that no longer exist.
             key="kekeke.last."+page.inner_text("#original")
             saved=page.evaluate("key=>localStorage.getItem(key)",key)
-            page.evaluate("([key,value])=>localStorage.setItem(key,value)",[key,json.dumps({"target":"com.primatelabs.geekbench7","category":"OnePlus · bench"})])
-            page.evaluate("window.slowReads=2")
-            page.set_input_files("#file",str(upload))
-            page.wait_for_selector("#remembered:visible")
-            assert page.is_checked("#plus") and state()==("OnePlus · bench","com.primatelabs.geekbench7")
+            dropped=next(package for package in groups["list60"] if package not in known["HyperOS"]|known["OxygenOS"])
+            for old,package,expected in [("OnePlus · bench","com.primatelabs.geekbench7","bench"),("list60",dropped,"custom")]:
+                page.evaluate("([key,value])=>localStorage.setItem(key,value)",[key,json.dumps({"target":package,"category":old})])
+                if page.is_checked("#oxygen"):page.uncheck("#oxygen")
+                page.evaluate("window.slowReads=2")
+                page.set_input_files("#file",str(upload))
+                page.wait_for_selector("#remembered:visible")
+                assert state()==(expected,package) and page.is_checked("#oxygen")==(expected=="bench")
+            page.check("#oxygen")
             page.evaluate("([key,value])=>value===null?localStorage.removeItem(key):localStorage.setItem(key,value)",[key,saved])
-            page.select_option("#category","game")
+            page.select_option("#category","games")
             assert page.input_value("#target")==page.input_value("#profile")
             assert page.get_attribute("#target","readonly") is not None
             page.select_option("#category","bench")
             page.select_option("#profile","com.antutu.ABenchMark")
             assert page.is_visible("#heat") and page.input_value("#target")=="com.antutu.ABenchMark"
-            assert page.locator("#profile option:checked").inner_text()=="AnTuTu Benchmark"+STAR
+            assert page.locator("#profile option:checked").inner_text()==STAR+"AnTuTu Benchmark"
             assert not page.evaluate("localStorage.getItem('kekeke.last.org.before.port')")
         page.select_option("#category","custom")
         assert page.is_editable("#target") and page.is_hidden("#profile")
@@ -316,7 +330,7 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
             second=Path(tmp)/"again.apk"
             again.value.save_as(second)
             assert filecmp.cmp(dest,second,shallow=False) and initial==page.get_attribute("#save","href")
-            page.select_option("#category","pubg")
+            page.select_option("#category","games")
             assert page.is_hidden("#save") and not page.get_attribute("#save","href")
             page.reload()
             page.wait_for_selector("#drop:enabled")

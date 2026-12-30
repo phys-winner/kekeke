@@ -32,6 +32,7 @@ export default {
   "power": "Leistungseinrichtungen",
   "games": "Spiele",
   "bench": "Benchmarks und Tests",
+  "rest": "Sonstiges",
   "risk": "Installation und Aktualisierung",
   "key": "Alle Kopien verwenden den gleichen öffentlichen Testschlüssel. Jeder kann eine Aktualisierung für Ihre Kopie unterschreiben. Installieren Sie nur Dateien, denen Sie vertrauen.",
   "private": "Sie können die Kopie erneut mit Ihrem eigenen Schlüssel unter Verwendung anderer Werkzeuge vor der Installation unterschreiben.",

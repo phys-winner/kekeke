@@ -32,6 +32,7 @@ export default {
   "power": "Prestationsinställningar",
   "games": "Spel",
   "bench": "Benchmarks och tester",
+  "rest": "Övrigt",
   "risk": "Installation och uppdateringar",
   "key": "Alla kopior använder samma offentliga testnyckel. Vem som helst kan skriva under en uppdatering för din kopia. Installa bara filer du litar på.",
   "private": "Du kan skriva under kopien igen med din egen nyckel med hjälp av andra verktyg innan installationen.",

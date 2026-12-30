@@ -32,9 +32,9 @@ After a successful build, the browser saves the category and target ID under `ke
 
 The editor never writes the APK, its filename, or its contents to `localStorage`. Storage is scoped to the browser origin. Different GitHub Pages projects owned by the same account may share an origin. Clearing site data removes saved mappings. If storage is unavailable, you can still build copies without saving your choices. Select the output filename again to download the same copy without rebuilding.
 
-The menu contains 540 unique packages, 335 from HyperOS (POCO X7 Pro) and 268 from OxygenOS (OnePlus 15), with 63 in both. The HyperOS **Benchmarks and tests** category combines two lists while preserving the original profile mappings. Public sources provide names for 401 IDs, comments in the OnePlus firmware for 94, and technical family labels for 9. The remaining 36 show the exact package ID. See the [sources for app names](catalog-sources.json), [examples of actual HyperOS settings](FIRMWARE.md), and the [OnePlus lists compared with HyperOS](FIRMWARE-ONEPLUS.md) (both in Russian).
+The menu contains 432 unique packages, 226 from HyperOS (POCO X7 Pro) and 268 from OxygenOS (OnePlus 15), with 62 in both. **Games** and **Benchmarks and tests** combine similar lists from both firmwares. Settings found in only one of them are under **Other**. Public sources provide names for 293 IDs, comments in the OnePlus firmware for 94, and technical family labels for 9. The remaining 36 show the exact package ID. See the [sources for app names](catalog-sources.json), [examples of actual HyperOS settings](FIRMWARE.md), and the [OnePlus lists compared with HyperOS](FIRMWARE-ONEPLUS.md) (both in Russian).
 
-The **HyperOS** and **OnePlus · OxygenOS** switches below the editor show or hide the lists of each firmware. Both are on by default. ⭐ marks apps found in the menu lists of both. If a saved name belongs to a hidden list, the editor turns the switches back on to restore it.
+After you select an APK, the **HyperOS** and **OxygenOS** switches appear below the editor and filter the lists by firmware. Both are on by default. Turning off the last one turns the other on. While both are on, apps found in both firmwares are marked with ⭐ and shown first. If a saved name belongs to a hidden list, the editor turns both switches on to restore it.
 
 ## Installation and signing
 

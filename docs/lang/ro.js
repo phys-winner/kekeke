@@ -32,6 +32,7 @@ export default {
   "power": "Setări de performanță",
   "games": "Jocuri",
   "bench": "Benchmarkuri și teste",
+  "rest": "Altele",
   "risk": "Instalare și actualizări",
   "key": "Toate copiile folosesc aceeaşi cheie publică de testare. Oricine poate semna o actualizare pentru copie. Instalaţi numai fişiere în care aveţi încredere.",
   "private": "Puteți semna copia din nou cu propria dvs. cheie folosind alte instrumente înainte de instalare.",

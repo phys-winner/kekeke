@@ -32,6 +32,7 @@ export default {
   "power": "Præstationsindstillinger",
   "games": "Spil",
   "bench": "Benchmarks og tests",
+  "rest": "Andet",
   "risk": "Installation og ajourføring",
   "key": "Alle kopier bruger den samme offentlige testnøgle. Alle kan underskrive en opdatering. Installer kun filer, du stoler på.",
   "private": "Du kan underskrive kopien igen med din egen nøgle ved hjælp af andre værktøjer før installation.",

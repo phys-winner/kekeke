@@ -32,6 +32,7 @@ export default {
   "power": "Eraginkortasunaren ezarpenak",
   "games": "Jokoak",
   "bench": "Benchmarks eta probak",
+  "rest": "Beste batzuk",
   "risk": "Instalazioa eta eguneratzeak",
   "key": "Kopia guztiek testu-gakoa erabiltzen dute. Edonork sinatu dezake eguneratze bat. Fidatzen zareten artxiboak bakarrik instalatu.",
   "private": "Kopia berriro sinatu dezakezu zure giltzarekin instalazioaren aurretik beste tresna batzuekin.",

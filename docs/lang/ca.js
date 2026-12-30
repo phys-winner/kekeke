@@ -32,6 +32,7 @@ export default {
   "power": "Configuracions de rendiment",
   "games": "Jocs",
   "bench": "Proves de rendiment i tests",
+  "rest": "Altres",
   "risk": "Installació i actualitzacions",
   "key": "Totes les còpies utilitzen la mateixa clau de prova pública. Qualsevol pot signar una actualització per a la seva còpia. Installa només arxius de confiança.",
   "private": "Pots signar de nou la còpia amb la teva pròpia clau utilitzant altres eines abans de la instal·lació.",

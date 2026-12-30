@@ -32,6 +32,7 @@ export default {
   "power": "Performans parametrləri",
   "games": "Oyunlar",
   "bench": "Bençmarklar və testlər",
+  "rest": "Digər",
   "risk": "quraşdırma və yeniləmələr",
   "key": "Bütün nüsxələrdə eyni ictimai test açarı istifadə olunur. Hər kəs nüsxəniz üçün yeniləmə imzalaya bilər. Yalnız etibar etdiyiniz faylları quraşdırın.",
   "private": "Qurulmadan əvvəl digər vasitələrdən istifadə edərək öz açarınızla yenidən nüsxəni imzalaya bilərsiniz.",

@@ -32,6 +32,7 @@ export default {
   "power": "Postavljanja performanse",
   "games": "Igri",
   "bench": "Merenja performansi i testovi",
+  "rest": "Ostalo",
   "risk": "Instalacija i ažuriranja",
   "key": "Sve kopije koriste isti javni test ključ. Svako može potpisati ažuriranje za vašu kopiju. Instalirajte samo datoteke kojima verujete.",
   "private": "Možete ponovo potpisati kopiju svojim ključem koristeći druge alate pre instalacije.",

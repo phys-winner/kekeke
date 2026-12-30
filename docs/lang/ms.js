@@ -32,6 +32,7 @@ export default {
   "power": "Tetapan prestasi",
   "games": "Permainan",
   "bench": "Penanda aras dan ujian",
+  "rest": "Lain-lain",
   "risk": "Pemasangan dan kemas kini",
   "key": "Semua salinan menggunakan kunci ujian awam yang sama. Siapa sahaja boleh menandatangani kemas kini untuk salinan anda. Instal hanya fail yang anda percayai.",
   "private": "Anda boleh menandatangani semula salinan dengan kunci anda sendiri menggunakan alat lain sebelum pemasangan.",

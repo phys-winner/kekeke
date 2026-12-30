@@ -32,6 +32,7 @@ export default {
   "power": "Pengaturan kinerja",
   "games": "Permainan",
   "bench": "Tolok ukur dan pengujian",
+  "rest": "Lainnya",
   "risk": "Instalasi dan pembaruan",
   "key": "Semua salinan menggunakan kunci tes umum yang sama. Siapa pun bisa menandatangani update untuk salinan Anda. Menginstal hanya file yang Anda percayai.",
   "private": "Anda dapat menandatangani salinan lagi dengan kunci Anda sendiri menggunakan alat lain sebelum instalasi.",

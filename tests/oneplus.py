@@ -94,10 +94,8 @@ add("mpam_topApps",path,"topApps[].packageName",[a["packageName"] for a in json.
 shown={
     "bench":["thermal_benchmarks"],
     "thermal_control":["thermal_late"],
-    "refresh_rate · 7":["refresh_rate_7"],
-    "refresh_rate · 4":["refresh_rate_4"],
-    "refresh_rate · 3":["refresh_rate_3_locked"],
     "Game Space":["games_default_open"],
+    "Refresh Rate":["refresh_rate_7","refresh_rate_4","refresh_rate_3_locked"],
     "ColorX":["colorx_ofrc_1_0_white_list","colorx_ofrc_2_0_white_list","colorx_edr3_white_list","colorx_edr3_white_list_v2"],
 }
 out={k:sorted(set(sum((lists[i]["packages"] for i in v),[])),key=str.lower) for k,v in shown.items()}
@@ -119,5 +117,5 @@ games=union(hyper,["game","game2","pubg","yuanshen"])
 a,b=compare("Thermal games",games,out["thermal_control"]);print(" common",sorted(a&b))
 a,b=compare("Thermal, all specific",sum((v for k,v in hyper.items() if k in ["game","game2","pubg","yuanshen","evaluation","arvr","class0","camera","navigation","video","demo","huanji"]),[]),sum((e["packages"] for e in thermal["specific"]),[]))
 compare("All lists",sum(hyper.values(),[]),everything)
-compare("Shown on the site",sum((v for k,v in hyper.items() if k not in ["class0","camera","navigation","video","demo","huanji"]),[]),sum(out.values(),[]))
+compare("Shown on the site",sum((v for k,v in hyper.items() if k not in ["class0","camera","navigation","video","demo","huanji","list60","list60_game"]),[]),sum(out.values(),[]))
 print("com.antutu.ABenchMark:",[k for k,v in lists.items() if "com.antutu.ABenchMark" in v["packages"]],"| HyperOS",[k for k,v in hyper.items() if "com.antutu.ABenchMark" in v])

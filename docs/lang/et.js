@@ -32,6 +32,7 @@ export default {
   "power": "Töötlusseadmed",
   "games": "Mängud",
   "bench": "Jõudlusmõõtmised ja testid",
+  "rest": "Muu",
   "risk": "Installaatsioon ja uuendused",
   "key": "Kõik koopiad kasutavad sama avalikku testi võtmet. Igaüks võib kirjutada alla oma koopia värskendamiseks. Installeeri ainult failid, mida usaldad.",
   "private": "Enne installatsiooni saate oma võti abil uuesti alla kirjutada.",

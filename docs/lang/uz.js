@@ -32,6 +32,7 @@ export default {
   "power": "Ishlab chiqarish parametrlari",
   "games": "O'yinlar",
   "bench": "Unumdorlik sinovlari va testlar",
+  "rest": "Boshqa",
   "risk": "Oʻrnatish va yangilanishlar",
   "key": "Har bir nusxada bir xil ommaviy test kalitidan foydalanilgan. Har kim sizning nusxangiz uchun yangilanishni imzolashi mumkin. Faqat ishonchingiz komil fayllarni o'rnating.",
   "private": "Ko'chirishni o'zingizning kalitingiz bilan o'rnatishdan oldin boshqa vositalar yordamida qayta imzolashingiz mumkin.",

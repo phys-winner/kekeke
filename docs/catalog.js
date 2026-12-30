@@ -1,36 +1,33 @@
 import names from './names.js'
 import dates from './dates.js'
-import groups from './profiles.js'
-import oneplus from './oneplus.js'
+import hyper from './profiles.js'
+import oxygen from './oneplus.js'
 import {valid} from './binary.js'
 
 const popular=['com.mobile.legends','com.tencent.ig','com.activision.callofduty.shooter','com.kiloo.subwaysurf','com.miHoYo.GenshinImpact']
+const pick=(groups,...keys)=>[...new Set(keys.flatMap(key=>groups[key]))]
+// Every category keeps one list per firmware, so the switches can filter it.
+const lists={
+  games:{HyperOS:pick(hyper,'game','game2','pubg','yuanshen'),OxygenOS:pick(oxygen,'thermal_control','Game Space')},
+  bench:{HyperOS:pick(hyper,'evaluation','arvr'),OxygenOS:pick(oxygen,'bench')}
+}
+// Settings that exist in one firmware only.
+const rest=['power_app_cfg','SUPER CORE','game_app_category_emotion','game_app_category_night','packageForNativeThread','Refresh Rate','ColorX']
+for(const key of rest)lists[key]=oxygen[key]?{OxygenOS:oxygen[key]}:{HyperOS:hyper[key]}
+const known={}
+for(const os of ['HyperOS','OxygenOS'])known[os]=new Set(Object.values(lists).flatMap(list=>list[os]||[]))
+lists.quick={}
+for(const os in known)lists.quick[os]=popular.filter(name=>known[os].has(name))
+export const benchmarks=new Set(Object.values(lists.bench).flat())
 
-const hyper={
-  games:['game','game2','pubg','yuanshen'],
-  power:['power_app_cfg','SUPER CORE','list60_game','list60','game_app_category_emotion','game_app_category_night','packageForNativeThread']
-}
-const plus='OnePlus · '
-const sections={
-  HyperOS:hyper,
-  OnePlus:{
-    games:['thermal_control','Game Space'],
-    power:['refresh_rate · 7','refresh_rate · 4','refresh_rate · 3','ColorX']
-  }
-}
-export const lists={quick:popular,...groups,bench:[...new Set([...groups.evaluation,...groups.arvr])]}
-for(const [key,list] of Object.entries(oneplus))lists[plus+key]=list
-const known={
-  HyperOS:new Set([...Object.values(hyper).flat(),'bench'].flatMap(key=>lists[key])),
-  OnePlus:new Set(Object.values(oneplus).flat())
-}
-const brandOf=key=>key.startsWith(plus)?'OnePlus':'HyperOS'
-const shared=name=>known.HyperOS.has(name)&&known.OnePlus.has(name)
 export function bindCatalog({category,profile,target,remembered,defaultProfile,refresh}){
   let text
-  const filters={HyperOS:document.getElementById('hyper'),OnePlus:document.getElementById('plus')}
-  for(const box of Object.values(filters))box.onchange=()=>{
-    if(!text)return
+  const el=id=>document.getElementById(id)
+  const filters={HyperOS:el('hyper'),OxygenOS:el('oxygen')}
+  const boxes=Object.values(filters)
+  for(const box of boxes)box.onchange=()=>{
+    // One firmware always stays on.
+    if(!box.checked)boxes.find(other=>other!==box).checked=true
     categories(text)
     if(category.value==='custom')return
     if(!profile.value)profiles()
@@ -39,48 +36,33 @@ export function bindCatalog({category,profile,target,remembered,defaultProfile,r
     target.value=profile.value
     refresh()
   }
-  function visible(key){
-    const list=lists[key]||[]
-    if(key==='quick')return list.filter(name=>Object.keys(known).some(brand=>filters[brand].checked&&known[brand].has(name)))
-    return filters[brandOf(key)].checked?list:[]
-  }
+  const all=()=>boxes.every(box=>box.checked)
+  const visible=key=>[...new Set(Object.keys(filters).flatMap(os=>filters[os].checked&&lists[key]?.[os]||[]))]
+  const starred=name=>all()&&known.HyperOS.has(name)&&known.OxygenOS.has(name)
   function order(a,b){
     const first=dates[a]?.date||'9999', second=dates[b]?.date||'9999'
-    return first.localeCompare(second)||(names[a]||a).localeCompare(names[b]||b,'en')
+    return starred(b)-starred(a)||first.localeCompare(second)||(names[a]||a).localeCompare(names[b]||b,'en')
   }
   function profiles(){
     profile.replaceChildren()
-    for(const name of [...visible(category.value)].sort(order)){
-      profile.add(new Option((names[name]||name)+(shared(name)?' ⭐':''),name))
+    for(const name of visible(category.value).sort(order)){
+      profile.add(new Option((starred(name)?'⭐ ':'')+(names[name]||name),name))
     }
-    document.getElementById('apps').hidden=category.value==='custom'
+    el('apps').hidden=category.value==='custom'
     target.readOnly=category.value!=='custom'
   }
   function categories(t){
     text=t
     const current=category.value||defaultProfile.category
-    category.replaceChildren(new Option(t.custom,'custom'))
-    if(visible('quick').length)category.prepend(new Option(t.quick,'quick'))
-    for(const [brand,parts] of Object.entries(sections)){
-      if(!filters[brand].checked)continue
-      const prefix=brand==='OnePlus'?plus:''
-      for(const [section,items] of Object.entries(parts)){
-        const group=document.createElement('optgroup')
-        group.label=brand+' · '+t[section]
-        for(const item of items){
-          const key=prefix+item
-          const label=item.replace('game_app_category_','Display · ').replace(/^list/,'SmartFPS · list')
-          group.append(new Option(prefix+(section==='power'?'':t[section]+' · ')+label+' ('+lists[key].length+')',key))
-        }
-        category.append(group)
-        if(section==='games'){
-          const key=prefix+'bench'
-          category.add(new Option(brand+' · '+t.bench+' ('+lists[key].length+')',key))
-        }
-      }
-    }
+    const option=(key,label)=>new Option(label+' ('+visible(key).length+')',key)
+    const group=document.createElement('optgroup')
+    group.label=t.rest
+    for(const key of rest)if(visible(key).length)group.append(option(key,key.replace('game_app_category_','Display · ')))
+    category.replaceChildren(new Option(t.quick,'quick'),new Option(t.custom,'custom'),
+      option('games',t.games),option('bench',t.bench),group)
     category.value=current
-    for(const key of ['bench',plus+'bench','custom'])if(category.selectedIndex<0)category.value=key
+    if(category.selectedIndex<0)category.value=defaultProfile.category
+    el('both').hidden=!all()
     profiles()
     profile.value=visible(category.value).includes(target.value)?target.value:''
   }
@@ -90,14 +72,14 @@ export function bindCatalog({category,profile,target,remembered,defaultProfile,r
       const saved=JSON.parse(localStorage.getItem(historyKey(original)))
       if(!saved || typeof saved.target!=='string' || typeof saved.category!=='string' ||
          !valid(saved.target) || original===saved.target)return
-      const key=saved.category
-      if(key!=='custom' && (!Object.hasOwn(lists,key) || !lists[key].includes(saved.target)))return
+      const has=key=>Object.values(lists[key]||{}).some(list=>list.includes(saved.target))
+      let key=saved.category
+      // The lists were regrouped. An update still needs the name saved under an old category.
+      if(key!=='custom' && !has(key))key=Object.keys(lists).find(has)||'custom'
       if(key!=='custom' && !visible(key).includes(saved.target)){
-        // An update needs the same package name, so a disabled filter must not hide it.
         for(const box of Object.values(filters))box.checked=true
         categories(text)
       }
-      if(!Array.from(category.options).some(option=>option.value===key))return
       category.value=key
       profiles()
       if(key!=='custom')profile.value=saved.target

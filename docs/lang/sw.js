@@ -32,6 +32,7 @@ export default {
   "power": "Mipangilio ya utendaji",
   "games": "Michezo",
   "bench": "Viwango na vipimo",
+  "rest": "Nyingine",
   "risk": "Ufungaji na sasisho",
   "key": "Nakala zote hutumia ufunguo uleule wa mtihani wa umma. Mtu yeyote anaweza kusaini sasisho kwa nakala yako. Weka faili ambazo unaamini tu.",
   "private": "Unaweza kutia sahihi nakala hiyo tena kwa ufunguo wako mwenyewe ukitumia zana nyingine kabla ya kuiweka.",

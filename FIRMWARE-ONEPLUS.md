@@ -58,17 +58,17 @@ SQLiteGlobal.getDefaultSyncMode возвращает OFF для com.antutu.ABenc
 
 ## Группы в меню
 
-Переключатели под редактором скрывают группы HyperOS или OnePlus. ⭐ стоит у 63 ID, которые есть в меню обеих прошивок.
+Похожие списки обеих прошивок объединены. Настройки одной прошивки стоят в разделе «Прочее».
 
-| Пункт OnePlus | Источник | Пакетов |
-|---|---|---:|
-| Бенчмарки и тесты | sys_thermal_control_config.xml, профили бенчмарков | 17 |
-| thermal_control | Там же, ограничение CPU со ступени 12 | 32 |
-| Game Space | OplusGames.apk, default_open | 106 |
-| refresh_rate · 7 | refresh_rate_config.xml, rateId="7-…" | 78 |
-| refresh_rate · 4 | Там же, rateId="4-…" | 17 |
-| refresh_rate · 3 | Там же, rateId="3-…" и disableViewOverride="true" | 65 |
-| ColorX | sys_graphic_enhancement_config.json, списки ofrc и edr3 | 17 |
+| Категория | HyperOS | OxygenOS |
+|---|---|---|
+| Игры | game, game2, pubg, yuanshen | thermal_control (ограничение CPU со ступени 12), Game Space (OplusGames.apk, default_open) |
+| Бенчмарки и тесты | evaluation, arvr | профили бенчмарков из sys_thermal_control_config.xml |
+| Прочее | power_app_cfg, SUPER CORE, Display, packageForNativeThread | Refresh Rate, ColorX (sys_graphic_enhancement_config.json, списки ofrc и edr3) |
+
+Refresh Rate объединяет 160 пакетов refresh_rate_config.xml: 78 с rateId="7-…", 17 с rateId="4-…" и 65 с rateId="3-…" и disableViewOverride="true". Списки SmartFPS (list60, list60_game) из HyperOS убраны из меню. Их пакеты не добавлены в Refresh Rate: это другая настройка другой прошивки.
+
+Пока включены оба переключателя, 62 общих ID отмечены ⭐ и стоят первыми.
 
 Легенда refresh_rate_config.xml описывает только коды 0–3, код 3 означает 120 Гц. Коды 4 и 7 в ней не расшифрованы. Группы частоты экрана не говорят о тактовых частотах процессора. Остальные списки, в том числе gpp_app_list на 167 пакетов от Qualcomm, сохранены только в oneplus-lists.json.
 
@@ -81,7 +81,7 @@ HyperOS — POCO X7 Pro, OS4.0.2.0.XOJMIXM, Android 17, MediaTek. OnePlus 15 —
 | Бенчмарки, с обоими списками плагина | 64 | 22 | 15 | 49 | 7 |
 | Игры с температурным профилем: game, game2, pubg, yuanshen против thermal_control | 56 | 32 | 10 | 46 | 22 |
 | Все пакеты температурных профилей | 350 | 215 | 69 | 281 | 146 |
-| Доступные в меню | 335 | 268 | 63 | 272 | 205 |
+| Доступные в меню | 226 | 268 | 62 | 164 | 206 |
 | Все извлечённые списки | 513 | 734 | 153 | 360 | 581 |
 
 Общие бенчмарки: com.andromeda.androbench2, com.antutu.ABenchMark, com.antutu.ABenchMark.lite, com.antutu.benchmark.full, com.futuremark.dmandroid.application, com.glbenchmark.glbenchmark27, com.ludashi.aibench, com.ludashi.benchmark, com.ludashi.benchmark2, com.primatelabs.geekbench, com.primatelabs.geekbench5, com.primatelabs.geekbench5.corporate, com.primatelabs.geekbench6, com.primatelabs.geekbench6.corporate, org.benchmark.demo.

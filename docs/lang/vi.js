@@ -32,6 +32,7 @@ export default {
   "power": "Cài đặt hiệu suất",
   "games": "Trò chơi",
   "bench": "Đo hiệu năng và kiểm thử",
+  "rest": "Khác",
   "risk": "Thiết lập và cập nhật",
   "key": "Tất cả các bản sao đều sử dụng cùng một khóa kiểm tra công cộng. Bất cứ ai cũng có thể ký bản cập nhật cho bản sao của bạn. Chỉ cài đặt các tệp mà bạn tin tưởng.",
   "private": "Bạn có thể ký lại bản sao bằng khóa của riêng bạn bằng cách sử dụng các công cụ khác trước khi cài đặt.",

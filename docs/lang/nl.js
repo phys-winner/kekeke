@@ -32,6 +32,7 @@ export default {
   "power": "Performance-instellingen",
   "games": "Spelen",
   "bench": "Benchmarks en tests",
+  "rest": "Overig",
   "risk": "Installatie en updates",
   "key": "Alle kopieën gebruiken dezelfde openbare testtoets. Iedereen kan een update tekenen voor je exemplaar. Installeer alleen bestanden die je vertrouwt.",
   "private": "U kunt de kopie opnieuw ondertekenen met uw eigen sleutel met behulp van andere tools voordat u deze installeert.",

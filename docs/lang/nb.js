@@ -32,6 +32,7 @@ export default {
   "power": "Prestasjonsinnstillinger",
   "games": "Spill",
   "bench": "Benchmarks og tester",
+  "rest": "Annet",
   "risk": "Installering og oppdatering",
   "key": "Alle kopier bruker samme offentlige testnøkkel. Alle kan signere en oppdatering for kopien din. Install bare filer du stoler på.",
   "private": "Du kan signere kopien igjen med din egen nøkkel ved hjelp av andre verktøy før installasjonen.",
