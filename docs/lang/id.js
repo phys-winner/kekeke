@@ -26,7 +26,7 @@ export default {
   "fail": "Tidak bisa membuat salinan. Gunakan browser terbaru dengan HTTPS dan periksa memori yang tersedia.",
   "support": "Hanya game dalam daftar yang didukung. Aplikasi lain mungkin tidak bekerja.",
   "help": "Bagaimana profil bekerja?",
-  "about": "Alat ini bekerja pada perangkat Android yang berbeda. Daftar di bawah ini berasal dari firmware dari satu ponsel.",
+  "about": "Alat ini bekerja pada perangkat Android yang berbeda. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Kelompok ini tidak menjamin kinerja yang lebih tinggi atau suhu yang lebih rendah. Hasilnya tergantung pada firmware. Perlindungan termal tetap diaktifkan.",
   "groups": "Kelompok termal",
   "power": "Pengaturan kinerja",

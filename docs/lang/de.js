@@ -26,7 +26,7 @@ export default {
   "fail": "Ich konnte die Kopie nicht erstellen. Verwenden Sie einen aktuellen HTTPS-Browser und überprüfen Sie den verfügbaren Speicher.",
   "support": "Nur Spiele auf der Liste werden unterstützt. Andere Apps funktionieren möglicherweise nicht.",
   "help": "Wie funktionieren Profile?",
-  "about": "Das Tool funktioniert auf verschiedenen Android-Geräten. Die folgenden Listen stammen aus der Firmware eines Telefons.",
+  "about": "Das Tool funktioniert auf verschiedenen Android-Geräten. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Diese Gruppen garantieren weder höhere Leistung noch niedrigere Temperaturen. Die Ergebnisse hängen von der Firmware ab. Wärmeschutz bleibt aktiviert.",
   "groups": "Thermische Gruppen",
   "power": "Leistungseinrichtungen",

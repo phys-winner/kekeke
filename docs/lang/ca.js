@@ -26,7 +26,7 @@ export default {
   "fail": "No vaig poder crear la còpia. Utilitza un navegador recent amb HTTPS i comprova la memòria disponible.",
   "support": "Només són suportats els jocs de la llista. Les altres aplicacions poden no funcionar.",
   "help": "Com funcionen els perfils?",
-  "about": "L'eina funciona en diferents dispositius Android. Les listes a continuació provenen del firmware d'un telèfon.",
+  "about": "L'eina funciona en diferents dispositius Android. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Aquests grups no garanteixen un rendiment més elevat o temperatures més baixes. Els resultats depenen del firmware. La protecció tèrmica es manté activa.",
   "groups": "Grups termics",
   "power": "Configuracions de rendiment",

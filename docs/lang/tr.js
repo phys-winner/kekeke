@@ -26,7 +26,7 @@ export default {
   "fail": "Kopyayı oluşturamadım. HTTPS ile son bir tarayıcı kullanın ve mevcut belleği kontrol edin.",
   "support": "Sadece listedeki oyunlar desteklenir. Diğer uygulamalar çalışmayabilir.",
   "help": "Profiller nasıl çalışır?",
-  "about": "Araç farklı Android cihazlarında çalışır. Aşağıdaki listeler bir telefonun firmware'sinden geliyor.",
+  "about": "Araç farklı Android cihazlarında çalışır. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Bu gruplar daha yüksek performans veya daha düşük sıcaklık garanti etmez. Sonuçlar firmware'a bağlı. Sıcak koruma etkinleştirilmiştir.",
   "groups": "Sıcak gruplar",
   "power": "Performans ayarları",

@@ -26,7 +26,7 @@ export default {
   "fail": "nusxasini yaratolmadi. HTTPS-ga ega bo'lgan so'nggi brauzerdan foydalanib, mavjud xotirani tekshiring.",
   "support": "Faqat ro'yxatdagi o'yinlar qo'llab-quvvatlanadi. Boshqa dasturlar ishlamaydi.",
   "help": "Profillar qanday ishlaydi?",
-  "about": "Ushbu vosita turli Android qurilmalarida ishlaydi. Quyida keltirilgan ro'yxatlar bitta telefonning firmveridan olingan.",
+  "about": "Ushbu vosita turli Android qurilmalarida ishlaydi. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Ushbu guruhlar yuqori ishlash yoki past haroratni kafolatlamaydi. Natijalar firmverga bog'liq. Issiqlik himoyasi qo'llanilmoqda.",
   "groups": "Issiqlik guruhlari",
   "power": "Ishlab chiqarish parametrlari",

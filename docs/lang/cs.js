@@ -26,7 +26,7 @@ export default {
   "fail": "Nemohl jsem vytvořit kopii. Použijte nedávný prohlížeč s HTTPS a zkontrolujte dostupnou paměť.",
   "support": "Podporovány jsou pouze hry na seznamu. Ostatní aplikace nemusí fungovat.",
   "help": "Jak fungují profily?",
-  "about": "Tento nástroj funguje na různých Androidových zařízeních. Níže uvedené seznamy pocházejí z firmwaru jednoho telefonu.",
+  "about": "Tento nástroj funguje na různých Androidových zařízeních. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Tyto skupiny nezaručují vyšší výkonnost ani nižší teploty. Výsledky závisí na firmwaru. Tepelná ochrana zůstává aktivní.",
   "groups": "Tepelné skupiny",
   "power": "Nastavení výkonu",

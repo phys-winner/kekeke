@@ -26,7 +26,7 @@ export default {
   "fail": "Haikuweza kuunda nakala. Tumia kivinjari cha hivi karibuni kilicho na HTTPS na uchunguze kumbukumbu iliyopo.",
   "support": "Michezo tu katika orodha ni mkono. Huenda programu nyingine zisifanye kazi.",
   "help": "Profaili hufanyaje kazi?",
-  "about": "Chombo kazi kwenye vifaa mbalimbali Android. Orodha zifuatazo zinatokana na programu-jalizi ya simu moja.",
+  "about": "Chombo kazi kwenye vifaa mbalimbali Android. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Vikundi hivi havihakikishi utendaji wa juu au joto la chini. Matokeo hutegemea firmware. Ulinzi wa joto huendelea kuwezeshwa.",
   "groups": "Vikundi vya joto",
   "power": "Mipangilio ya utendaji",

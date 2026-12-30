@@ -9,7 +9,7 @@ function prepare(){
     valid=binary.valid
     groups=g.default
     lists=c.lists
-    catalog=c.bindCatalog({category,profile,target,defaultProfile,remembered:el('remembered')})
+    catalog=c.bindCatalog({category,profile,target,defaultProfile,refresh,remembered:el('remembered')})
   })
 }
 
@@ -115,7 +115,7 @@ lang.onchange=()=>{
 }
 function lock(value){
   busy=value
-  for(const control of [profile,target,category,drop,file])control.disabled=value
+  for(const control of [profile,target,category,drop,file,...document.querySelectorAll('.filters input')])control.disabled=value
   build.disabled=value || !apk || !!problem()
 }
 function problem(){
@@ -133,7 +133,7 @@ function refresh(){
   build.hidden=!apk
   if(!groups){message('');return}
   const name=target.value
-  el('heat').hidden=!(/antutu/i.test(name)||groups.evaluation.includes(name)||groups.arvr.includes(name))
+  el('heat').hidden=!(/antutu/i.test(name)||lists.bench.includes(name)||lists['OnePlus · bench'].includes(name))
   target.setAttribute('aria-invalid',String(!!problem()))
   const issue=apk?problem():''
   message(issue,!!issue)
@@ -163,11 +163,9 @@ async function select(f){
   renderFile()
   try{
     await prepare()
-    catalog.categories(t)
-    category.value=defaultProfile.category
-    catalog.profiles()
+    category.value=''
     target.value=defaultProfile.target
-    profile.value=target.value
+    catalog.categories(t)
     apk=await openAPK(f)
     catalog.restore(apk.original)
     state=''

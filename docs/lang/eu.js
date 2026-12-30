@@ -26,7 +26,7 @@ export default {
   "fail": "Ezin izan dut kopia bat egin. Erabili HTTPS-eko nabigatzaile berria eta egiaztatu libre dagoen memoria.",
   "support": "Zerrendako jokoak bakarrik daude babestuta. Beste aplikazio batzuek ez dute funtzionatuko.",
   "help": "Nola funtzionatzen dute profilek?",
-  "about": "Tresnak Android gailu desberdinetan funtzionatzen du. Beheko zerrendak telefono baten firmware-tik datoz.",
+  "about": "Tresnak Android gailu desberdinetan funtzionatzen du. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Talde horiek ez dute eraginkortasun handiagoa edo tenperatura baxuagoak bermatzen. Emaitzak firmwarearen mende daude. Babes termikoa aktibatuta dago.",
   "groups": "Talde termikoak",
   "power": "Eraginkortasunaren ezarpenak",

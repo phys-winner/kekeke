@@ -26,7 +26,7 @@ export default {
   "fail": "Nevaru izveidot kopiju. Izmantojiet pēdējā braucienu ar HTTPS un pārbaudiet pieejamo atmiņu.",
   "support": "Tikai sarakstā iekļautās spēles ir atbalstītas. Citas aplikācijas var neveikt.",
   "help": "Kā darbojas profiļi?",
-  "about": "Ierīce darbojas dažādās Android ierīcēs. Minētie saraksti ir iegūti no viena telefona firmvera.",
+  "about": "Ierīce darbojas dažādās Android ierīcēs. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Šās grupās netiek garantētas augstākas darbības vai zemākas temperatūras. Rezultāti ir atkarīgi no firmvera. Termiska aizsardzība paliek aktivizēta.",
   "groups": "Termiskās grupas",
   "power": "Darbības iestatījumi",

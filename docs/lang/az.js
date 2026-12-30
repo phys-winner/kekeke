@@ -26,7 +26,7 @@ export default {
   "fail": "Nüsxəsini yarada bilmədim. HTTPS ilə yeni bir brauzerdən istifadə edin və mövcud yaddaşı yoxlayın.",
   "support": "Yalnız siyahıda yer alan oyunlar dəstəklənilir. Digər tətbiqlər işləməyəcək.",
   "help": "Profillər necə işləyir?",
-  "about": "Alət müxtəlif Android cihazlarda işləyir. Aşağıdakı siyahılar bir telefonun sabit proqramından gəlir.",
+  "about": "Alət müxtəlif Android cihazlarda işləyir. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Bu qruplar yüksək performans və ya aşağı temperatur təmin etmir. Nəticələr firmverdən asılıdır. İstilik mühafizəsi aktiv olaraq qalır.",
   "groups": "İstilik qrupları",
   "power": "Performans parametrləri",

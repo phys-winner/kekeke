@@ -26,7 +26,7 @@ export default {
   "fail": "Negaliu sukurti kopijos. Naudokite naujausią HTTPS naršyklę ir patikrinkite turimą atminimą.",
   "support": "Pagalba teikiama tik sąraše nurodytoms žaidimams. Gali būti, kad kitos programos neveiks.",
   "help": "Kaip veikia profiliai?",
-  "about": "Įrankis veikia skirtingose \"Android\" įrenginiuose. Žemiau pateikiami sąrašai yra iš vieno telefono programinės įrangos.",
+  "about": "Įrankis veikia skirtingose \"Android\" įrenginiuose. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Šios grupės neperduoda aukštesnio veiksmingumo ar mažesnės temperatūros. Rezultatai priklauso nuo programinės įrangos. Terminė apsauga išlieka įjungta.",
   "groups": "Terminės grupės",
   "power": "Darbo nustatymai",

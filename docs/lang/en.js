@@ -26,7 +26,7 @@ export default {
   "fail": "Could not create the copy. Use a recent browser with HTTPS and check the available memory.",
   "support": "Support is limited to ports on the author’s list. You can try other APKs without any guarantee.",
   "help": "How do profiles work?",
-  "about": "The tool works on different Android devices. The lists below come from the firmware of one phone.",
+  "about": "The tool works on different Android devices. The lists below come from the firmware of two phones, POCO X7 Pro and OnePlus 15.",
   "limits": "These groups do not guarantee higher performance or lower temperatures. Results depend on the firmware. Thermal protection stays enabled.",
   "groups": "Thermal groups",
   "power": "Performance settings",

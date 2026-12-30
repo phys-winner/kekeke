@@ -26,7 +26,7 @@ export default {
   "fail": "Ma ei suutnud koopia luua. Kasutage hiljutist brauseri HTTPS-iga ja kontrollige olemasolevat mälu.",
   "support": "Toetavad ainult nimekirja mängud. Muud rakendused ei pruugi töötada.",
   "help": "Kuidas profiilid toimivad?",
-  "about": "See tööriist töötab erinevatel Android-seadmetel. Alljärgnevad nimekirjad on pärit ühe telefoni firmware'ist.",
+  "about": "See tööriist töötab erinevatel Android-seadmetel. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Need rühmad ei taga kõrgemat tulemuslikkust ega madalamat temperatuuri. Tulemused sõltuvad firmware'ist. Soojus kaitse jääb aktiivne.",
   "groups": "Soojusrühmad",
   "power": "Töötlusseadmed",

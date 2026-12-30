@@ -1,8 +1,41 @@
 {
+  "air.com.hypah.io.slither": {
+    "name": "slither.io",
+    "source": "https://play.google.com/store/apps/details?id=air.com.hypah.io.slither&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "android.test.app": {
     "name": "Android CTS · Sustained Performance Test",
     "source": "https://android.googlesource.com/platform/cts/%2B/15905fc2fb6a6fe98a9d5e531f9ca66d83960a1c/hostsidetests/sustainedperf/src/android/SustainedPerformance/cts/SustainedPerformanceHostTest.java",
     "type": "reference"
+  },
+  "apps.youon.FindWords": {
+    "name": "Найди слова",
+    "source": "https://play.google.com/store/apps/details?id=apps.youon.FindWords&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "bubbleshooter.orig": {
+    "name": "Bubble Shooter - Classic Pop",
+    "source": "https://play.google.com/store/apps/details?id=bubbleshooter.orig&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "cc.clashofmagic.s1": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · cc.clashofmagic.s1",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "cc.clashofmagic.s2": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · cc.clashofmagic.s2",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "cm.blizzard.wtcg.hearthstone": {
+    "listed": "Hearthstone",
+    "name": "Hearthstone · cm.blizzard.wtcg.hearthstone",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "cn.amazon.mShop.android": {
     "listed": "亚马逊购物-开盒海淘新惊喜",
@@ -22,11 +55,50 @@
     "source": "https://play.google.com/store/apps/details?id=co.brainly&hl=en&gl=US",
     "type": "Google Play"
   },
+  "co.plenixclash.server.o": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · co.plenixclash.server.o",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.ChillyRoom.DungeonShooter": {
+    "name": "Soul Knight",
+    "source": "https://play.google.com/store/apps/details?id=com.ChillyRoom.DungeonShooter&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ChillyRoom.nearme.gamecenter": {
+    "listed": "元气骑士oppo应用商店版",
+    "name": "元气骑士oppo应用商店版 · com.ChillyRoom.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.FDGEntertainment.redball4.gp": {
+    "name": "Red Ball 4",
+    "source": "https://play.google.com/store/apps/details?id=com.FDGEntertainment.redball4.gp&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.FireproofStudios.TheRoom4": {
+    "name": "The Room: Old Sins",
+    "source": "https://play.google.com/store/apps/details?id=com.FireproofStudios.TheRoom4&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.UCMobile": {
     "listed": "UC浏览器-随心搜&middot;免费看",
     "name": "UC Browser · CN",
     "source": "https://app.mi.com/details?id=com.UCMobile",
     "type": "Xiaomi"
+  },
+  "com.activision.callofduty.codesports": {
+    "listed": "Call of Duty: Mobile",
+    "name": "Call of Duty: Mobile · com.activision.callofduty.codesports",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.activision.callofduty.esports": {
+    "listed": "Call of Duty: Mobile",
+    "name": "Call of Duty: Mobile · com.activision.callofduty.esports",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.activision.callofduty.shooter": {
     "listed": "Call of Duty: Mobile",
@@ -40,6 +112,11 @@
     "source": "https://play.google.com/store/apps/details?id=com.ak.ta.dainikbhaskar.activity&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.aldagames.zombero.bullet.hell": {
+    "name": "Zombero: Archero Doom Shooter",
+    "source": "https://play.google.com/store/apps/details?id=com.aldagames.zombero.bullet.hell&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.alibaba.aliexpresshd": {
     "listed": "AliExpress - Shopping App",
     "name": "AliExpress",
@@ -50,6 +127,16 @@
     "listed": "Galaxy Attack: Shooting Game",
     "name": "Galaxy Attack: Alien Shooter",
     "source": "https://play.google.com/store/apps/details?id=com.alien.shooter.galaxy.attack&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.amanotes.beathopper": {
+    "name": "Tiles Hop Music & Ball Game",
+    "source": "https://play.google.com/store/apps/details?id=com.amanotes.beathopper&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.amanotes.pamadancingroad": {
+    "name": "Dancing Road Color Balls Match",
+    "source": "https://play.google.com/store/apps/details?id=com.amanotes.pamadancingroad&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.amazon.mShop.android.shopping": {
@@ -104,6 +191,11 @@
     "name": "AndroBench",
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part1.csv.tar.gz",
     "type": "dataset"
+  },
+  "com.ansangha.drdriving": {
+    "name": "Dr. Driving",
+    "source": "https://play.google.com/store/apps/details?id=com.ansangha.drdriving&hl=en&gl=US",
+    "type": "Google Play"
   },
   "com.antutu.ABenchMark": {
     "listed": "安兔兔评测",
@@ -164,6 +256,29 @@
     "source": "https://play.google.com/store/apps/details?id=com.application.zomato&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.appsomniacs.da2": {
+    "name": "Mini Militia - War.io",
+    "source": "https://play.google.com/store/apps/details?id=com.appsomniacs.da2&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.aqtw.zz": {
+    "listed": "暗区突围特殊服",
+    "name": "暗区突围特殊服 · com.aqtw.zz",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.atrasis.live": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.atrasis.live",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.atrasis.original": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.atrasis.original",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.aurorasoftworks.quadrant.ui.advanced": {
     "name": "Quadrant Advanced",
     "source": "https://arstechnica.com/gadgets/2013/10/galaxy-note-3s-benchmarking-adjustments-inflate-scores-by-up-to-20/",
@@ -185,9 +300,46 @@
     "source": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.azurgames.stackball": {
+    "name": "Stack Ball - Crash Platforms",
+    "source": "https://play.google.com/store/apps/details?id=com.azurgames.stackball&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.bairimeng.dmmdzz.nearme.gamecenter": {
+    "listed": "逃跑吧！少年oppo应用商店",
+    "name": "逃跑吧！少年oppo应用商店 · com.bairimeng.dmmdzz.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.bandainamcoent.dblegends_ww": {
+    "name": "DRAGON BALL LEGENDS",
+    "source": "https://play.google.com/store/apps/details?id=com.bandainamcoent.dblegends_ww&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.begma.bhoppro": {
+    "name": "bhop pro",
+    "source": "https://play.google.com/store/apps/details?id=com.begma.bhoppro&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.bf.sgs.hdexp": {
+    "listed": "三国杀移动版",
+    "name": "三国杀移动版 · com.bf.sgs.hdexp",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.blizzard.diablo.immortal": {
     "name": "Diablo Immortal",
     "source": "https://play.google.com/store/apps/details?id=com.blizzard.diablo.immortal&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.bushiroad.en.bangdreamgbp": {
+    "name": "BanG Dream! Girls Band Party!",
+    "source": "https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.byril.seabattle2": {
+    "name": "Sea battle 2: Warship Online",
+    "source": "https://play.google.com/store/apps/details?id=com.byril.seabattle2&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.camerasideas.instashot": {
@@ -208,9 +360,99 @@
     "source": "https://app.mi.com/details?id=com.cisco.webex.meetings",
     "type": "Xiaomi"
   },
+  "com.coloros.gallery3d": {
+    "name": "OPPO Photos",
+    "source": "https://play.google.com/store/apps/details?id=com.coloros.gallery3d&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.colorup.game": {
+    "name": "Color Bump 3D: ASMR ball game",
+    "source": "https://play.google.com/store/apps/details?id=com.colorup.game&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.com2us.smon.normal.freefull.google.kr.android.common": {
+    "name": "Summoners War",
+    "source": "https://play.google.com/store/apps/details?id=com.com2us.smon.normal.freefull.google.kr.android.common&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.cpuid.cpu_z": {
     "name": "CPU-Z",
     "source": "https://play.google.com/store/apps/details?id=com.cpuid.cpu_z&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ction.playergames": {
+    "name": "2 3 4 Player Mini Games",
+    "source": "https://play.google.com/store/apps/details?id=com.ction.playergames&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.dfjz.moba": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.dfjz.moba.aligames": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba.aligames",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.dfjz.moba.bilibili": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba.bilibili",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.dfjz.moba.honor": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba.honor",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.dfjz.moba.huawei": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba.huawei",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.dfjz.moba.kuaishou": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba.kuaishou",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.dfjz.moba.m4399": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba.m4399",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.dfjz.moba.mi": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba.mi",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.dfjz.moba.nearme.gamecenter": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.dfjz.moba.vivo": {
+    "listed": "Mobile Legends",
+    "name": "Mobile Legends · com.dfjz.moba.vivo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.diandian.gog": {
+    "name": "Guns of Glory: Lost Island",
+    "source": "https://play.google.com/store/apps/details?id=com.diandian.gog&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.dingogames.tastyplanet4": {
+    "name": "Tasty Planet Forever",
+    "source": "https://play.google.com/store/apps/details?id=com.dingogames.tastyplanet4&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.dragon.read": {
@@ -251,11 +493,39 @@
     "source": "https://play.google.com/store/apps/details?id=com.duolingo&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.dvloper.granny": {
+    "name": "Granny",
+    "source": "https://play.google.com/store/apps/details?id=com.dvloper.granny&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ea.game.nfs14_row": {
+    "name": "Need for Speed™ No Limits",
+    "source": "https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ea.games.r3_na": {
+    "listed": "Real Racing 3",
+    "name": "Real Racing 3 · com.ea.games.r3_na",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.ea.games.r3_row": {
+    "listed": "Real Racing 3",
+    "name": "Real Racing 3 · com.ea.games.r3_row",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.ea.gp.fifamobile": {
     "listed": "EA SPORTS FC Soccer Mobile 27",
     "name": "EA SPORTS FC Mobile",
     "source": "https://play.google.com/store/apps/details?id=com.ea.gp.fifamobile&hl=en&gl=US",
     "type": "Google Play"
+  },
+  "com.ea.gp.nbamobile": {
+    "listed": "NBA LIVE Mobile Basketball",
+    "name": "NBA LIVE Mobile Basketball · com.ea.gp.nbamobile",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.eembc.coremark": {
     "name": "EEMBC CoreMark",
@@ -265,6 +535,11 @@
   "com.eg.android.AlipayGphone": {
     "name": "Alipay",
     "source": "https://play.google.com/store/apps/details?id=com.eg.android.AlipayGphone&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.eldring.exominer": {
+    "name": "ExoMiner - Idle Miner Universe",
+    "source": "https://play.google.com/store/apps/details?id=com.eldring.exominer&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.epicgames.fortnite": {
@@ -283,6 +558,11 @@
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part3.csv.tar.gz",
     "type": "dataset"
   },
+  "com.eyu.piano": {
+    "name": "Dream Piano",
+    "source": "https://play.google.com/store/apps/details?id=com.eyu.piano&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.facemoji.lite.xiaomi": {
     "name": "Emoji Keyboard",
     "source": "https://play.google.com/store/apps/details?id=com.facemoji.lite.xiaomi&hl=en&gl=US",
@@ -293,9 +573,24 @@
     "source": "https://play.google.com/store/apps/details?id=com.fancyforce.happywheels&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.fct.global": {
+    "name": "Frozen City",
+    "source": "https://play.google.com/store/apps/details?id=com.fct.global&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.featherweightgames.fx": {
+    "name": "Botworld Adventure",
+    "source": "https://play.google.com/store/apps/details?id=com.featherweightgames.fx&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.finalwire.aida64": {
     "name": "AIDA64",
     "source": "https://play.google.com/store/apps/details?id=com.finalwire.aida64&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.fingersoft.hillclimb": {
+    "name": "Hill Climb Racing",
+    "source": "https://play.google.com/store/apps/details?id=com.fingersoft.hillclimb&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.firsttouchgames.dls7": {
@@ -315,6 +610,21 @@
     "source": "https://play.google.com/store/apps/details?id=com.flipkart.android&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.frojo.moy6": {
+    "name": "Moy 6 the Virtual Pet Game",
+    "source": "https://play.google.com/store/apps/details?id=com.frojo.moy6&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.fugo.wow": {
+    "name": "Words of Wonders: Crossword",
+    "source": "https://play.google.com/store/apps/details?id=com.fugo.wow&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.fullfat.bw": {
+    "name": "Grass Cut",
+    "source": "https://play.google.com/store/apps/details?id=com.fullfat.bw&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.fungames.sniper3d": {
     "listed": "Sniper 3D：Gun Shooting Games",
     "name": "Sniper 3D",
@@ -327,11 +637,22 @@
     "source": "https://play.google.com/store/apps/details?id=com.futuremark.dmandroid.application&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.futuremark.pcmark.android.benchmark": {
+    "name": "PCMark for Android Benchmark",
+    "source": "https://play.google.com/store/apps/details?id=com.futuremark.pcmark.android.benchmark&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.fy.jldzz.mi": {
     "listed": "精灵大作战",
     "name": "精灵大作战 · Xiaomi",
     "source": "https://app.mi.com/details?id=com.fy.jldzz.mi",
     "type": "Xiaomi"
+  },
+  "com.galasports.b5.nearme.gamecenter": {
+    "listed": "美职篮巅峰对决",
+    "name": "美职篮巅峰对决 · com.galasports.b5.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.game.space.shooter2": {
     "listed": "Space shooter - Galaxy attack",
@@ -365,6 +686,11 @@
     "listed": "Asphalt Legends - Racing Game",
     "name": "Asphalt Legends",
     "source": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.gameloft.android.ANMP.GloftGGHM": {
+    "name": "Gangstar Vegas: World of Crime",
+    "source": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.gameloft.android.ANMP.GloftM5HM": {
@@ -489,10 +815,32 @@
     "source": "https://www.ibr.cs.tu-bs.de/papers/buesching-icdcs2012.pdf?lang=en%2F#page=2",
     "type": "reference"
   },
+  "com.h8games.helixjump": {
+    "name": "Helix Jump",
+    "source": "https://play.google.com/store/apps/details?id=com.h8games.helixjump&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.happyelements.AndroidAnimal.qq": {
     "name": "Anipop · 开心消消乐 · QQ",
     "source": "https://www.kxdw.com/android/163827.html",
     "type": "reference"
+  },
+  "com.hermes.mk": {
+    "listed": "初音未來官网",
+    "name": "初音未來官网 · com.hermes.mk",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.hermes.mk.bilibili": {
+    "listed": "初音未來bilibili",
+    "name": "初音未來bilibili · com.hermes.mk.bilibili",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.herocraft.game.free.redball3": {
+    "name": "Red Ball 3: Jump for Love! Bou",
+    "source": "https://play.google.com/store/apps/details?id=com.herocraft.game.free.redball3&hl=en&gl=US",
+    "type": "Google Play"
   },
   "com.hshuochairenwangzhe.mi": {
     "name": "火柴人王者 · Xiaomi",
@@ -535,6 +883,11 @@
     "source": "https://instander.org/",
     "type": "reference"
   },
+  "com.ironhidegames.android.kingdomrush4": {
+    "name": "Kingdom Rush Vengeance TD Game",
+    "source": "https://play.google.com/store/apps/details?id=com.ironhidegames.android.kingdomrush4&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.jc.mgss.mi": {
     "name": "宿舍躺平模拟器 · Xiaomi",
     "source": "https://m-ali.gamehub.wiki/sstpmnq/",
@@ -551,9 +904,39 @@
     "source": "https://play.google.com/store/apps/details?id=com.jingdong.app.mall&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.kabam.marvelbattle": {
+    "name": "Marvel Contest of Champions",
+    "source": "https://play.google.com/store/apps/details?id=com.kabam.marvelbattle&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.kakaogames.gdts": {
+    "name": "Guardian Tales",
+    "source": "https://play.google.com/store/apps/details?id=com.kakaogames.gdts&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.ketchapp.knifehit": {
+    "name": "Knife Hit",
+    "source": "https://play.google.com/store/apps/details?id=com.ketchapp.knifehit&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.kiloo.subwaysurf": {
     "name": "Subway Surfers",
     "source": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.king.candycrushsaga": {
+    "name": "Candy Crush Saga",
+    "source": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.king.candycrushsodasaga": {
+    "name": "Candy Crush Soda Saga",
+    "source": "https://play.google.com/store/apps/details?id=com.king.candycrushsodasaga&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.king.farmheroessaga": {
+    "name": "Farm Heroes Saga",
+    "source": "https://play.google.com/store/apps/details?id=com.king.farmheroessaga&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.kmxs.reader": {
@@ -564,6 +947,11 @@
   "com.kurogame.wutheringwaves.global": {
     "name": "Wuthering Waves",
     "source": "https://play.google.com/store/apps/details?id=com.kurogame.wutheringwaves.global&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.kwalee.looper": {
+    "name": "Looper!",
+    "source": "https://play.google.com/store/apps/details?id=com.kwalee.looper&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.lazada.android": {
@@ -589,10 +977,52 @@
     "source": "https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=en&gl=BR",
     "type": "Google Play"
   },
+  "com.levelinfinite.sgameGlobal.huawei": {
+    "listed": "Honor of Kings",
+    "name": "Honor of Kings · com.levelinfinite.sgameGlobal.huawei",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.levelinfinite.sgameGlobal.kbinstaller": {
+    "listed": "Honor of Kings",
+    "name": "Honor of Kings · com.levelinfinite.sgameGlobal.kbinstaller",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.levelinfinite.sgameGlobal.midaspay": {
     "name": "Honor of Kings · MidasPay",
     "source": "https://www.ourplay.net/find/detail/202272",
     "type": "reference"
+  },
+  "com.levelinfinite.sgameGlobal.vivo": {
+    "listed": "Honor of Kings",
+    "name": "Honor of Kings · com.levelinfinite.sgameGlobal.vivo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.levelinfinite.sgameGlobalESports": {
+    "listed": "Honor of Kings",
+    "name": "Honor of Kings · com.levelinfinite.sgameGlobalESports",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.levelinfinite.sgameGlobalTY": {
+    "listed": "Honor of Kings",
+    "name": "Honor of Kings · com.levelinfinite.sgameGlobalTY",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.levelinfinite.sgameGlobam.na": {
+    "listed": "Honor of Kings",
+    "name": "Honor of Kings · com.levelinfinite.sgameGlobam.na",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.lovegame.hk.hokbok": {
+    "listed": "Honor of Kings",
+    "name": "Honor of Kings · com.lovegame.hk.hokbok",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.ludashi.aibench": {
     "listed": "鲁大师AI评测",
@@ -611,10 +1041,26 @@
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part2.csv.tar.gz",
     "type": "dataset"
   },
+  "com.ludo.king": {
+    "name": "Ludo King®",
+    "source": "https://play.google.com/store/apps/details?id=com.ludo.king&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.madhead.tos.zh": {
+    "name": "Tower of Saviors",
+    "source": "https://play.google.com/store/apps/details?id=com.madhead.tos.zh&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.maleo.bussimulatorid": {
     "name": "Bus Simulator Indonesia",
     "source": "https://play.google.com/store/apps/details?id=com.maleo.bussimulatorid&hl=en&gl=US",
     "type": "Google Play"
+  },
+  "com.market.heydemo": {
+    "listed": "演示APP",
+    "name": "演示APP · com.market.heydemo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.meesho.supply": {
     "listed": "Meesho: Online Shopping App",
@@ -705,6 +1151,31 @@
     "source": "https://play.google.com/store/apps/details?id=com.microsoft.teams&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.mindy.grap1": {
+    "name": "Stickman Hook",
+    "source": "https://play.google.com/store/apps/details?id=com.mindy.grap1&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.miniclip.carrom": {
+    "name": "Carrom Pool: Disc Game",
+    "source": "https://play.google.com/store/apps/details?id=com.miniclip.carrom&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.miniclip.eightballpool": {
+    "name": "8 Ball Pool",
+    "source": "https://play.google.com/store/apps/details?id=com.miniclip.eightballpool&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.miniclip.ludo": {
+    "name": "Ludo Party : Dice Board Game",
+    "source": "https://play.google.com/store/apps/details?id=com.miniclip.ludo&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.miraclegames.farlight84": {
+    "name": "Farlight 84",
+    "source": "https://play.google.com/store/apps/details?id=com.miraclegames.farlight84&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.miui.cit": {
     "name": "Xiaomi CIT",
     "source": "https://androidapks.com/cit/com-miui-cit/",
@@ -778,6 +1249,16 @@
     "source": "https://play.google.com/store/apps/details?id=com.myntra.android&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.nekki.shadowfight": {
+    "name": "Shadow Fight 2",
+    "source": "https://play.google.com/store/apps/details?id=com.nekki.shadowfight&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.nekki.shadowfight3": {
+    "name": "Shadow Fight 3 - RPG fighting",
+    "source": "https://play.google.com/store/apps/details?id=com.nekki.shadowfight3&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.netease.aceracer": {
     "also": "FIRMWARE.md#audio",
     "name": "Ace Racer · NetEase",
@@ -829,6 +1310,17 @@
     "source": "https://m.danji100.com/game/66.html",
     "type": "reference"
   },
+  "com.netease.hyxd.nearme.gamecenter": {
+    "listed": "荒野行动",
+    "name": "荒野行动 · com.netease.hyxd.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.ko": {
+    "name": "Knives Out",
+    "source": "https://play.google.com/store/apps/details?id=com.netease.ko&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.netease.lx12": {
     "name": "流星群侠传 · NetEase",
     "source": "https://www.downxia.com/downinfo/426199.html",
@@ -839,10 +1331,34 @@
     "source": "https://www.downkuai.com/android/143016.html",
     "type": "reference"
   },
+  "com.netease.mc.aligames": {
+    "listed": "我的世界移动版",
+    "name": "我的世界移动版 · com.netease.mc.aligames",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.mc.honor": {
+    "listed": "我的世界oppo应用商店版",
+    "name": "我的世界oppo应用商店版 · com.netease.mc.honor",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.netease.mc.mi": {
     "name": "Minecraft · Xiaomi",
     "source": "https://www.2265.com/game/484505.html",
     "type": "reference"
+  },
+  "com.netease.mc.nearme.gamecenter": {
+    "listed": "我的世界oppo应用商店版",
+    "name": "我的世界oppo应用商店版 · com.netease.mc.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.mctest": {
+    "listed": "我的世界oppo应用商店版",
+    "name": "我的世界oppo应用商店版 · com.netease.mctest",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.netease.mrzh": {
     "name": "LifeAfter · NetEase",
@@ -853,6 +1369,11 @@
     "name": "LifeAfter · Xiaomi",
     "source": "https://m.gamepingce.com/game/60567.html",
     "type": "reference"
+  },
+  "com.netease.newspike": {
+    "name": "Blood Strike x Black Clover",
+    "source": "https://play.google.com/store/apps/details?id=com.netease.newspike&hl=en&gl=US",
+    "type": "Google Play"
   },
   "com.netease.onmyoji": {
     "name": "Onmyoji · NetEase",
@@ -869,6 +1390,102 @@
     "source": "https://www.lcks.com.cn/game/372.html",
     "type": "reference"
   },
+  "com.netease.x19": {
+    "listed": "我的世界官网版",
+    "name": "我的世界官网版 · com.netease.x19",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.aligames": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj.aligames",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.bilibili": {
+    "listed": "萤火突击B服",
+    "name": "萤火突击B服 · com.netease.yhtj.bilibili",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.bytedance.gamecenter": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj.bytedance.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.gg": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj.gg",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.honor": {
+    "listed": "萤火突击 荣耀",
+    "name": "萤火突击 荣耀 · com.netease.yhtj.honor",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.huawei": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj.huawei",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.jh": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj.jh",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.kuaishou": {
+    "listed": "萤火突击快手",
+    "name": "萤火突击快手 · com.netease.yhtj.kuaishou",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.m4399": {
+    "listed": "萤火突击4399",
+    "name": "萤火突击4399 · com.netease.yhtj.m4399",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.meta": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj.meta",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.mi": {
+    "listed": "萤火突击小米",
+    "name": "萤火突击小米 · com.netease.yhtj.mi",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.nearme.gamecenter": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.ua": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj.ua",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.netease.yhtj.vivo": {
+    "listed": "萤火突击",
+    "name": "萤火突击 · com.netease.yhtj.vivo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.netflix.mediaclient": {
     "name": "Netflix",
     "source": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient&hl=en&gl=US",
@@ -878,6 +1495,16 @@
     "name": "The King of Fighters ALLSTAR",
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part3.csv.tar.gz",
     "type": "dataset"
+  },
+  "com.netmarble.lin2ws": {
+    "name": "Lineage 2: Revolution",
+    "source": "https://play.google.com/store/apps/details?id=com.netmarble.lin2ws&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.netmarble.mherosgb": {
+    "name": "MARVEL Future Fight",
+    "source": "https://play.google.com/store/apps/details?id=com.netmarble.mherosgb&hl=en&gl=US",
+    "type": "Google Play"
   },
   "com.netmarble.penta": {
     "listed": "펜타스톰",
@@ -896,6 +1523,16 @@
     "source": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.noodlecake.yesyourgrace": {
+    "name": "Yes, Your Grace",
+    "source": "https://play.google.com/store/apps/details?id=com.noodlecake.yesyourgrace&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.octro.teenpatti": {
+    "name": "Teen Patti Octro Poker & Rummy",
+    "source": "https://play.google.com/store/apps/details?id=com.octro.teenpatti&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.offshore.pikashow": {
     "name": "Pikashow",
     "source": "https://pikashowdownlod.info/",
@@ -911,6 +1548,24 @@
     "name": "OLX: Buy & Sell Near You with Online Classifieds",
     "source": "https://play.google.com/store/apps/details?id=com.olx.southasia&hl=en&gl=US",
     "type": "Google Play"
+  },
+  "com.oneplus.gallery": {
+    "listed": "Gallery",
+    "name": "Gallery · com.oneplus.gallery",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.oplus.heydemo": {
+    "listed": "演示APP",
+    "name": "演示APP · com.oplus.heydemo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.oppo.daydreamvideo": {
+    "listed": "daydreamvideo",
+    "name": "daydreamvideo · com.oppo.daydreamvideo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.os.airforce": {
     "listed": "1945 Air Force: Plane Shooter",
@@ -930,11 +1585,31 @@
     "source": "https://app.mi.com/details?id=com.outfit7.herodash.mi",
     "type": "Xiaomi"
   },
+  "com.outfit7.mytalkingangelafree": {
+    "name": "My Talking Angela",
+    "source": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingangelafree&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.outfit7.mytalkingtom2": {
+    "name": "My Talking Tom 2: Pet Game",
+    "source": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.outfit7.mytalkingtomfree": {
+    "name": "My Talking Tom",
+    "source": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtomfree&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.outfit7.mytalkingtomfriends.mi": {
     "listed": "汤姆猫总动员-冬日魔法派对",
     "name": "My Talking Tom Friends · Xiaomi",
     "source": "https://app.mi.com/details?id=com.outfit7.mytalkingtomfriends.mi",
     "type": "Xiaomi"
+  },
+  "com.parking.game": {
+    "name": "Drive and Park",
+    "source": "https://play.google.com/store/apps/details?id=com.parking.game&hl=en&gl=US",
+    "type": "Google Play"
   },
   "com.pay4vend.pay4vend": {
     "name": "Pay4Vend",
@@ -955,6 +1630,41 @@
   "com.pinterest": {
     "name": "Pinterest",
     "source": "https://play.google.com/store/apps/details?id=com.pinterest&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.plarium.mechlegion": {
+    "name": "Mech Arena - Shooting Game",
+    "source": "https://play.google.com/store/apps/details?id=com.plarium.mechlegion&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.playdigious.deadcells.mobile": {
+    "name": "Dead Cells",
+    "source": "https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.playgendary.kickthebuddy": {
+    "name": "Kick the Buddy－Fun Action Game",
+    "source": "https://play.google.com/store/apps/details?id=com.playgendary.kickthebuddy&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.playgendary.tanks": {
+    "name": "Tank Stars",
+    "source": "https://play.google.com/store/apps/details?id=com.playgendary.tanks&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.playgendary.tom": {
+    "name": "Tomb of the Mask: Old Maze",
+    "source": "https://play.google.com/store/apps/details?id=com.playgendary.tom&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.playrix.gardenscapes": {
+    "name": "Gardenscapes",
+    "source": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.playrix.homescapes": {
+    "name": "Homescapes",
+    "source": "https://play.google.com/store/apps/details?id=com.playrix.homescapes&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.playrix.township": {
@@ -1063,6 +1773,11 @@
     "source": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Day_One_Master_Deck_Print_Final_v2.pdf#page=52",
     "type": "reference"
   },
+  "com.rayark.deemo2": {
+    "name": "DEEMO II",
+    "source": "https://play.google.com/store/apps/details?id=com.rayark.deemo2&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.rekoo.pubgm": {
     "listed": "PUBG MOBILE：絕地求生M",
     "name": "PUBG Mobile · TW",
@@ -1073,6 +1788,18 @@
     "name": "Basemark OS II",
     "source": "https://apkpure.net/basemark-os-platform-benchmark/com.rightware.BasemarkOSII/download",
     "type": "reference"
+  },
+  "com.riotgames.internal.wildrift.test": {
+    "listed": "LOLM未知服",
+    "name": "LOLM未知服 · com.riotgames.internal.wildrift.test",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.riotgames.internal.wildrift.trunk": {
+    "listed": "LOLM未知服",
+    "name": "LOLM未知服 · com.riotgames.internal.wildrift.trunk",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.riotgames.league.wildrift": {
     "listed": "League of Legends: Wild Rift",
@@ -1092,14 +1819,39 @@
     "source": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildriftvn&hl=en&gl=VN",
     "type": "Google Play"
   },
+  "com.riseup.game": {
+    "name": "Rise Up: Balloon Game",
+    "source": "https://play.google.com/store/apps/details?id=com.riseup.game&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.roblox.client": {
     "name": "Roblox",
     "source": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.robtopx.geometryjumplite": {
+    "name": "Geometry Dash Lite",
+    "source": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjumplite&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.rockstargames.gtalcs": {
+    "name": "GTA: Liberty City Stories",
+    "source": "https://play.google.com/store/apps/details?id=com.rockstargames.gtalcs&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.rovio.baba": {
+    "name": "Angry Birds 2",
+    "source": "https://play.google.com/store/apps/details?id=com.rovio.baba&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.rubygames.assassin": {
     "name": "Hunter Assassin",
     "source": "https://play.google.com/store/apps/details?id=com.rubygames.assassin&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.run.tower.defense": {
+    "name": "Kingshot",
+    "source": "https://play.google.com/store/apps/details?id=com.run.tower.defense&hl=en&gl=US",
     "type": "Google Play"
   },
   "com.sahibinden": {
@@ -1113,6 +1865,17 @@
     "name": "OLX · BR",
     "source": "https://play.google.com/store/apps/details?id=com.schibsted.bomnegocio.androidApp&hl=en&gl=US",
     "type": "Google Play"
+  },
+  "com.secondarm.taptapdash": {
+    "name": "Tap Tap Dash",
+    "source": "https://play.google.com/store/apps/details?id=com.secondarm.taptapdash&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.sgshd.nearme.gamecenter": {
+    "listed": "三国杀",
+    "name": "三国杀 · com.sgshd.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.shopee.br": {
     "listed": "Shopee: Compre de Tudo Online",
@@ -1138,10 +1901,21 @@
     "source": "https://play.google.com/store/apps/details?id=com.shopee.ph&hl=en&gl=PH",
     "type": "Google Play"
   },
+  "com.smallgiantgames.empires": {
+    "name": "Empires & Puzzles: Match-3 RPG",
+    "source": "https://play.google.com/store/apps/details?id=com.smallgiantgames.empires&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.snapchat.android": {
     "name": "Snapchat",
     "source": "https://play.google.com/store/apps/details?id=com.snapchat.android&hl=en&gl=US",
     "type": "Google Play"
+  },
+  "com.sofunny.Sausage": {
+    "listed": "香肠派对",
+    "name": "香肠派对 · com.sofunny.Sausage",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.spotify.music": {
     "listed": "Spotify: Music and Podcasts",
@@ -1177,6 +1951,64 @@
     "source": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.supercell.clashofclans": {
+    "name": "Clash of Clans",
+    "source": "https://play.google.com/store/apps/details?id=com.supercell.clashofclans&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.supercell.clashofclans.baidu": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.supercell.clashofclans.baidu",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.supercell.clashofclans.mi": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.supercell.clashofclans.mi",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.supercell.clashofclans.nearme.gamecenter": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.supercell.clashofclans.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.supercell.clashofclans.qihoo": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.supercell.clashofclans.qihoo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.supercell.clashofclans.uc": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.supercell.clashofclans.uc",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.supercell.clashofclans.vivo": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.supercell.clashofclans.vivo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.supercell.clashofclans1": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.supercell.clashofclans1",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.supercell.clashofclans2": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.supercell.clashofclans2",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.supercell.clashroyale": {
+    "name": "Clash Royale",
+    "source": "https://play.google.com/store/apps/details?id=com.supercell.clashroyale&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.supercell.hayday": {
     "name": "Hay Day",
     "source": "https://play.google.com/store/apps/details?id=com.supercell.hayday&hl=en&gl=US",
@@ -1209,11 +2041,34 @@
     "source": "https://play.google.com/store/apps/details?id=com.taxsee.driver&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.tellurionmobile.realmcraft": {
+    "name": "RealmCraft: mine & craft world",
+    "source": "https://play.google.com/store/apps/details?id=com.tellurionmobile.realmcraft&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.tencent.KiHan": {
+    "listed": "火影忍者",
+    "name": "火影忍者 · com.tencent.KiHan",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.tencent.NBAMG": {
+    "listed": "最强NBA",
+    "name": "最强NBA · com.tencent.NBAMG",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.tencent.af": {
     "listed": "王牌战士",
     "name": "王牌战士 · Ace Force",
     "source": "https://sj.qq.com/appdetail/com.tencent.af",
     "type": "Tencent"
+  },
+  "com.tencent.game.rhythmmaster": {
+    "listed": "节奏大师",
+    "name": "节奏大师 · com.tencent.game.rhythmmaster",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.tencent.ig": {
     "listed": "PUBG MOBILE",
@@ -1226,6 +2081,16 @@
     "source": "https://www.myandroid.org/apps/com-tencent-igce",
     "type": "reference"
   },
+  "com.tencent.igfit": {
+    "name": "PUBG MOBILE FLASH",
+    "source": "https://play.google.com/store/apps/details?id=com.tencent.igfit&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "com.tencent.iglite": {
+    "name": "PUBG MOBILE LITE",
+    "source": "https://play.google.com/store/apps/details?id=com.tencent.iglite&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.tencent.jkchess": {
     "name": "金铲铲之战",
     "source": "https://app.mi.com/details?id=com.tencent.jkchess",
@@ -1237,17 +2102,53 @@
     "source": "https://app.mi.com/details?id=com.tencent.lolm",
     "type": "Xiaomi"
   },
+  "com.tencent.lolm.db": {
+    "listed": "英雄联盟手游体验服",
+    "name": "英雄联盟手游体验服 · com.tencent.lolm.db",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.tencent.lolmtyf": {
+    "listed": "英雄联盟手游体验服",
+    "name": "英雄联盟手游体验服 · com.tencent.lolmtyf",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.tencent.mf.uam": {
+    "listed": "暗区突围",
+    "name": "暗区突围 · com.tencent.mf.uam",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.tencent.mf.uamty": {
+    "listed": "暗区突围体验服",
+    "name": "暗区突围体验服 · com.tencent.mf.uamty",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.tencent.mtt": {
     "listed": "QQ浏览器",
     "name": "QQ Browser",
     "source": "https://app.mi.com/details?id=com.tencent.mtt",
     "type": "Xiaomi"
   },
+  "com.tencent.nba2kx": {
+    "listed": "美职篮全明星",
+    "name": "美职篮全明星 · com.tencent.nba2kx",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.tencent.shootgame": {
     "listed": "魂斗罗：归来",
     "name": "Contra: Return · CN",
     "source": "https://app.mi.com/details?id=com.tencent.shootgame",
     "type": "Xiaomi"
+  },
+  "com.tencent.tmgp.NBA": {
+    "listed": "最强NBA",
+    "name": "最强NBA · com.tencent.tmgp.NBA",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.tencent.tmgp.WePop": {
     "name": "跑跑卡丁车官方竞速版",
@@ -1299,10 +2200,27 @@
     "source": "https://www.gamenice.com/azyx/476.html",
     "type": "reference"
   },
+  "com.tencent.tmgp.dfm": {
+    "listed": "三角洲官服",
+    "name": "三角洲官服 · com.tencent.tmgp.dfm",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.tencent.tmgp.dfmexper": {
+    "listed": "三角洲体验服",
+    "name": "三角洲体验服 · com.tencent.tmgp.dfmexper",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.tencent.tmgp.dwrg": {
     "name": "Identity V · Tencent",
     "source": "https://www.kxdw.com/android/89128.html",
     "type": "reference"
+  },
+  "com.tencent.tmgp.kr.codm": {
+    "name": "콜 오브 듀티: 모바일",
+    "source": "https://play.google.com/store/apps/details?id=com.tencent.tmgp.kr.codm&hl=en&gl=US",
+    "type": "Google Play"
   },
   "com.tencent.tmgp.projectg": {
     "name": "和平精英 · Project G",
@@ -1366,6 +2284,12 @@
     "source": "https://app.mi.com/details?id=com.tencent.tmgp.supercell.brawlstars",
     "type": "Xiaomi"
   },
+  "com.tencent.tmgp.supercell.clashofclans": {
+    "listed": "部落冲突",
+    "name": "部落冲突 · com.tencent.tmgp.supercell.clashofclans",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.tencent.tmgp.wdsj666": {
     "name": "Minecraft · Tencent",
     "source": "https://www.kxdw.com/android/85808.html",
@@ -1377,6 +2301,12 @@
     "source": "https://app.mi.com/details?id=com.tencent.tmgp.wuxia",
     "type": "Xiaomi"
   },
+  "com.tencent.tmgp.yqqskp": {
+    "listed": "元气骑士应用宝",
+    "name": "元气骑士应用宝 · com.tencent.tmgp.yqqskp",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.tencent.videolite.android": {
     "name": "Tencent Video Lite",
     "source": "https://apkpure.net/cn/teng-xun-shi-pin-ji-su-ban/com.tencent.videolite.android/download",
@@ -1387,11 +2317,21 @@
     "source": "https://chrome-stats.com/d/com.tiltingpoint.oregon.trail.settlers",
     "type": "reference"
   },
+  "com.tocaboca.tocakitchen2": {
+    "name": "Toca Boca Jr: Fun Kids Games",
+    "source": "https://play.google.com/store/apps/details?id=com.tocaboca.tocakitchen2&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "com.tokopedia.tkpd": {
     "listed": "Tokopedia Selalu Ada Selalu Bisa",
     "name": "Tokopedia",
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part3.csv.tar.gz",
     "type": "dataset"
+  },
+  "com.tomtominc.candiesncurses": {
+    "name": "Candies 'n Curses",
+    "source": "https://play.google.com/store/apps/details?id=com.tomtominc.candiesncurses&hl=en&gl=US",
+    "type": "Google Play"
   },
   "com.truecaller": {
     "listed": "Truecaller: Spam Call Blocker",
@@ -1484,6 +2424,12 @@
     "source": "https://www.downxia.com/downinfo/445517.html",
     "type": "reference"
   },
+  "com.xbf.dbo": {
+    "listed": "Honor of Kings",
+    "name": "Honor of Kings · com.xbf.dbo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.xiaomi.calendar": {
     "listed": "Mi Calendar",
     "name": "Xiaomi Calendar",
@@ -1514,11 +2460,23 @@
     "source": "https://app.mi.com/details?id=com.youku.phone",
     "type": "Xiaomi"
   },
+  "com.youzu.bs": {
+    "listed": "官网服荒野乱斗",
+    "name": "官网服荒野乱斗 · com.youzu.bs",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.youzu.bs.mi": {
     "listed": "荒野乱斗账号绑定工具",
     "name": "荒野乱斗账号绑定工具 · Xiaomi",
     "source": "https://app.mi.com/details?id=com.youzu.bs.mi",
     "type": "Xiaomi"
+  },
+  "com.youzu.bs.nearme.gamecenter": {
+    "listed": "OPPO渠道服荒野乱斗",
+    "name": "OPPO渠道服荒野乱斗 · com.youzu.bs.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.zeptolab.cats.google": {
     "listed": "CATS: Crash Arena Turbo Stars",
@@ -1526,10 +2484,40 @@
     "source": "https://play.google.com/store/apps/details?id=com.zeptolab.cats.google&hl=en&gl=US",
     "type": "Google Play"
   },
+  "com.zhanhuo.mw": {
+    "listed": "现代战舰",
+    "name": "现代战舰 · com.zhanhuo.mw",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.zhanhuo.mw.lenovo": {
+    "listed": "现代战舰联想服",
+    "name": "现代战舰联想服 · com.zhanhuo.mw.lenovo",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.zhanhuo.mw.nearme.gamecenter": {
+    "listed": "现代战舰欧服",
+    "name": "现代战舰欧服 · com.zhanhuo.mw.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
   "com.zouchumigong02.mi": {
     "name": "走出迷宫 · Xiaomi",
     "source": "https://m.ali213.net/android/492381.html",
     "type": "reference"
+  },
+  "com.ztgame.bob": {
+    "listed": "球球大作战",
+    "name": "球球大作战 · com.ztgame.bob",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "com.ztgame.bob.op.nearme.gamecenter": {
+    "listed": "球球大作战",
+    "name": "球球大作战 · com.ztgame.bob.op.nearme.gamecenter",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
   },
   "com.zynga.starwars.hunters": {
     "name": "Star Wars: Hunters",
@@ -1553,6 +2541,32 @@
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part2.csv.tar.gz",
     "type": "dataset"
   },
+  "fi.twomenandadog.zombiecatchers": {
+    "name": "Zombie Catchers : Hunt & sell",
+    "source": "https://play.google.com/store/apps/details?id=fi.twomenandadog.zombiecatchers&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "game.free.rise.hole.up.io.love.balls.toss.up": {
+    "name": "Buddy Toss",
+    "source": "https://play.google.com/store/apps/details?id=game.free.rise.hole.up.io.love.balls.toss.up&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "games.onebutton.golfbattle": {
+    "name": "Golf Battle",
+    "source": "https://play.google.com/store/apps/details?id=games.onebutton.golfbattle&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "gg.net.gamon.bdTW": {
+    "listed": "少女乐团派对台服",
+    "name": "少女乐团派对台服 · gg.net.gamon.bdTW",
+    "source": "https://github.com/spike0en/oneplus_archive/releases/tag/CPH2747_16.0.2.401%28EX01%29_EU",
+    "type": "OnePlus firmware comment"
+  },
+  "gsn.game.zingplaynew1": {
+    "name": "Bắn cá Ica ZingPlay",
+    "source": "https://play.google.com/store/apps/details?id=gsn.game.zingplaynew1&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "idm.internet.download.manager": {
     "listed": "1DM: Browser & Video Download",
     "name": "1DM: Privacy Browser, Video & Torrent Downloader",
@@ -1573,6 +2587,16 @@
   "in.upstox.app": {
     "name": "Upstox Stocks IPO Mutual Funds",
     "source": "https://play.google.com/store/apps/details?id=in.upstox.app&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "io.teslatech.callbreak": {
+    "name": "Callbreak.com - Card game",
+    "source": "https://play.google.com/store/apps/details?id=io.teslatech.callbreak&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "io.voodoo.paper2": {
+    "name": "Paper.io 2",
+    "source": "https://play.google.com/store/apps/details?id=io.voodoo.paper2&hl=en&gl=US",
     "type": "Google Play"
   },
   "ir.divar": {
@@ -1611,6 +2635,11 @@
     "source": "https://play.google.com/store/apps/details?id=net.froemling.bombsquad&hl=en&gl=US",
     "type": "Google Play"
   },
+  "net.gamon.bdTW": {
+    "name": "BanG Dream! 少女樂團派對",
+    "source": "https://play.google.com/store/apps/details?id=net.gamon.bdTW&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "net.kishonti.gfxbench.gl.v40001.corporate": {
     "name": "GFXBench GL · Corporate 40001",
     "source": "FIRMWARE.md#catalog-ids",
@@ -1625,6 +2654,21 @@
     "name": "GFXBench Vulkan · Corporate 50005",
     "source": "https://android.googlesource.com/platform/frameworks/base/%2B/refs/tags/android-17.0.0_r1/core/res/res/values/config.xml",
     "type": "reference"
+  },
+  "net.mobigame.zombietsunami": {
+    "name": "Zombie Tsunami",
+    "source": "https://play.google.com/store/apps/details?id=net.mobigame.zombietsunami&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "net.peakgames.amy": {
+    "name": "Toy Blast",
+    "source": "https://play.google.com/store/apps/details?id=net.peakgames.amy&hl=en&gl=US",
+    "type": "Google Play"
+  },
+  "net.wargaming.wot.blitz": {
+    "name": "World of Tanks Blitz™",
+    "source": "https://play.google.com/store/apps/details?id=net.wargaming.wot.blitz&hl=en&gl=US",
+    "type": "Google Play"
   },
   "org.benchmark.demo": {
     "name": "AI Benchmark",
@@ -1668,10 +2712,20 @@
     "source": "https://play.google.com/store/apps/details?id=ru.yandex.yandexmaps&hl=en&gl=US",
     "type": "Google Play"
   },
+  "skydragon.honorofkings": {
+    "name": "Road of Kings - Endless Glory",
+    "source": "https://play.google.com/store/apps/details?id=skydragon.honorofkings&hl=en&gl=US",
+    "type": "Google Play"
+  },
   "skynet.cputhrottlingtest": {
     "name": "CPU Throttling Test",
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/blob/main/dataset/Part1.csv.tar.gz",
     "type": "dataset"
+  },
+  "smellymoo.sand": {
+    "name": "sand:box",
+    "source": "https://play.google.com/store/apps/details?id=smellymoo.sand&hl=en&gl=US",
+    "type": "Google Play"
   },
   "tldhz.adh.mi": {
     "name": "套龙的汉子 · Xiaomi",

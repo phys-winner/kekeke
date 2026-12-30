@@ -26,7 +26,7 @@ export default {
   "fail": "Nisam mogao napraviti kopiju. Koristite nedavni pretraživač s HTTPS-om i provjerite dostupnu memoriju.",
   "support": "Podržane su samo igre na listi. Ostale aplikacije možda neće raditi.",
   "help": "Kako funkcionišu profile?",
-  "about": "Alat radi na različitim Android uređajima. Spisak ispod dolazi iz firmvera jednog telefona.",
+  "about": "Alat radi na različitim Android uređajima. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Ova skupina ne jamči veću učinkovitost ili nižu temperaturu. Rezultati zavise od firmvera. Termalna zaštita ostaje uključena.",
   "groups": "Termalne grupe",
   "power": "Nastavljanje performansi",

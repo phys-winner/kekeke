@@ -26,7 +26,7 @@ export default {
   "fail": "Hindi ko kayang gumawa ng kopya. Gamitin ang isang kamakailang browser na may HTTPS at suriin ang magagamit na memorya.",
   "support": "Ang mga laro lamang sa listahan ang suportado. Maaaring hindi gumana ang iba pang mga app.",
   "help": "Paano gumagana ang mga profile?",
-  "about": "Gumagana ang tool sa iba't ibang mga aparato ng Android. Ang mga listahan sa ibaba ay nagmula sa firmware ng isang telepono.",
+  "about": "Gumagana ang tool sa iba't ibang mga aparato ng Android. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Ang mga grupo na ito ay hindi nagbibigay-garantiya ng mas mataas na pagganap o mas mababang temperatura. Ang mga resulta ay depende sa firmware. Ang panginit na proteksyon ay patuloy na naka-activate.",
   "groups": "Mga grupo ng thermal",
   "power": "Mga setting ng performance",

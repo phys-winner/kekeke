@@ -26,7 +26,7 @@ export default {
   "fail": "En pystynyt luomaan kopioita. Käytä äskettäistä selaimetta, jossa on HTTPS, ja tarkista käytettävissä oleva muisti.",
   "support": "Vain luettelossa olevia pelejä tuetaan. Muut sovellukset eivät ehkä toimi.",
   "help": "Miten profiileja käytetään?",
-  "about": "Työkalu toimii eri Android-laitteissa. Alla olevat luettelot tulevat yhden puhelimen firmwareesta.",
+  "about": "Työkalu toimii eri Android-laitteissa. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Nämä ryhmät eivät takaa korkeampaa suorituskykyä tai alhaisempaa lämpötilaa. Tulokset riippuvat firmwareesta. Lämpösuojelu pysyy mahdollisena.",
   "groups": "Termaliset ryhmät",
   "power": "Toiminnan asetukset",

@@ -26,7 +26,7 @@ export default {
   "fail": "Không thể tạo ra bản sao. Sử dụng trình duyệt gần đây với HTTPS và kiểm tra bộ nhớ có sẵn.",
   "support": "Chỉ có các trò chơi trong danh sách được hỗ trợ. Các ứng dụng khác có thể không hoạt động.",
   "help": "Các hồ sơ hoạt động như thế nào?",
-  "about": "Công cụ này hoạt động trên các thiết bị Android khác nhau. Danh sách dưới đây được lấy từ phần mềm cố định của một điện thoại.",
+  "about": "Công cụ này hoạt động trên các thiết bị Android khác nhau. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Các nhóm này không đảm bảo hiệu suất cao hơn hoặc nhiệt độ thấp hơn. Kết quả phụ thuộc vào firmware. Bảo vệ nhiệt vẫn được bật.",
   "groups": "Các nhóm nhiệt",
   "power": "Cài đặt hiệu suất",

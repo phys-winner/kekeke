@@ -26,7 +26,7 @@ export default {
   "fail": "Jag kunde inte skapa en kopia. Använd en nylig webbläsare med HTTPS och kontrollera det tillgängliga minnet.",
   "support": "Endast spel på listan stöds. Andra appar kanske inte fungerar.",
   "help": "Hur fungerar profiler?",
-  "about": "Verktyget fungerar på olika Android-enheter. Listan nedan kommer från firmwaren på en telefon.",
+  "about": "Verktyget fungerar på olika Android-enheter. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Dessa grupper garanterar inte högre prestanda eller lägre temperaturer. Resultaten beror på firmware. Termiskt skydd är aktiverat.",
   "groups": "Termiska grupper",
   "power": "Prestationsinställningar",

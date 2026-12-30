@@ -26,7 +26,7 @@ export default {
   "fail": "Nie mogłem stworzyć kopii. Korzystaj z najnowszej przeglądarki HTTPS i sprawdź dostępną pamięć.",
   "support": "Tylko gry na liście są obsługiwane. Inne aplikacje mogą nie działać.",
   "help": "Jak funkcjonują profile?",
-  "about": "Narzędzie działa na różnych urządzeniach z systemem Android. Poniższe listy pochodzą z oprogramowania jednego telefonu.",
+  "about": "Narzędzie działa na różnych urządzeniach z systemem Android. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Grupy te nie gwarantują wyższej wydajności ani niższych temperatur. Wyniki zależą od oprogramowania. Ochrona cieplna pozostaje włączona.",
   "groups": "Grupy termiczne",
   "power": "Ustawienia wydajności",

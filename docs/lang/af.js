@@ -26,7 +26,7 @@ export default {
   "fail": "Kon nie die kopie skep nie. Gebruik 'n onlangse blaaier met HTTPS en kyk na die beskikbare geheue.",
   "support": "Slegs speletjies op die lys word ondersteun. Ander programme werk dalk nie.",
   "help": "Hoe werk profiele?",
-  "about": "Die instrument werk op verskillende Android-toestelle. Die onderstaande lyste kom van die firmware van een selfoon.",
+  "about": "Die instrument werk op verskillende Android-toestelle. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Hierdie groepe waarborg nie hoër prestasie of laer temperature nie. Die resultate hang af van die firmware. Termiese beskerming bly ingeskakel.",
   "groups": "Termiese groepe",
   "power": "Prestasieinstellings",

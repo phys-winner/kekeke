@@ -26,7 +26,7 @@ export default {
   "fail": "Ik kon de kopie niet maken. Gebruik een recente browser met HTTPS en controleer het beschikbare geheugen.",
   "support": "Alleen spellen op de lijst worden ondersteund. Andere apps kunnen niet werken.",
   "help": "Hoe werken profielen?",
-  "about": "De tool werkt op verschillende Android-apparaten. De onderstaande lijsten komen van de firmware van één telefoon.",
+  "about": "De tool werkt op verschillende Android-apparaten. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Deze groepen garanderen geen hogere prestaties of lagere temperaturen. De resultaten zijn afhankelijk van de firmware. Warmtebescherming blijft ingeschakeld.",
   "groups": "Thermische groepen",
   "power": "Performance-instellingen",

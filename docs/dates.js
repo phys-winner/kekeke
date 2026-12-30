@@ -1,4 +1,12 @@
 export default {
+  "air.com.hypah.io.slither": {
+    "date": "2016-03-25",
+    "source": "https://play.google.com/store/apps/details?id=air.com.hypah.io.slither&hl=en&gl=US"
+  },
+  "bubbleshooter.orig": {
+    "date": "2013-02-27",
+    "source": "https://play.google.com/store/apps/details?id=bubbleshooter.orig&hl=en&gl=US"
+  },
   "cn.wps.moffice_eng": {
     "date": "2011-07-21",
     "source": "https://play.google.com/store/apps/details?id=cn.wps.moffice_eng&hl=en&gl=US"
@@ -6,6 +14,18 @@ export default {
   "co.brainly": {
     "date": "2015-09-23",
     "source": "https://play.google.com/store/apps/details?id=co.brainly&hl=en&gl=US"
+  },
+  "com.ChillyRoom.DungeonShooter": {
+    "date": "2017-02-16",
+    "source": "https://play.google.com/store/apps/details?id=com.ChillyRoom.DungeonShooter&hl=en&gl=US"
+  },
+  "com.FDGEntertainment.redball4.gp": {
+    "date": "2014-10-24",
+    "source": "https://play.google.com/store/apps/details?id=com.FDGEntertainment.redball4.gp&hl=en&gl=US"
+  },
+  "com.FireproofStudios.TheRoom4": {
+    "date": "2018-04-18",
+    "source": "https://play.google.com/store/apps/details?id=com.FireproofStudios.TheRoom4&hl=en&gl=US"
   },
   "com.UCMobile.intl": {
     "date": "2011-10-25",
@@ -27,6 +47,10 @@ export default {
     "date": "2014-01-07",
     "source": "https://play.google.com/store/apps/details?id=com.ak.ta.dainikbhaskar.activity&hl=en&gl=US"
   },
+  "com.aldagames.zombero.bullet.hell": {
+    "date": "2020-08-24",
+    "source": "https://play.google.com/store/apps/details?id=com.aldagames.zombero.bullet.hell&hl=en&gl=US"
+  },
   "com.alibaba.aliexpresshd": {
     "date": "2012-09-27",
     "source": "https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd&hl=en&gl=US"
@@ -34,6 +58,14 @@ export default {
   "com.alien.shooter.galaxy.attack": {
     "date": "2016-10-22",
     "source": "https://play.google.com/store/apps/details?id=com.alien.shooter.galaxy.attack&hl=en&gl=US"
+  },
+  "com.amanotes.beathopper": {
+    "date": "2018-01-16",
+    "source": "https://play.google.com/store/apps/details?id=com.amanotes.beathopper&hl=en&gl=US"
+  },
+  "com.amanotes.pamadancingroad": {
+    "date": "2018-10-29",
+    "source": "https://play.google.com/store/apps/details?id=com.amanotes.pamadancingroad&hl=en&gl=US"
   },
   "com.amazon.atozm": {
     "date": "2018-08-29",
@@ -59,9 +91,17 @@ export default {
     "date": "2011-07-26",
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/tree/main/dataset"
   },
+  "com.ansangha.drdriving": {
+    "date": "2013-06-19",
+    "source": "https://play.google.com/store/apps/details?id=com.ansangha.drdriving&hl=en&gl=US"
+  },
   "com.application.zomato": {
     "date": "2011-01-10",
     "source": "https://play.google.com/store/apps/details?id=com.application.zomato&hl=en&gl=US"
+  },
+  "com.appsomniacs.da2": {
+    "date": "2015-03-13",
+    "source": "https://play.google.com/store/apps/details?id=com.appsomniacs.da2&hl=en&gl=US"
   },
   "com.audible.application": {
     "date": "2010-08-12",
@@ -75,9 +115,21 @@ export default {
     "date": "2017-07-19",
     "source": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2&hl=en&gl=US"
   },
+  "com.azurgames.stackball": {
+    "date": "2019-03-21",
+    "source": "https://play.google.com/store/apps/details?id=com.azurgames.stackball&hl=en&gl=US"
+  },
   "com.baidu.searchbox": {
     "date": "2012-01-05",
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/tree/main/dataset"
+  },
+  "com.bandainamcoent.dblegends_ww": {
+    "date": "2018-05-17",
+    "source": "https://play.google.com/store/apps/details?id=com.bandainamcoent.dblegends_ww&hl=en&gl=US"
+  },
+  "com.begma.bhoppro": {
+    "date": "2016-11-16",
+    "source": "https://play.google.com/store/apps/details?id=com.begma.bhoppro&hl=en&gl=US"
   },
   "com.bigwinepot.nwdn.international": {
     "date": "2019-07-21",
@@ -99,6 +151,14 @@ export default {
     "date": "2016-10-12",
     "source": "https://play.google.com/store/apps/details?id=com.brave.browser&hl=en&gl=US"
   },
+  "com.bushiroad.en.bangdreamgbp": {
+    "date": "2018-04-03",
+    "source": "https://play.google.com/store/apps/details?id=com.bushiroad.en.bangdreamgbp&hl=en&gl=US"
+  },
+  "com.byril.seabattle2": {
+    "date": "2015-05-14",
+    "source": "https://play.google.com/store/apps/details?id=com.byril.seabattle2&hl=en&gl=US"
+  },
   "com.cabify.rider": {
     "date": "2011-11-14",
     "source": "https://play.google.com/store/apps/details?id=com.cabify.rider&hl=en&gl=US"
@@ -107,6 +167,14 @@ export default {
     "date": "2014-03-05",
     "source": "https://play.google.com/store/apps/details?id=com.camerasideas.instashot&hl=en&gl=US"
   },
+  "com.colorup.game": {
+    "date": "2018-12-27",
+    "source": "https://play.google.com/store/apps/details?id=com.colorup.game&hl=en&gl=US"
+  },
+  "com.com2us.smon.normal.freefull.google.kr.android.common": {
+    "date": "2014-06-02",
+    "source": "https://play.google.com/store/apps/details?id=com.com2us.smon.normal.freefull.google.kr.android.common&hl=en&gl=US"
+  },
   "com.cpuid.cpu_z": {
     "date": "2013-06-13",
     "source": "https://play.google.com/store/apps/details?id=com.cpuid.cpu_z&hl=en&gl=US"
@@ -114,6 +182,18 @@ export default {
   "com.cricbuzz.android": {
     "date": "2011-02-18",
     "source": "https://play.google.com/store/apps/details?id=com.cricbuzz.android&hl=en&gl=US"
+  },
+  "com.ction.playergames": {
+    "date": "2018-02-08",
+    "source": "https://play.google.com/store/apps/details?id=com.ction.playergames&hl=en&gl=US"
+  },
+  "com.diandian.gog": {
+    "date": "2017-09-08",
+    "source": "https://play.google.com/store/apps/details?id=com.diandian.gog&hl=en&gl=US"
+  },
+  "com.dingogames.tastyplanet4": {
+    "date": "2018-10-16",
+    "source": "https://play.google.com/store/apps/details?id=com.dingogames.tastyplanet4&hl=en&gl=US"
   },
   "com.dreamgames.royalkingdom": {
     "date": "2024-11-20",
@@ -139,9 +219,21 @@ export default {
     "date": "2013-05-29",
     "source": "https://play.google.com/store/apps/details?id=com.duolingo&hl=en&gl=US"
   },
+  "com.dvloper.granny": {
+    "date": "2017-11-24",
+    "source": "https://play.google.com/store/apps/details?id=com.dvloper.granny&hl=en&gl=US"
+  },
+  "com.ea.game.nfs14_row": {
+    "date": "2015-09-16",
+    "source": "https://play.google.com/store/apps/details?id=com.ea.game.nfs14_row&hl=en&gl=US"
+  },
   "com.ea.gp.fifamobile": {
     "date": "2016-10-10",
     "source": "https://play.google.com/store/apps/details?id=com.ea.gp.fifamobile&hl=en&gl=US"
+  },
+  "com.eldring.exominer": {
+    "date": "2020-11-09",
+    "source": "https://play.google.com/store/apps/details?id=com.eldring.exominer&hl=en&gl=US"
   },
   "com.engloryintertech.caping": {
     "date": "2015-08-06",
@@ -150,6 +242,10 @@ export default {
   "com.epicgames.fortnite": {
     "date": "2020-04-20",
     "source": "https://play.google.com/store/apps/details?id=com.epicgames.fortnite&hl=en&gl=US"
+  },
+  "com.eyu.piano": {
+    "date": "2017-11-09",
+    "source": "https://play.google.com/store/apps/details?id=com.eyu.piano&hl=en&gl=US"
   },
   "com.fabernovel.ratp": {
     "date": "2010-06-14",
@@ -167,9 +263,21 @@ export default {
     "date": "2020-01-25",
     "source": "https://play.google.com/store/apps/details?id=com.fancyforce.happywheels&hl=en&gl=US"
   },
+  "com.fct.global": {
+    "date": "2022-12-25",
+    "source": "https://play.google.com/store/apps/details?id=com.fct.global&hl=en&gl=US"
+  },
+  "com.featherweightgames.fx": {
+    "date": "2021-10-13",
+    "source": "https://play.google.com/store/apps/details?id=com.featherweightgames.fx&hl=en&gl=US"
+  },
   "com.finalwire.aida64": {
     "date": "2015-01-16",
     "source": "https://play.google.com/store/apps/details?id=com.finalwire.aida64&hl=en&gl=US"
+  },
+  "com.fingersoft.hillclimb": {
+    "date": "2012-09-22",
+    "source": "https://play.google.com/store/apps/details?id=com.fingersoft.hillclimb&hl=en&gl=US"
   },
   "com.firsttouchgames.dls7": {
     "date": "2020-01-14",
@@ -179,6 +287,18 @@ export default {
     "date": "2011-07-02",
     "source": "https://play.google.com/store/apps/details?id=com.flipkart.android&hl=en&gl=US"
   },
+  "com.frojo.moy6": {
+    "date": "2018-09-03",
+    "source": "https://play.google.com/store/apps/details?id=com.frojo.moy6&hl=en&gl=US"
+  },
+  "com.fugo.wow": {
+    "date": "2018-04-10",
+    "source": "https://play.google.com/store/apps/details?id=com.fugo.wow&hl=en&gl=US"
+  },
+  "com.fullfat.bw": {
+    "date": "2019-01-30",
+    "source": "https://play.google.com/store/apps/details?id=com.fullfat.bw&hl=en&gl=US"
+  },
   "com.fungames.sniper3d": {
     "date": "2014-11-13",
     "source": "https://play.google.com/store/apps/details?id=com.fungames.sniper3d&hl=en&gl=US"
@@ -186,6 +306,10 @@ export default {
   "com.futuremark.dmandroid.application": {
     "date": "2013-04-02",
     "source": "https://play.google.com/store/apps/details?id=com.futuremark.dmandroid.application&hl=en&gl=US"
+  },
+  "com.futuremark.pcmark.android.benchmark": {
+    "date": "2014-10-27",
+    "source": "https://play.google.com/store/apps/details?id=com.futuremark.pcmark.android.benchmark&hl=en&gl=US"
   },
   "com.game.space.shooter2": {
     "date": "2017-04-05",
@@ -202,6 +326,10 @@ export default {
   "com.gameloft.android.ANMP.GloftA9HM": {
     "date": "2018-07-25",
     "source": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM&hl=en&gl=US"
+  },
+  "com.gameloft.android.ANMP.GloftGGHM": {
+    "date": "2013-06-19",
+    "source": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftGGHM&hl=en&gl=US"
   },
   "com.gameloft.android.ANMP.GloftM5HM": {
     "date": "2014-07-23",
@@ -271,6 +399,14 @@ export default {
     "date": "2010-10-20",
     "source": "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=en&gl=US"
   },
+  "com.h8games.helixjump": {
+    "date": "2018-03-12",
+    "source": "https://play.google.com/store/apps/details?id=com.h8games.helixjump&hl=en&gl=US"
+  },
+  "com.herocraft.game.free.redball3": {
+    "date": "2016-07-26",
+    "source": "https://play.google.com/store/apps/details?id=com.herocraft.game.free.redball3&hl=en&gl=US"
+  },
   "com.imangi.templerun2": {
     "date": "2013-01-23",
     "source": "https://play.google.com/store/apps/details?id=com.imangi.templerun2&hl=en&gl=US"
@@ -286,6 +422,10 @@ export default {
   "com.iqiyi.i18n": {
     "date": "2019-05-23",
     "source": "https://play.google.com/store/apps/details?id=com.iqiyi.i18n&hl=en&gl=US"
+  },
+  "com.ironhidegames.android.kingdomrush4": {
+    "date": "2018-11-21",
+    "source": "https://play.google.com/store/apps/details?id=com.ironhidegames.android.kingdomrush4&hl=en&gl=US"
   },
   "com.ixigo.train.ixitrain": {
     "date": "2013-04-02",
@@ -303,13 +443,37 @@ export default {
     "date": "2016-09-12",
     "source": "https://play.google.com/store/apps/details?id=com.jio.media.jiobeats&hl=en&gl=US"
   },
+  "com.kabam.marvelbattle": {
+    "date": "2014-12-10",
+    "source": "https://play.google.com/store/apps/details?id=com.kabam.marvelbattle&hl=en&gl=US"
+  },
+  "com.kakaogames.gdts": {
+    "date": "2020-07-27",
+    "source": "https://play.google.com/store/apps/details?id=com.kakaogames.gdts&hl=en&gl=US"
+  },
   "com.kbzbank.kpaycustomer": {
     "date": "2018-06-29",
     "source": "https://play.google.com/store/apps/details?id=com.kbzbank.kpaycustomer&hl=en&gl=US"
   },
+  "com.ketchapp.knifehit": {
+    "date": "2018-01-20",
+    "source": "https://play.google.com/store/apps/details?id=com.ketchapp.knifehit&hl=en&gl=US"
+  },
   "com.kiloo.subwaysurf": {
     "date": "2012-09-20",
     "source": "https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf&hl=en&gl=US"
+  },
+  "com.king.candycrushsaga": {
+    "date": "2012-11-15",
+    "source": "https://play.google.com/store/apps/details?id=com.king.candycrushsaga&hl=en&gl=US"
+  },
+  "com.king.candycrushsodasaga": {
+    "date": "2014-11-11",
+    "source": "https://play.google.com/store/apps/details?id=com.king.candycrushsodasaga&hl=en&gl=US"
+  },
+  "com.king.farmheroessaga": {
+    "date": "2013-12-10",
+    "source": "https://play.google.com/store/apps/details?id=com.king.farmheroessaga&hl=en&gl=US"
   },
   "com.kurogame.wutheringwaves.global": {
     "date": "2024-05-17",
@@ -322,6 +486,10 @@ export default {
   "com.kwai.video": {
     "date": "2018-03-02",
     "source": "https://play.google.com/store/apps/details?id=com.kwai.video&hl=en&gl=US"
+  },
+  "com.kwalee.looper": {
+    "date": "2018-06-07",
+    "source": "https://play.google.com/store/apps/details?id=com.kwalee.looper&hl=en&gl=US"
   },
   "com.lazada.android": {
     "date": "2013-06-08",
@@ -342,6 +510,14 @@ export default {
   "com.linkedin.android": {
     "date": "2011-04-07",
     "source": "https://play.google.com/store/apps/details?id=com.linkedin.android&hl=en&gl=US"
+  },
+  "com.ludo.king": {
+    "date": "2016-12-17",
+    "source": "https://play.google.com/store/apps/details?id=com.ludo.king&hl=en&gl=US"
+  },
+  "com.madhead.tos.zh": {
+    "date": "2013-01-29",
+    "source": "https://play.google.com/store/apps/details?id=com.madhead.tos.zh&hl=en&gl=US"
   },
   "com.maleo.bussimulatorid": {
     "date": "2017-03-27",
@@ -395,6 +571,26 @@ export default {
     "date": "2016-11-02",
     "source": "https://play.google.com/store/apps/details?id=com.microsoft.teams&hl=en&gl=US"
   },
+  "com.mindy.grap1": {
+    "date": "2018-11-02",
+    "source": "https://play.google.com/store/apps/details?id=com.mindy.grap1&hl=en&gl=US"
+  },
+  "com.miniclip.carrom": {
+    "date": "2019-03-26",
+    "source": "https://play.google.com/store/apps/details?id=com.miniclip.carrom&hl=en&gl=US"
+  },
+  "com.miniclip.eightballpool": {
+    "date": "2013-01-23",
+    "source": "https://play.google.com/store/apps/details?id=com.miniclip.eightballpool&hl=en&gl=US"
+  },
+  "com.miniclip.ludo": {
+    "date": "2021-04-27",
+    "source": "https://play.google.com/store/apps/details?id=com.miniclip.ludo&hl=en&gl=US"
+  },
+  "com.miraclegames.farlight84": {
+    "date": "2023-04-18",
+    "source": "https://play.google.com/store/apps/details?id=com.miraclegames.farlight84&hl=en&gl=US"
+  },
   "com.miui.huanji": {
     "date": "2019-11-07",
     "source": "https://play.google.com/store/apps/details?id=com.miui.huanji&hl=en&gl=US"
@@ -439,9 +635,33 @@ export default {
     "date": "2014-07-01",
     "source": "https://play.google.com/store/apps/details?id=com.naver.linewebtoon&hl=en&gl=US"
   },
+  "com.nekki.shadowfight": {
+    "date": "2014-07-22",
+    "source": "https://play.google.com/store/apps/details?id=com.nekki.shadowfight&hl=en&gl=US"
+  },
+  "com.nekki.shadowfight3": {
+    "date": "2017-11-16",
+    "source": "https://play.google.com/store/apps/details?id=com.nekki.shadowfight3&hl=en&gl=US"
+  },
+  "com.netease.ko": {
+    "date": "2017-11-18",
+    "source": "https://play.google.com/store/apps/details?id=com.netease.ko&hl=en&gl=US"
+  },
+  "com.netease.newspike": {
+    "date": "2023-12-12",
+    "source": "https://play.google.com/store/apps/details?id=com.netease.newspike&hl=en&gl=US"
+  },
   "com.netflix.mediaclient": {
     "date": "2011-05-05",
     "source": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient&hl=en&gl=US"
+  },
+  "com.netmarble.lin2ws": {
+    "date": "2017-11-14",
+    "source": "https://play.google.com/store/apps/details?id=com.netmarble.lin2ws&hl=en&gl=US"
+  },
+  "com.netmarble.mherosgb": {
+    "date": "2015-04-29",
+    "source": "https://play.google.com/store/apps/details?id=com.netmarble.mherosgb&hl=en&gl=US"
   },
   "com.ngame.allstar.eu": {
     "date": "2017-12-19",
@@ -455,9 +675,17 @@ export default {
     "date": "2013-09-03",
     "source": "https://play.google.com/store/apps/details?id=com.nis.app&hl=en&gl=US"
   },
+  "com.noodlecake.yesyourgrace": {
+    "date": "2024-02-01",
+    "source": "https://play.google.com/store/apps/details?id=com.noodlecake.yesyourgrace&hl=en&gl=US"
+  },
   "com.nu.production": {
     "date": "2014-04-25",
     "source": "https://play.google.com/store/apps/details?id=com.nu.production&hl=en&gl=US"
+  },
+  "com.octro.teenpatti": {
+    "date": "2013-07-24",
+    "source": "https://play.google.com/store/apps/details?id=com.octro.teenpatti&hl=en&gl=US"
   },
   "com.opera.app.news": {
     "date": "2018-07-24",
@@ -479,6 +707,22 @@ export default {
     "date": "2019-07-15",
     "source": "https://play.google.com/store/apps/details?id=com.os.space.force.galaxy.alien&hl=en&gl=US"
   },
+  "com.outfit7.mytalkingangelafree": {
+    "date": "2014-12-03",
+    "source": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingangelafree&hl=en&gl=US"
+  },
+  "com.outfit7.mytalkingtom2": {
+    "date": "2018-11-06",
+    "source": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2&hl=en&gl=US"
+  },
+  "com.outfit7.mytalkingtomfree": {
+    "date": "2013-11-11",
+    "source": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtomfree&hl=en&gl=US"
+  },
+  "com.parking.game": {
+    "date": "2018-11-30",
+    "source": "https://play.google.com/store/apps/details?id=com.parking.game&hl=en&gl=US"
+  },
   "com.pay4vend.pay4vend": {
     "date": "2016-02-19",
     "source": "https://play.google.com/store/apps/details?id=com.pay4vend.pay4vend&hl=en&gl=US"
@@ -491,9 +735,37 @@ export default {
     "date": "2012-08-14",
     "source": "https://play.google.com/store/apps/details?id=com.pinterest&hl=en&gl=US"
   },
+  "com.plarium.mechlegion": {
+    "date": "2021-08-09",
+    "source": "https://play.google.com/store/apps/details?id=com.plarium.mechlegion&hl=en&gl=US"
+  },
+  "com.playdigious.deadcells.mobile": {
+    "date": "2020-06-02",
+    "source": "https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile&hl=en&gl=US"
+  },
+  "com.playgendary.kickthebuddy": {
+    "date": "2018-05-22",
+    "source": "https://play.google.com/store/apps/details?id=com.playgendary.kickthebuddy&hl=en&gl=US"
+  },
+  "com.playgendary.tanks": {
+    "date": "2018-06-04",
+    "source": "https://play.google.com/store/apps/details?id=com.playgendary.tanks&hl=en&gl=US"
+  },
+  "com.playgendary.tom": {
+    "date": "2018-06-19",
+    "source": "https://play.google.com/store/apps/details?id=com.playgendary.tom&hl=en&gl=US"
+  },
   "com.playit.videoplayer": {
     "date": "2019-11-08",
     "source": "https://play.google.com/store/apps/details?id=com.playit.videoplayer&hl=en&gl=US"
+  },
+  "com.playrix.gardenscapes": {
+    "date": "2016-08-24",
+    "source": "https://play.google.com/store/apps/details?id=com.playrix.gardenscapes&hl=en&gl=US"
+  },
+  "com.playrix.homescapes": {
+    "date": "2017-09-19",
+    "source": "https://play.google.com/store/apps/details?id=com.playrix.homescapes&hl=en&gl=US"
   },
   "com.playrix.township": {
     "date": "2013-11-08",
@@ -519,6 +791,10 @@ export default {
     "date": "2021-02-25",
     "source": "https://play.google.com/store/apps/details?id=com.radio.pocketfm&hl=en&gl=US"
   },
+  "com.rayark.deemo2": {
+    "date": "2022-01-12",
+    "source": "https://play.google.com/store/apps/details?id=com.rayark.deemo2&hl=en&gl=US"
+  },
   "com.reddit.frontpage": {
     "date": "2016-04-06",
     "source": "https://play.google.com/store/apps/details?id=com.reddit.frontpage&hl=en&gl=US"
@@ -531,13 +807,33 @@ export default {
     "date": "2021-03-28",
     "source": "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrift&hl=en&gl=US"
   },
+  "com.riseup.game": {
+    "date": "2018-03-31",
+    "source": "https://play.google.com/store/apps/details?id=com.riseup.game&hl=en&gl=US"
+  },
   "com.roblox.client": {
     "date": "2014-07-15",
     "source": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en&gl=US"
   },
+  "com.robtopx.geometryjumplite": {
+    "date": "2013-09-15",
+    "source": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjumplite&hl=en&gl=US"
+  },
+  "com.rockstargames.gtalcs": {
+    "date": "2016-02-11",
+    "source": "https://play.google.com/store/apps/details?id=com.rockstargames.gtalcs&hl=en&gl=US"
+  },
+  "com.rovio.baba": {
+    "date": "2015-07-23",
+    "source": "https://play.google.com/store/apps/details?id=com.rovio.baba&hl=en&gl=US"
+  },
   "com.rubygames.assassin": {
     "date": "2019-10-09",
     "source": "https://play.google.com/store/apps/details?id=com.rubygames.assassin&hl=en&gl=US"
+  },
+  "com.run.tower.defense": {
+    "date": "2025-03-03",
+    "source": "https://play.google.com/store/apps/details?id=com.run.tower.defense&hl=en&gl=US"
   },
   "com.sahibinden": {
     "date": "2014-06-26",
@@ -554,6 +850,10 @@ export default {
   "com.sdu.didi.psnger": {
     "date": "2016-04-13",
     "source": "https://play.google.com/store/apps/details?id=com.sdu.didi.psnger&hl=en&gl=US"
+  },
+  "com.secondarm.taptapdash": {
+    "date": "2015-11-05",
+    "source": "https://play.google.com/store/apps/details?id=com.secondarm.taptapdash&hl=en&gl=US"
   },
   "com.sgiggle.production": {
     "date": "2010-09-29",
@@ -574,6 +874,10 @@ export default {
   "com.shopee.th": {
     "date": "2015-08-13",
     "source": "https://play.google.com/store/apps/details?id=com.shopee.th&hl=en&gl=US"
+  },
+  "com.smallgiantgames.empires": {
+    "date": "2017-03-01",
+    "source": "https://play.google.com/store/apps/details?id=com.smallgiantgames.empires&hl=en&gl=US"
   },
   "com.smzdm.client.android": {
     "date": "2012-04-27",
@@ -599,6 +903,14 @@ export default {
     "date": "2018-12-12",
     "source": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars&hl=en&gl=US"
   },
+  "com.supercell.clashofclans": {
+    "date": "2013-09-30",
+    "source": "https://play.google.com/store/apps/details?id=com.supercell.clashofclans&hl=en&gl=US"
+  },
+  "com.supercell.clashroyale": {
+    "date": "2016-03-01",
+    "source": "https://play.google.com/store/apps/details?id=com.supercell.clashroyale&hl=en&gl=US"
+  },
   "com.supercell.hayday": {
     "date": "2013-11-13",
     "source": "https://play.google.com/store/apps/details?id=com.supercell.hayday&hl=en&gl=US"
@@ -615,6 +927,10 @@ export default {
     "date": "2011-10-27",
     "source": "https://play.google.com/store/apps/details?id=com.taxsee.driver&hl=en&gl=US"
   },
+  "com.tellurionmobile.realmcraft": {
+    "date": "2016-04-28",
+    "source": "https://play.google.com/store/apps/details?id=com.tellurionmobile.realmcraft&hl=en&gl=US"
+  },
   "com.tencent.androidqqmail": {
     "date": "2013-01-10",
     "source": "https://play.google.com/store/apps/details?id=com.tencent.androidqqmail&hl=en&gl=US"
@@ -623,6 +939,10 @@ export default {
     "date": "2018-03-19",
     "source": "https://play.google.com/store/apps/details?id=com.tencent.ig&hl=en&gl=US"
   },
+  "com.tencent.igfit": {
+    "date": "2026-11-11",
+    "source": "https://play.google.com/store/apps/details?id=com.tencent.igfit&hl=en&gl=US"
+  },
   "com.tencent.mm": {
     "date": "2011-01-30",
     "source": "https://play.google.com/store/apps/details?id=com.tencent.mm&hl=en&gl=US"
@@ -630,6 +950,18 @@ export default {
   "com.tencent.qqlivei18n": {
     "date": "2019-07-19",
     "source": "https://play.google.com/store/apps/details?id=com.tencent.qqlivei18n&hl=en&gl=US"
+  },
+  "com.tencent.tmgp.kr.codm": {
+    "date": "2024-08-21",
+    "source": "https://play.google.com/store/apps/details?id=com.tencent.tmgp.kr.codm&hl=en&gl=US"
+  },
+  "com.tocaboca.tocakitchen2": {
+    "date": "2015-05-25",
+    "source": "https://play.google.com/store/apps/details?id=com.tocaboca.tocakitchen2&hl=en&gl=US"
+  },
+  "com.tomtominc.candiesncurses": {
+    "date": "2018-10-23",
+    "source": "https://play.google.com/store/apps/details?id=com.tomtominc.candiesncurses&hl=en&gl=US"
   },
   "com.truecaller": {
     "date": "2012-05-31",
@@ -727,13 +1059,29 @@ export default {
     "date": "2011-06-22",
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/tree/main/dataset"
   },
+  "fi.twomenandadog.zombiecatchers": {
+    "date": "2016-01-27",
+    "source": "https://play.google.com/store/apps/details?id=fi.twomenandadog.zombiecatchers&hl=en&gl=US"
+  },
   "free.tube.premium.advanced.tuber": {
     "date": "2021-02-04",
     "source": "https://play.google.com/store/apps/details?id=free.tube.premium.advanced.tuber&hl=en&gl=US"
   },
+  "game.free.rise.hole.up.io.love.balls.toss.up": {
+    "date": "2018-07-20",
+    "source": "https://play.google.com/store/apps/details?id=game.free.rise.hole.up.io.love.balls.toss.up&hl=en&gl=US"
+  },
+  "games.onebutton.golfbattle": {
+    "date": "2018-10-24",
+    "source": "https://play.google.com/store/apps/details?id=games.onebutton.golfbattle&hl=en&gl=US"
+  },
   "grit.storytel.app": {
     "date": "2016-09-16",
     "source": "https://play.google.com/store/apps/details?id=grit.storytel.app&hl=en&gl=US"
+  },
+  "gsn.game.zingplaynew1": {
+    "date": "2013-09-09",
+    "source": "https://play.google.com/store/apps/details?id=gsn.game.zingplaynew1&hl=en&gl=US"
   },
   "id.dana": {
     "date": "2019-05-07",
@@ -763,6 +1111,14 @@ export default {
     "date": "2016-05-19",
     "source": "https://play.google.com/store/apps/details?id=io.silvrr.installment&hl=en&gl=US"
   },
+  "io.teslatech.callbreak": {
+    "date": "2014-11-02",
+    "source": "https://play.google.com/store/apps/details?id=io.teslatech.callbreak&hl=en&gl=US"
+  },
+  "io.voodoo.paper2": {
+    "date": "2018-09-13",
+    "source": "https://play.google.com/store/apps/details?id=io.voodoo.paper2&hl=en&gl=US"
+  },
   "jp.konami.pesam": {
     "date": "2017-05-23",
     "source": "https://play.google.com/store/apps/details?id=jp.konami.pesam&hl=en&gl=US"
@@ -782,6 +1138,18 @@ export default {
   "net.froemling.bombsquad": {
     "date": "2014-09-15",
     "source": "https://play.google.com/store/apps/details?id=net.froemling.bombsquad&hl=en&gl=US"
+  },
+  "net.mobigame.zombietsunami": {
+    "date": "2013-09-10",
+    "source": "https://play.google.com/store/apps/details?id=net.mobigame.zombietsunami&hl=en&gl=US"
+  },
+  "net.peakgames.amy": {
+    "date": "2014-12-12",
+    "source": "https://play.google.com/store/apps/details?id=net.peakgames.amy&hl=en&gl=US"
+  },
+  "net.wargaming.wot.blitz": {
+    "date": "2014-12-03",
+    "source": "https://play.google.com/store/apps/details?id=net.wargaming.wot.blitz&hl=en&gl=US"
   },
   "nl.marktplaats.android": {
     "date": "2011-07-08",
@@ -815,9 +1183,17 @@ export default {
     "date": "2016-03-10",
     "source": "https://play.google.com/store/apps/details?id=sg.bigo.live&hl=en&gl=US"
   },
+  "skydragon.honorofkings": {
+    "date": "2019-11-25",
+    "source": "https://play.google.com/store/apps/details?id=skydragon.honorofkings&hl=en&gl=US"
+  },
   "skynet.cputhrottlingtest": {
     "date": "2017-06-19",
     "source": "https://github.com/gauthamp10/Google-Playstore-Dataset/tree/main/dataset"
+  },
+  "smellymoo.sand": {
+    "date": "2015-05-28",
+    "source": "https://play.google.com/store/apps/details?id=smellymoo.sand&hl=en&gl=US"
   },
   "tv.twitch.android.app": {
     "date": "2015-05-20",

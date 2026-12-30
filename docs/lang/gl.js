@@ -26,7 +26,7 @@ export default {
   "fail": "Non puiden crear a copia. Use un navegador recente con HTTPS e compruebe a memoria dispoñible.",
   "support": "Só se admiten os xogos da lista. Outras aplicacións poden non funcionar.",
   "help": "Como funcionan os perfiles?",
-  "about": "A ferramenta funciona en diferentes dispositivos Android. As listas a continuación provén do firmware dun teléfono.",
+  "about": "A ferramenta funciona en diferentes dispositivos Android. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Estes grupos non garanten un rendemento máis alto nin temperaturas máis baixas. Os resultados dependen do firmware. A protección térmica permanece activada.",
   "groups": "Grupos térmicos",
   "power": "Configuración de rendemento",

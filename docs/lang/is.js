@@ -26,7 +26,7 @@ export default {
   "fail": "Ég gat ekki búið til afrit. Notaðu nýjan vafra með HTTPS og athugaðu fyrirkomanlegt minnið.",
   "support": "Aðeins leikur á listanum eru studdir. Önnur forrit geta ekki virkað.",
   "help": "Hvernig virka prófílar?",
-  "about": "Verkið virkar á mismunandi Android tæki. Listanir hér að neðan koma frá firmware af einu síma.",
+  "about": "Verkið virkar á mismunandi Android tæki. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Þessar hópar geta ekki tryggt hærri árangur eða lægri hitastigi. Niðurstöðurnar eru háðar firmware. Hitivernd er virk.",
   "groups": "Þermisflokkar",
   "power": "Uppfærslustöðvar",

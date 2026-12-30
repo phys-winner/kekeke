@@ -26,7 +26,7 @@ export default {
   "fail": "Nem tudtuk létrehozni a másolatot. Használjon egy HTTPS-es böngészőt és ellenőrizze a rendelkezésre álló memóriát.",
   "support": "Csak a listán szereplő játékokat támogatjuk. Más alkalmazások nem működhetnek.",
   "help": "Hogyan működnek a profilok?",
-  "about": "Az eszköz különböző Android készülékeken működik. Az alábbi listák egy telefon rögzítő szoftveréből származnak.",
+  "about": "Az eszköz különböző Android készülékeken működik. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Ezek a csoportok nem garantálják a magasabb teljesítményt vagy a alacsonyabb hőmérsékletet. Az eredmények a firmware-tól függnek. A hővédelem működtetett marad.",
   "groups": "Termikus csoportok",
   "power": "A teljesítmény beállítása",

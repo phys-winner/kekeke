@@ -26,7 +26,7 @@ export default {
   "fail": "Angikwazanga ukudala ikhophi. Sebenzisa isiphequluli sakamuva esine-HTTPS bese uhlola imemori etholakalayo.",
   "support": "Imidlalo ekulolu hlu kuphela esekelwayo. Ezinye izinhlelo zokusebenza zingase zingasebenzi.",
   "help": "Isebenza kanjani iphrofayili?",
-  "about": "Leli thuluzi lisebenza kumadivayisi ahlukahlukene e-Android. Uhlu olungezansi luvela ku-firmware yocingo olulodwa.",
+  "about": "Leli thuluzi lisebenza kumadivayisi ahlukahlukene e-Android. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "La maqembu awaqinisekisi ukusebenza okuphezulu noma amazinga okushisa aphansi. Imiphumela incike ku-firmware. Ukuvikelwa kokushisa kuhlala kusebenze.",
   "groups": "Amaqembu okushisa",
   "power": "Izilungiselelo zokusebenza",

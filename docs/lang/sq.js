@@ -26,7 +26,7 @@ export default {
   "fail": "Nuk mund ta krijoj kopjen. Përdorni një shfletues të fundit me HTTPS dhe kontrolloni kujtesën e disponueshme.",
   "support": "Vetëm lojërat në listë mbështeten. Aplikacionet e tjera mund të mos funksionojnë.",
   "help": "Si funksionojnë profilet?",
-  "about": "Mjet funksionon në pajisje të ndryshme Android. Lista e mëposhtme vjen nga firmware e një telefoni.",
+  "about": "Mjet funksionon në pajisje të ndryshme Android. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Këto grupe nuk garantojnë performancë më të lartë ose temperatura më të ulëta. Rezultatet varen nga firmware. Mbrojtja termike mbetet e mundshme.",
   "groups": "Grupet termale",
   "power": "Vendosjet e performancës",

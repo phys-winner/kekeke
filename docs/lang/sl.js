@@ -26,7 +26,7 @@ export default {
   "fail": "Ne morem ustvariti kopije. Uporabite nedavni brskalnik z HTTPS-om in preverite razpoložljiv spomin.",
   "support": "Podpirane so le igre na seznamu. Druge aplikacije morda ne delujejo.",
   "help": "Kako delujejo profili?",
-  "about": "orodje deluje na različnih Android naprav. Spodnji seznami so zasnovani s firmvera enega telefona.",
+  "about": "orodje deluje na različnih Android naprav. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Te skupine ne zagotavljajo višjih zmogljivosti ali nižjih temperatur. Rezultati so odvisni od firmvera. Vključena je toplotna zaščita.",
   "groups": "Termalne skupine",
   "power": "Nastavitve zmogljivosti",

@@ -1,0 +1,2116 @@
+{
+ "files": {
+  "odm/etc/temperature_profile/sys_thermal_control_config.xml": "4d9c4dd7ec051e71805f9750486486769938e536b2a9fb195d3e83507860042c",
+  "system_ext/app/Battery/Battery.apk!assets/oms/battery_secret_plugin-master.zip!classes.dex": "85731c010b2273aed329030dd9940fc5ed9c4647c664b3002a3e249250f1b73f",
+  "my_product/etc/refresh_rate_config.xml": "96a180cce262bb6d9fa2927cabb36a75bc91658cd43ba0e61c36984246fcf2bd",
+  "my_product/etc/oplus_vrr_config.json": "292cd58ffd79389beb209195bd93b69589476917a78f096afbe5b8b462c8c9d4",
+  "my_stock/priv-app/OplusGames/OplusGames.apk!assets/sys_gamespace_applist_whitelist_assets.xml": "2a70883af6e197069f75fe05e75acce91aeed223f182282426ea4a16d07bcbda",
+  "my_stock/app/COSA/COSA.apk!assets/sys_gamespace_config.json": "78b3d8f384cb845ce5963463af47e0603950395337f2ee722eb4bf4fc26b45b2",
+  "my_product/etc/extension/sys_game_manager_config.json": "e0548cc5738e111cbe096e2fe496ac4babe1cbd0e9b802eddcfb0413d17569c8",
+  "my_product/etc/extension/sys_graphic_enhancement_config.json": "00968dcb9ba923b99467f0b2e0e5f0a6d36ec1868e416503c57b343052672321",
+  "system/system/etc/gpp_app_list": "ad7c516ec613ae1ff8f4d790cecd13e2c3a60b5d40120c98d7eaf3ecfd9cf5a7",
+  "vendor/etc/mpam/config.json": "745adeb47b7c9e520a5e59188f95548e65f5378924b15f07c2d20ab6fe377571"
+ },
+ "thermal": {
+  "default": {
+   "cpu": [
+    3,
+    3
+   ],
+   "gpu": [
+    9,
+    1
+   ]
+  },
+  "specific": [
+   {
+    "packages": [
+     "com.android.settings",
+     "com.android.mms",
+     "com.android.contacts",
+     "com.google.android.calendar",
+     "com.android.systemui"
+    ],
+    "cpu": null,
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.protopop.brightridge"
+    ],
+    "cpu": [
+     4,
+     4
+    ],
+    "gpu": [
+     5,
+     5
+    ]
+   },
+   {
+    "packages": [
+     "com.tencent.tmgp.sgame",
+     "com.mobile.legends",
+     "com.tencent.tmgp.sgamece",
+     "com.bairimeng.dmmdzz.nearme.gamecenter"
+    ],
+    "cpu": [
+     12,
+     5
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.levelinfinite.sgameGlobalESports",
+     "com.xbf.dbo",
+     "com.levelinfinite.sgameGlobal.vivo",
+     "com.levelinfinite.sgameGlobam.na",
+     "com.levelinfinite.sgameGlobal.huawei",
+     "com.levelinfinite.sgameGlobal.kbinstaller",
+     "com.levelinfinite.sgameGlobal.midaspay",
+     "com.levelinfinite.sgameGlobalTY",
+     "com.levelinfinite.sgameGlobal",
+     "com.lovegame.hk.hokbok",
+     "skydragon.honorofkings"
+    ],
+    "cpu": [
+     12,
+     5
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "ai.nreal.nebula.universal"
+    ],
+    "cpu": [
+     5,
+     3
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.tencent.tmgp.djsy",
+     "com.tencent.tmgp.eyou.blqx",
+     "com.netease.blqx.nearme.gamecenter",
+     "com.netease.blqx",
+     "com.netease.lztg",
+     "com.netease.lztg.nearme.gamecenter",
+     "com.tencent.tmgp.yongyong.lztg",
+     "com.netease.blqx.vivo",
+     "com.netease.blqx.mi",
+     "com.netease.blqx.bilibili",
+     "com.netease.lztg.vivo",
+     "com.netease.lztg1.mi",
+     "com.netease.lztg.huawei",
+     "com.netease.lztg.bilibili"
+    ],
+    "cpu": [
+     5,
+     3
+    ],
+    "gpu": [
+     2,
+     0
+    ]
+   },
+   {
+    "packages": [
+     "com.baidu.BaiduMap",
+     "com.autonavi.minimap",
+     "com.tencent.map",
+     "com.ovital.ovitalMap",
+     "com.google.android.apps.maps",
+     "com.mmi.maps"
+    ],
+    "cpu": [
+     8,
+     9
+    ],
+    "gpu": [
+     2,
+     0
+    ]
+   },
+   {
+    "packages": [
+     "com.riotgames.internal.wildrift.trunk",
+     "com.riotgames.internal.wildrift.test",
+     "com.riotgames.league.wildriftvn",
+     "com.riotgames.league.wildrifttw",
+     "com.riotgames.league.wildrift",
+     "com.tencent.lolm"
+    ],
+    "cpu": [
+     12,
+     5
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.mojang.minecraftpe"
+    ],
+    "cpu": [
+     11,
+     6
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.tencent.tmgp.pubgmhd",
+     "com.tencent.ig",
+     "com.pubg.krmobile",
+     "com.vng.pubgmobile",
+     "com.rekoo.pubgm",
+     "com.tencent.tmgp.projectg",
+     "com.tencent.igce",
+     "com.tencent.tmgp.cod",
+     "com.pubg.imobile"
+    ],
+    "cpu": [
+     12,
+     5
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.activision.callofduty.shooter"
+    ],
+    "cpu": [
+     12,
+     5
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.epicgames.fortnite"
+    ],
+    "cpu": [
+     12,
+     5
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.yingxiong.dftk.nearme.gamecenter",
+     "com.yxhy.dftk.vivo",
+     "com.yingxiong.dftk1.mi",
+     "com.yingxiong.dftk.huawei",
+     "com.pwrd.xsmdl.vivo",
+     "com.pwrd.xsmdl.mi",
+     "com.pwrd.xsmdl.huawei"
+    ],
+    "cpu": [
+     7,
+     4
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.denachina.g13002010.nearme.gamecenter"
+    ],
+    "cpu": [
+     7,
+     4
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.tencent.tmgp.speedmobile",
+     "com.ChillyRoom.nearme.gamecenter",
+     "com.youzu.bs.nearme.gamecenter"
+    ],
+    "cpu": [
+     5,
+     4
+    ],
+    "gpu": [
+     10,
+     3
+    ]
+   },
+   {
+    "packages": [
+     "com.tencent.tmgp.cf",
+     "com.netease.hyxd.nearme.gamecenter",
+     "com.pwrd.xxajh.nearme.gamecenter",
+     "com.pwrd.xxajh.vivo",
+     "com.pwrd.xxajh.mi",
+     "com.pwrd.xxajh.huawei",
+     "com.pwrd.xxajh.bilibili",
+     "com.netease.hyxd.vivo",
+     "com.netease.hyxd.mi",
+     "com.netease.hyxd.huawei",
+     "com.netease.hyxd.bili"
+    ],
+    "cpu": [
+     5,
+     4
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.tencent.YiRen",
+     "com.tencent.af",
+     "com.pwrd.smdl",
+     "com.netease.jddsaef",
+     "com.netease.jddsaef.nearme.gamecenter",
+     "com.tencent.tmgp.jddsaef",
+     "com.netease.moba.nearme.gamecenter",
+     "com.tencent.tmgp.kaopu.jzpaj",
+     "com.netease.moba",
+     "com.netease.moba.vivo",
+     "com.netease.moba.mi",
+     "com.netease.moba.bili"
+    ],
+    "cpu": [
+     5,
+     3
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.miHoYo.GenshinImpact",
+     "com.miHoYo.enterprise.HK4E",
+     "com.miHoYo.bh3.nearme.gamecenter",
+     "com.miHoYo.enterprise.NGHSoD",
+     "com.miHoYo.Yuanshen",
+     "com.miHoYo.bh3.vivo",
+     "com.miHoYo.bh3.mi",
+     "com.miHoYo.bh3.huawei",
+     "com.miHoYo.bh3.bilibili",
+     "com.netease.sky.vivo",
+     "com.netease.sky.mi",
+     "com.netease.sky.huawei",
+     "com.netease.sky.bilibili",
+     "com.netease.sky.nearme.gamecenter",
+     "com.netease.harrypotter",
+     "com.netease.harrypotter.bilibili"
+    ],
+    "cpu": [
+     5,
+     3
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.tencent.tmgp.wuxia"
+    ],
+    "cpu": [
+     8,
+     5
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.tencent.tmgp.tstl",
+     "com.tencent.shootgame"
+    ],
+    "cpu": [
+     5,
+     3
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.tencent.KiHan",
+     "com.sofunny.Sausage",
+     "com.netease.dwrg",
+     "com.netease.dwrg.nearme.gamecenter",
+     "com.tencent.tmgp.WePop"
+    ],
+    "cpu": [
+     5,
+     3
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.netease.mc.aligames",
+     "com.ztgame.bob",
+     "com.netease.mc.nearme.gamecenter",
+     "com.netease.mc.vivo",
+     "com.netease.mc.mi",
+     "com.netease.mc.huawei",
+     "com.netease.mc.bili"
+    ],
+    "cpu": [
+     5,
+     3
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.netease.mrzh.nearme.gamecenter",
+     "com.netease.mrzh.vivo",
+     "com.netease.mrzh.mi",
+     "com.netease.mrzh.huawei",
+     "com.netease.mrzh.bilibili"
+    ],
+    "cpu": [
+     5,
+     4
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.oppo.daydreamvideo"
+    ],
+    "cpu": [
+     2,
+     7
+    ],
+    "gpu": [
+     2,
+     1
+    ]
+   },
+   {
+    "packages": [
+     "com.funnypuri.client",
+     "com.ss.android.ugc.aweme",
+     "com.ss.android.ugc.aweme.lite",
+     "com.smile.gifmaker",
+     "com.ss.android.ugc.live",
+     "com.zhiliaoapp.musically.go",
+     "com.kugou.fanxing",
+     "com.kuaishou.nebula",
+     "com.next.innovation.takatak",
+     "in.mohalla.video.lite"
+    ],
+    "cpu": [
+     6,
+     7
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.oppo.camera",
+     "com.oplus.camera"
+    ],
+    "cpu": [
+     3,
+     0
+    ],
+    "gpu": [
+     13,
+     5
+    ]
+   },
+   {
+    "packages": [
+     "com.heytap.market",
+     "com.baidu.netdisk",
+     "com.android.vending",
+     "com.xunlei.downloadprovider",
+     "com.coolapk.market"
+    ],
+    "cpu": null,
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.oplus.launcher",
+     "com.android.launcher"
+    ],
+    "cpu": [
+     3,
+     0
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.happyelements.AndroidAnimal",
+     "com.qqgame.hlddz",
+     "cn.jj",
+     "com.tencent.lzhx",
+     "com.mfp.jelly.oppo",
+     "com.nearme.gamecenter.ddz.nearme.gamecenter",
+     "com.tencent.peng",
+     "com.qqgame.happymj"
+    ],
+    "cpu": [
+     5,
+     4
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.instagram.android",
+     "com.android.chrome"
+    ],
+    "cpu": null,
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.eg.android.AlipayGphone",
+     "com.teamtalk.im",
+     "com.alibaba.android.rimet",
+     "com.facebook.katana"
+    ],
+    "cpu": [
+     11,
+     11
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.tencent.mm",
+     "com.tencent.mobileqq",
+     "org.telegram.messenger.web"
+    ],
+    "cpu": [
+     11,
+     9
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.reddit.frontpage"
+    ],
+    "cpu": [
+     6,
+     7
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.t2ksports.nba2k15android",
+     "com.t2ksports.nba2k16android",
+     "com.t2ksports.nba2k17android",
+     "com.t2ksports.nba2k18and",
+     "com.t2ksports.nba2k19and",
+     "com.t2ksports.nba2k20and"
+    ],
+    "cpu": [
+     5,
+     4
+    ],
+    "gpu": [
+     13,
+     5
+    ]
+   },
+   {
+    "packages": [
+     "com.tencent.qqlive",
+     "com.youku.phone",
+     "com.qiyi.video",
+     "com.tencent.qqsports",
+     "com.amazon.avod.thirdpartyclient",
+     "tv.danmaku.bili"
+    ],
+    "cpu": [
+     7,
+     9
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.google.android.youtube",
+     "com.netflix.mediaclient"
+    ],
+    "cpu": [
+     8,
+     9
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.tencent.weishi",
+     "com.baidu.haokan",
+     "com.ss.android.article.video"
+    ],
+    "cpu": [
+     7,
+     9
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "org.zwanoo.android.speedtest",
+     "org.zwanoo.android.speedtest.china"
+    ],
+    "cpu": [
+     6,
+     4
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.oplus.engineermode"
+    ],
+    "cpu": [
+     5,
+     4
+    ],
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.sina.weibo",
+     "com.heytap.browser",
+     "com.baidu.searchbox",
+     "com.tencent.mtt",
+     "com.zhihu.android",
+     "com.UCMobile",
+     "com.xingin.xhs"
+    ],
+    "cpu": null,
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.kugou.android",
+     "com.netease.cloudmusic"
+    ],
+    "cpu": null,
+    "gpu": null
+   },
+   {
+    "packages": [
+     "com.antutu.ABenchMark",
+     "com.antutu.benchmark.full",
+     "com.ludashi.benchmark",
+     "com.ludashi.benchmark2",
+     "com.ludashi.benchmark.play"
+    ],
+    "cpu": [
+     12,
+     12
+    ],
+    "gpu": [
+     12,
+     6
+    ],
+    "rows": [
+     {
+      "tempGear": "3",
+      "cpu": "-1"
+     },
+     {
+      "tempGear": "5",
+      "cpu": "-1"
+     },
+     {
+      "tempGear": "6",
+      "cpu": "-1"
+     },
+     {
+      "tempGear": "7",
+      "cpu": "-1"
+     },
+     {
+      "tempGear": "8",
+      "cpu": "-1",
+      "restrict": "0"
+     },
+     {
+      "tempGear": "9",
+      "cpu": "-1",
+      "restrict": "1"
+     },
+     {
+      "tempGear": "10",
+      "cpu": "-1",
+      "restrict": "0",
+      "modem": "3"
+     },
+     {
+      "tempGear": "11",
+      "cpu": "-1",
+      "gpu": "-1",
+      "restrict": "4",
+      "modem": "3"
+     },
+     {
+      "tempGear": "12",
+      "cpu": "12",
+      "gpu": "6",
+      "modem": "3",
+      "disTorch": "1"
+     },
+     {
+      "tempGear": "13",
+      "cpu": "12",
+      "gpu": "6",
+      "modem": "3"
+     },
+     {
+      "tempGear": "14",
+      "restrict": "0",
+      "modem": "3"
+     }
+    ]
+   },
+   {
+    "packages": [
+     "com.primatelabs.geekbench5.corporate",
+     "com.primatelabs.geekbench5",
+     "com.futuremark.pcmark.android.benchmark",
+     "net.kishonti.gfxbench.v50006.corporate",
+     "net.kishonti.gfxbench.gl.v50000.corporate",
+     "com.primatelabs.geekbench6.corporate",
+     "com.futuremark.dmandroid.application",
+     "com.andromeda.androbench2",
+     "com.glbenchmark.glbenchmark27",
+     "net.kishonti.gfxbench",
+     "com.primatelabs.geekbench7",
+     "com.primatelabs.geekbench6"
+    ],
+    "cpu": [
+     13,
+     12
+    ],
+    "gpu": [
+     13,
+     6
+    ],
+    "rows": [
+     {
+      "tempGear": "3",
+      "cpu": "-1"
+     },
+     {
+      "tempGear": "9",
+      "cpu": "-1",
+      "brightness": "1",
+      "modem": "0"
+     },
+     {
+      "tempGear": "10",
+      "cpu": "-1",
+      "restrict": "0",
+      "brightness": "2",
+      "modem": "0"
+     },
+     {
+      "tempGear": "11",
+      "cpu": "-1",
+      "gpu": "-1",
+      "restrict": "0",
+      "brightness": "3",
+      "modem": "0"
+     },
+     {
+      "tempGear": "12",
+      "cpu": "-1",
+      "gpu": "-1",
+      "restrict": "0",
+      "brightness": "4",
+      "modem": "0"
+     },
+     {
+      "tempGear": "13",
+      "cpu": "12",
+      "gpu": "6",
+      "restrict": "0",
+      "brightness": "5",
+      "modem": "0"
+     },
+     {
+      "tempGear": "14",
+      "cpu": "12",
+      "gpu": "6",
+      "restrict": "0",
+      "modem": "3"
+     },
+     {
+      "tempGear": "15",
+      "cpu": "13",
+      "gpu": "6",
+      "restrict": "0",
+      "modem": "3"
+     },
+     {
+      "tempGear": "16",
+      "cpu": "13",
+      "gpu": "6",
+      "restrict": "0",
+      "modem": "3"
+     }
+    ]
+   },
+   {
+    "packages": [
+     "com.coloros.gallery3d"
+    ],
+    "cpu": [
+     3,
+     0
+    ],
+    "gpu": null
+   }
+  ]
+ },
+ "lists": {
+  "thermal_benchmarks": {
+   "file": "odm/etc/temperature_profile/sys_thermal_control_config.xml",
+   "where": "thermalPolicyConfigItem/specific",
+   "packages": [
+    "com.andromeda.androbench2",
+    "com.antutu.ABenchMark",
+    "com.antutu.benchmark.full",
+    "com.futuremark.dmandroid.application",
+    "com.futuremark.pcmark.android.benchmark",
+    "com.glbenchmark.glbenchmark27",
+    "com.ludashi.benchmark",
+    "com.ludashi.benchmark.play",
+    "com.ludashi.benchmark2",
+    "com.primatelabs.geekbench5",
+    "com.primatelabs.geekbench5.corporate",
+    "com.primatelabs.geekbench6",
+    "com.primatelabs.geekbench6.corporate",
+    "com.primatelabs.geekbench7",
+    "net.kishonti.gfxbench",
+    "net.kishonti.gfxbench.gl.v50000.corporate",
+    "net.kishonti.gfxbench.v50006.corporate"
+   ]
+  },
+  "thermal_late": {
+   "file": "odm/etc/temperature_profile/sys_thermal_control_config.xml",
+   "where": "thermalPolicyConfigItem/specific",
+   "packages": [
+    "com.activision.callofduty.shooter",
+    "com.bairimeng.dmmdzz.nearme.gamecenter",
+    "com.epicgames.fortnite",
+    "com.levelinfinite.sgameGlobal",
+    "com.levelinfinite.sgameGlobal.huawei",
+    "com.levelinfinite.sgameGlobal.kbinstaller",
+    "com.levelinfinite.sgameGlobal.midaspay",
+    "com.levelinfinite.sgameGlobal.vivo",
+    "com.levelinfinite.sgameGlobalESports",
+    "com.levelinfinite.sgameGlobalTY",
+    "com.levelinfinite.sgameGlobam.na",
+    "com.lovegame.hk.hokbok",
+    "com.mobile.legends",
+    "com.pubg.imobile",
+    "com.pubg.krmobile",
+    "com.rekoo.pubgm",
+    "com.riotgames.internal.wildrift.test",
+    "com.riotgames.internal.wildrift.trunk",
+    "com.riotgames.league.wildrift",
+    "com.riotgames.league.wildrifttw",
+    "com.riotgames.league.wildriftvn",
+    "com.tencent.ig",
+    "com.tencent.igce",
+    "com.tencent.lolm",
+    "com.tencent.tmgp.cod",
+    "com.tencent.tmgp.projectg",
+    "com.tencent.tmgp.pubgmhd",
+    "com.tencent.tmgp.sgame",
+    "com.tencent.tmgp.sgamece",
+    "com.vng.pubgmobile",
+    "com.xbf.dbo",
+    "skydragon.honorofkings"
+   ]
+  },
+  "thermal_no_cpu": {
+   "file": "odm/etc/temperature_profile/sys_thermal_control_config.xml",
+   "where": "thermalPolicyConfigItem/specific",
+   "packages": [
+    "com.android.chrome",
+    "com.android.contacts",
+    "com.android.mms",
+    "com.android.settings",
+    "com.android.systemui",
+    "com.android.vending",
+    "com.baidu.netdisk",
+    "com.baidu.searchbox",
+    "com.coolapk.market",
+    "com.google.android.calendar",
+    "com.heytap.browser",
+    "com.heytap.market",
+    "com.instagram.android",
+    "com.kugou.android",
+    "com.netease.cloudmusic",
+    "com.sina.weibo",
+    "com.tencent.mtt",
+    "com.UCMobile",
+    "com.xingin.xhs",
+    "com.xunlei.downloadprovider",
+    "com.zhihu.android"
+   ]
+  },
+  "thermal_other": {
+   "file": "odm/etc/temperature_profile/sys_thermal_control_config.xml",
+   "where": "thermalPolicyConfigItem/specific",
+   "packages": [
+    "ai.nreal.nebula.universal",
+    "cn.jj",
+    "com.alibaba.android.rimet",
+    "com.amazon.avod.thirdpartyclient",
+    "com.android.launcher",
+    "com.autonavi.minimap",
+    "com.baidu.BaiduMap",
+    "com.baidu.haokan",
+    "com.ChillyRoom.nearme.gamecenter",
+    "com.coloros.gallery3d",
+    "com.denachina.g13002010.nearme.gamecenter",
+    "com.eg.android.AlipayGphone",
+    "com.facebook.katana",
+    "com.funnypuri.client",
+    "com.google.android.apps.maps",
+    "com.google.android.youtube",
+    "com.happyelements.AndroidAnimal",
+    "com.kuaishou.nebula",
+    "com.kugou.fanxing",
+    "com.mfp.jelly.oppo",
+    "com.miHoYo.bh3.bilibili",
+    "com.miHoYo.bh3.huawei",
+    "com.miHoYo.bh3.mi",
+    "com.miHoYo.bh3.nearme.gamecenter",
+    "com.miHoYo.bh3.vivo",
+    "com.miHoYo.enterprise.HK4E",
+    "com.miHoYo.enterprise.NGHSoD",
+    "com.miHoYo.GenshinImpact",
+    "com.miHoYo.Yuanshen",
+    "com.mmi.maps",
+    "com.mojang.minecraftpe",
+    "com.nearme.gamecenter.ddz.nearme.gamecenter",
+    "com.netease.blqx",
+    "com.netease.blqx.bilibili",
+    "com.netease.blqx.mi",
+    "com.netease.blqx.nearme.gamecenter",
+    "com.netease.blqx.vivo",
+    "com.netease.dwrg",
+    "com.netease.dwrg.nearme.gamecenter",
+    "com.netease.harrypotter",
+    "com.netease.harrypotter.bilibili",
+    "com.netease.hyxd.bili",
+    "com.netease.hyxd.huawei",
+    "com.netease.hyxd.mi",
+    "com.netease.hyxd.nearme.gamecenter",
+    "com.netease.hyxd.vivo",
+    "com.netease.jddsaef",
+    "com.netease.jddsaef.nearme.gamecenter",
+    "com.netease.lztg",
+    "com.netease.lztg.bilibili",
+    "com.netease.lztg.huawei",
+    "com.netease.lztg.nearme.gamecenter",
+    "com.netease.lztg.vivo",
+    "com.netease.lztg1.mi",
+    "com.netease.mc.aligames",
+    "com.netease.mc.bili",
+    "com.netease.mc.huawei",
+    "com.netease.mc.mi",
+    "com.netease.mc.nearme.gamecenter",
+    "com.netease.mc.vivo",
+    "com.netease.moba",
+    "com.netease.moba.bili",
+    "com.netease.moba.mi",
+    "com.netease.moba.nearme.gamecenter",
+    "com.netease.moba.vivo",
+    "com.netease.mrzh.bilibili",
+    "com.netease.mrzh.huawei",
+    "com.netease.mrzh.mi",
+    "com.netease.mrzh.nearme.gamecenter",
+    "com.netease.mrzh.vivo",
+    "com.netease.sky.bilibili",
+    "com.netease.sky.huawei",
+    "com.netease.sky.mi",
+    "com.netease.sky.nearme.gamecenter",
+    "com.netease.sky.vivo",
+    "com.netflix.mediaclient",
+    "com.next.innovation.takatak",
+    "com.oplus.camera",
+    "com.oplus.engineermode",
+    "com.oplus.launcher",
+    "com.oppo.camera",
+    "com.oppo.daydreamvideo",
+    "com.ovital.ovitalMap",
+    "com.protopop.brightridge",
+    "com.pwrd.smdl",
+    "com.pwrd.xsmdl.huawei",
+    "com.pwrd.xsmdl.mi",
+    "com.pwrd.xsmdl.vivo",
+    "com.pwrd.xxajh.bilibili",
+    "com.pwrd.xxajh.huawei",
+    "com.pwrd.xxajh.mi",
+    "com.pwrd.xxajh.nearme.gamecenter",
+    "com.pwrd.xxajh.vivo",
+    "com.qiyi.video",
+    "com.qqgame.happymj",
+    "com.qqgame.hlddz",
+    "com.reddit.frontpage",
+    "com.smile.gifmaker",
+    "com.sofunny.Sausage",
+    "com.ss.android.article.video",
+    "com.ss.android.ugc.aweme",
+    "com.ss.android.ugc.aweme.lite",
+    "com.ss.android.ugc.live",
+    "com.t2ksports.nba2k15android",
+    "com.t2ksports.nba2k16android",
+    "com.t2ksports.nba2k17android",
+    "com.t2ksports.nba2k18and",
+    "com.t2ksports.nba2k19and",
+    "com.t2ksports.nba2k20and",
+    "com.teamtalk.im",
+    "com.tencent.af",
+    "com.tencent.KiHan",
+    "com.tencent.lzhx",
+    "com.tencent.map",
+    "com.tencent.mm",
+    "com.tencent.mobileqq",
+    "com.tencent.peng",
+    "com.tencent.qqlive",
+    "com.tencent.qqsports",
+    "com.tencent.shootgame",
+    "com.tencent.tmgp.cf",
+    "com.tencent.tmgp.djsy",
+    "com.tencent.tmgp.eyou.blqx",
+    "com.tencent.tmgp.jddsaef",
+    "com.tencent.tmgp.kaopu.jzpaj",
+    "com.tencent.tmgp.speedmobile",
+    "com.tencent.tmgp.tstl",
+    "com.tencent.tmgp.WePop",
+    "com.tencent.tmgp.wuxia",
+    "com.tencent.tmgp.yongyong.lztg",
+    "com.tencent.weishi",
+    "com.tencent.YiRen",
+    "com.yingxiong.dftk.huawei",
+    "com.yingxiong.dftk.nearme.gamecenter",
+    "com.yingxiong.dftk1.mi",
+    "com.youku.phone",
+    "com.youzu.bs.nearme.gamecenter",
+    "com.yxhy.dftk.vivo",
+    "com.zhiliaoapp.musically.go",
+    "com.ztgame.bob",
+    "in.mohalla.video.lite",
+    "org.telegram.messenger.web",
+    "org.zwanoo.android.speedtest",
+    "org.zwanoo.android.speedtest.china",
+    "tv.danmaku.bili"
+   ]
+  },
+  "battery_secret_plugin": {
+   "file": "system_ext/app/Battery/Battery.apk!assets/oms/battery_secret_plugin-master.zip!classes.dex",
+   "where": "string constants, both lists",
+   "packages": [
+    "com.andromeda.androbench2",
+    "com.antutu.ABenchMark",
+    "com.antutu.ABenchMark.lite",
+    "com.antutu.benchmark.full",
+    "com.antutu.benchmark.full.lite",
+    "com.futuremark.dmandroid.application",
+    "com.futuremark.pcmark.android.benchmark",
+    "com.glbenchmark.glbenchmark27",
+    "com.ludashi.aibench",
+    "com.ludashi.benchmark",
+    "com.ludashi.benchmark.play",
+    "com.ludashi.benchmark2",
+    "com.primatelabs.geekbench",
+    "com.primatelabs.geekbench5",
+    "org.benchmark.demo"
+   ]
+  },
+  "refresh_rate_7": {
+   "file": "my_product/etc/refresh_rate_config.xml",
+   "where": "item rateId=\"7-…\"",
+   "packages": [
+    "cc.clashofmagic.s1",
+    "cc.clashofmagic.s2",
+    "cm.blizzard.wtcg.hearthstone",
+    "co.plenixclash.server.o",
+    "com.activision.callofduty.codesports",
+    "com.activision.callofduty.esports",
+    "com.activision.callofduty.shooter",
+    "com.aldagames.zombero.bullet.hell",
+    "com.aqtw.zz",
+    "com.atrasis.live",
+    "com.atrasis.original",
+    "com.axlebolt.standoff2",
+    "com.bandainamcoent.dblegends_ww",
+    "com.begma.bhoppro",
+    "com.bf.sgs.hdexp",
+    "com.ChillyRoom.DungeonShooter",
+    "com.ea.games.r3_na",
+    "com.ea.games.r3_row",
+    "com.eldring.exominer",
+    "com.fct.global",
+    "com.featherweightgames.fx",
+    "com.fingersoft.hillclimb",
+    "com.garena.game.codm",
+    "com.hermes.mk",
+    "com.hermes.mk.bilibili",
+    "com.kakaogames.gdts",
+    "com.kiloo.subwaysurf",
+    "com.madhead.tos.zh",
+    "com.miniclip.ludo",
+    "com.mobile.legends",
+    "com.netease.mc.aligames",
+    "com.netease.mc.honor",
+    "com.netease.mc.nearme.gamecenter",
+    "com.netease.mctest",
+    "com.netease.newspike",
+    "com.netease.x19",
+    "com.noodlecake.yesyourgrace",
+    "com.oplus.heydemo",
+    "com.plarium.mechlegion",
+    "com.playdigious.deadcells.mobile",
+    "com.proxima.dfm",
+    "com.rayark.deemo2",
+    "com.rockstargames.gtalcs",
+    "com.rovio.baba",
+    "com.sgshd.nearme.gamecenter",
+    "com.supercell.brawlstars",
+    "com.supercell.clashofclans",
+    "com.supercell.clashofclans.baidu",
+    "com.supercell.clashofclans.mi",
+    "com.supercell.clashofclans.nearme.gamecenter",
+    "com.supercell.clashofclans.qihoo",
+    "com.supercell.clashofclans.uc",
+    "com.supercell.clashofclans.vivo",
+    "com.supercell.clashofclans1",
+    "com.supercell.clashofclans2",
+    "com.supercell.clashroyale",
+    "com.tencent.game.rhythmmaster",
+    "com.tencent.jkchess",
+    "com.tencent.KiHan",
+    "com.tencent.lolm",
+    "com.tencent.lolm.db",
+    "com.tencent.lolmtyf",
+    "com.tencent.mf.uam",
+    "com.tencent.mf.uamty",
+    "com.tencent.tmgp.cf",
+    "com.tencent.tmgp.cod",
+    "com.tencent.tmgp.dfm",
+    "com.tencent.tmgp.dfmexper",
+    "com.tencent.tmgp.kr.codm",
+    "com.tencent.tmgp.speedmobile",
+    "com.tencent.tmgp.supercell.brawlstars",
+    "com.tencent.tmgp.supercell.clashofclans",
+    "com.tencent.tmgp.wdsj666",
+    "com.tencent.tmgp.WePop",
+    "com.tomtominc.candiesncurses",
+    "com.zhanhuo.mw",
+    "com.zhanhuo.mw.lenovo",
+    "com.zhanhuo.mw.nearme.gamecenter"
+   ]
+  },
+  "refresh_rate_4": {
+   "file": "my_product/etc/refresh_rate_config.xml",
+   "where": "item rateId=\"4-…\"",
+   "packages": [
+    "com.netease.yhtj",
+    "com.netease.yhtj.aligames",
+    "com.netease.yhtj.bilibili",
+    "com.netease.yhtj.bytedance.gamecenter",
+    "com.netease.yhtj.gg",
+    "com.netease.yhtj.honor",
+    "com.netease.yhtj.huawei",
+    "com.netease.yhtj.jh",
+    "com.netease.yhtj.kuaishou",
+    "com.netease.yhtj.m4399",
+    "com.netease.yhtj.meta",
+    "com.netease.yhtj.mi",
+    "com.netease.yhtj.nearme.gamecenter",
+    "com.netease.yhtj.ua",
+    "com.netease.yhtj.vivo",
+    "com.tencent.tmgp.codev",
+    "com.tencent.tmgp.pubgmhd"
+   ]
+  },
+  "refresh_rate_3_locked": {
+   "file": "my_product/etc/refresh_rate_config.xml",
+   "where": "item rateId=\"3-…\" disableViewOverride=\"true\"",
+   "packages": [
+    "com.antutu.ABenchMark",
+    "com.antutu.benchmark.full",
+    "com.bushiroad.en.bangdreamgbp",
+    "com.ChillyRoom.nearme.gamecenter",
+    "com.coloros.gallery3d",
+    "com.dfjz.moba",
+    "com.dfjz.moba.aligames",
+    "com.dfjz.moba.bilibili",
+    "com.dfjz.moba.honor",
+    "com.dfjz.moba.huawei",
+    "com.dfjz.moba.kuaishou",
+    "com.dfjz.moba.m4399",
+    "com.dfjz.moba.mi",
+    "com.dfjz.moba.nearme.gamecenter",
+    "com.dfjz.moba.vivo",
+    "com.dragon.read",
+    "com.futuremark.pcmark.android.benchmark",
+    "com.galasports.b5.nearme.gamecenter",
+    "com.gameloft.android.ANMP.GloftA9HM",
+    "com.levelinfinite.sgameGlobal",
+    "com.levelinfinite.sgameGlobal.huawei",
+    "com.levelinfinite.sgameGlobal.kbinstaller",
+    "com.levelinfinite.sgameGlobal.midaspay",
+    "com.levelinfinite.sgameGlobal.vivo",
+    "com.levelinfinite.sgameGlobalESports",
+    "com.levelinfinite.sgameGlobalTY",
+    "com.levelinfinite.sgameGlobam.na",
+    "com.lovegame.hk.hokbok",
+    "com.ludashi.benchmark2",
+    "com.market.heydemo",
+    "com.miraclegames.farlight84",
+    "com.mojang.minecraftpe",
+    "com.netease.hyxd.nearme.gamecenter",
+    "com.oneplus.gallery",
+    "com.oppo.daydreamvideo",
+    "com.pubg.imobile",
+    "com.pubg.krmobile",
+    "com.rekoo.pubgm",
+    "com.riotgames.internal.wildrift.test",
+    "com.riotgames.internal.wildrift.trunk",
+    "com.riotgames.league.wildrift",
+    "com.riotgames.league.wildrifttw",
+    "com.riotgames.league.wildriftvn",
+    "com.run.tower.defense",
+    "com.sofunny.Sausage",
+    "com.tencent.ig",
+    "com.tencent.igce",
+    "com.tencent.igfit",
+    "com.tencent.iglite",
+    "com.tencent.nba2kx",
+    "com.tencent.NBAMG",
+    "com.tencent.tmgp.NBA",
+    "com.tencent.tmgp.projectg",
+    "com.tencent.tmgp.sgame",
+    "com.tencent.tmgp.sgamece",
+    "com.tencent.tmgp.yqqskp",
+    "com.vng.pubgmobile",
+    "com.xbf.dbo",
+    "com.youzu.bs",
+    "com.youzu.bs.nearme.gamecenter",
+    "com.ztgame.bob",
+    "com.ztgame.bob.op.nearme.gamecenter",
+    "gg.net.gamon.bdTW",
+    "net.gamon.bdTW",
+    "skydragon.honorofkings"
+   ]
+  },
+  "refresh_rate_3": {
+   "file": "my_product/etc/refresh_rate_config.xml",
+   "where": "item rateId=\"3-…\"",
+   "packages": [
+    "cn.xuexi.android",
+    "com.alibaba.android.rimet",
+    "com.altanredes.altanvoip",
+    "com.android.contacts",
+    "com.android.documentsui",
+    "com.android.incallui",
+    "com.android.launcher",
+    "com.android.mms",
+    "com.android.permissioncontroller",
+    "com.android.phone",
+    "com.android.printspooler",
+    "com.android.server.telecom",
+    "com.android.settings",
+    "com.android.stk",
+    "com.android.systemui",
+    "com.android.vending",
+    "com.android.wallpaper.livepicker",
+    "com.baidu.homework",
+    "com.callapp.contacts",
+    "com.chaozh.iReader.dj",
+    "com.coloros.accessibilityassistant",
+    "com.coloros.assistantscreen",
+    "com.coloros.bootreg",
+    "com.coloros.childrenspace",
+    "com.coloros.codebook",
+    "com.coloros.colordirectservice",
+    "com.coloros.digitalwellbeing",
+    "com.coloros.directui",
+    "com.coloros.filemanager",
+    "com.coloros.findmyphone",
+    "com.coloros.floatassistant",
+    "com.coloros.ocrscanner",
+    "com.coloros.operationManual",
+    "com.coloros.oshare",
+    "com.coloros.relax",
+    "com.coloros.scenemode",
+    "com.coloros.sceneservice",
+    "com.coloros.sharescreen",
+    "com.coloros.shortcuts",
+    "com.coloros.smartlock",
+    "com.coloros.smartsidebar",
+    "com.coloros.video",
+    "com.coloros.weather",
+    "com.coloros.weather.service",
+    "com.eg.android.AlipayGphone",
+    "com.facebook.orca",
+    "com.google.android.apps.messaging",
+    "com.google.android.apps.photos",
+    "com.google.android.contacts",
+    "com.google.android.dialer",
+    "com.google.android.permissioncontroller",
+    "com.heytap.health",
+    "com.heytap.market",
+    "com.heytap.mydevices",
+    "com.heytap.ocsp.client",
+    "com.heytap.pictorial",
+    "com.heytap.quicksearchbox",
+    "com.heytap.tas",
+    "com.heytap.themestore",
+    "com.immomo.momo",
+    "com.imo.android.imoim",
+    "com.instapro2.android",
+    "com.kmxs.reader",
+    "com.kuaiduizuoye.scan",
+    "com.kugou.android",
+    "com.ld.ring",
+    "com.ludashi.benchmark",
+    "com.nearme.instant.platfor",
+    "com.nearme.instant.platform",
+    "com.nearme.note",
+    "com.nearme.themestore",
+    "com.netease.cloudmusic",
+    "com.oneplus.bbs",
+    "com.oplus.acc.gac",
+    "com.oplus.account",
+    "com.oplus.aod",
+    "com.oplus.appdetail",
+    "com.oplus.apprecover",
+    "com.oplus.battery",
+    "com.oplus.blacklistapp",
+    "com.oplus.consumerIRApp",
+    "com.oplus.encryption",
+    "com.oplus.exserviceui",
+    "com.oplus.eyeprotect",
+    "com.oplus.games",
+    "com.oplus.gesture",
+    "com.oplus.linker",
+    "com.oplus.logkit",
+    "com.oplus.melody",
+    "com.oplus.member",
+    "com.oplus.multiapp",
+    "com.oplus.notificationmanager",
+    "com.oplus.ocar",
+    "com.oplus.omoji",
+    "com.oplus.ota",
+    "com.oplus.owork",
+    "com.oplus.pantanal.ums",
+    "com.oplus.safecenter",
+    "com.oplus.screenrecorder",
+    "com.oplus.screenshot",
+    "com.oplus.securitypermission",
+    "com.oplus.sos",
+    "com.oplus.themestore",
+    "com.oplus.trafficmonitor",
+    "com.oplus.uxdesign",
+    "com.oplus.vip",
+    "com.oplus.wallpapers",
+    "com.oplus.wirelesssettings",
+    "com.oppo.store",
+    "com.phonepe.app",
+    "com.redteamobile.roaming",
+    "com.sankuai.meituan",
+    "com.shuqi.controller",
+    "com.snda.wifilocating",
+    "com.spotify.music",
+    "com.supercell.clashroyale.nearme.gamecenter",
+    "com.teamtalk.im",
+    "com.tencent.karaoke",
+    "com.tencent.mm",
+    "com.tencent.mobileqq",
+    "com.tencent.qqmusic",
+    "com.tencent.wework",
+    "com.truecaller",
+    "com.whatsapp",
+    "com.whatsapp.w4b",
+    "com.ximalaya.ting.android",
+    "com.xs.fm",
+    "gogolook.callgogolook2",
+    "in.mohalla.sharechat",
+    "org.telegram.messenger",
+    "ovo.id",
+    "sg.omi",
+    "tv.danmaku.bili"
+   ]
+  },
+  "extremeHighRate": {
+   "file": "my_product/etc/refresh_rate_config.xml",
+   "where": "extremeHighRate",
+   "packages": [
+    "com.facebook.katana",
+    "com.instagram.android",
+    "com.sina.weibo",
+    "com.tencent.mm",
+    "com.tencent.mobileqq",
+    "com.twitter.android",
+    "com.whatsapp",
+    "com.xingin.xhs"
+   ]
+  },
+  "vrr_game_list": {
+   "file": "my_product/etc/oplus_vrr_config.json",
+   "where": "game_list[].pkg_name",
+   "packages": [
+    "com.activision.callofduty.shooter",
+    "com.bilibili.hunter3.nearme.gamecenter",
+    "com.ChillyRoom.nearme.gamecenter",
+    "com.garena.game.codm",
+    "com.miHoYo.ys.bilibili",
+    "com.miHoYo.Yuanshen",
+    "com.minitech.miniworld.nearme.gamecenter",
+    "com.netease.aceracer.nearme.gamecenter",
+    "com.netease.dwrg.nearme.gamecenter",
+    "com.netease.g67.nearme.gamecenter",
+    "com.netease.harrypotter.nearme.gamecenter",
+    "com.netease.mc.nearme.gamecenter",
+    "com.netease.sky.nearme.gamecenter",
+    "com.riotgames.league.wildrift",
+    "com.riotgames.league.wildrifttw",
+    "com.supercell.brawlstars",
+    "com.tencent.ig",
+    "com.tencent.KiHan",
+    "com.tencent.lolm",
+    "com.tencent.mf.uam",
+    "com.tencent.qqspmi",
+    "com.tencent.tmgp.cf",
+    "com.tencent.tmgp.cod",
+    "com.tencent.tmgp.gnyx",
+    "com.tencent.tmgp.pubgmhd",
+    "com.tencent.tmgp.sgame",
+    "com.tencent.tmgp.speedmobile",
+    "com.tencent.tmgp.supercell.brawlstars",
+    "com.wepie.snake.nearme.gamecenter",
+    "com.youzu.bs",
+    "com.youzu.bs.nearme.gamecenter"
+   ]
+  },
+  "vrr_blacklist": {
+   "file": "my_product/etc/oplus_vrr_config.json",
+   "where": "blacklist",
+   "packages": [
+    "android.display.cts",
+    "android.gameframerate.cts",
+    "android.graphics.cts",
+    "android.view.cts",
+    "android.view.surfacecontrol.cts",
+    "com.activision.callofduty.shooter",
+    "com.android.cts.graphics.displaymode",
+    "com.android.cts.verifier.tv.display",
+    "com.android.launcher",
+    "com.android.packageinstaller",
+    "com.android.systemui",
+    "com.antutu.ABenchMark",
+    "com.antutu.benchmark.full",
+    "com.bairimeng.dmmdzz",
+    "com.bairimeng.dmmdzz.nearme.gamecenter",
+    "com.bf.sgs.hdexp",
+    "com.bilibili.fatego",
+    "com.bilibili.hunter3.nearme.gamecenter",
+    "com.ChillyRoom.DungeonShooter",
+    "com.ChillyRoom.nearme.gamecenter",
+    "com.denachina.g13002010.denacn",
+    "com.denachina.g13002010.nearme.gamecenter",
+    "com.garena.game.codm",
+    "com.heytap.speechassist",
+    "com.ludashi.benchmark",
+    "com.ludashi.benchmark2",
+    "com.miHoYo.bh3.nearme.gamecenter",
+    "com.miHoYo.enterprise.NGHSoD",
+    "com.miHoYo.ys.bilibili",
+    "com.miHoYo.Yuanshen",
+    "com.minitech.miniworld.nearme.gamecenter",
+    "com.netease.aceracer.nearme.gamecenter",
+    "com.netease.allstar",
+    "com.netease.blqx",
+    "com.netease.blqx.nearme.gamecenter",
+    "com.netease.dwrg.nearme.gamecenter",
+    "com.netease.g67.nearme.gamecenter",
+    "com.netease.harrypotter.nearme.gamecenter",
+    "com.netease.hyxd.nearme.gamecenter",
+    "com.netease.jddsaef",
+    "com.netease.jddsaef.nearme.gamecenter",
+    "com.netease.lztg",
+    "com.netease.lztg.nearme.gamecenter",
+    "com.netease.mc.nearme.gamecenter",
+    "com.netease.moba.nearme.gamecenter",
+    "com.netease.sky.nearme.gamecenter",
+    "com.netease.wptqz",
+    "com.netease.x19",
+    "com.netease.yokaikoya",
+    "com.netease.yokaikoya.nearme.gamecenter",
+    "com.oplus.appdetail",
+    "com.oplus.camera",
+    "com.oplus.engineermode",
+    "com.oplus.gesture",
+    "com.palmpi.hcollege.feiyu",
+    "com.palmpi.hcollege.nearme.gamecenter",
+    "com.papegames.nn4.cn",
+    "com.pubg.imobile",
+    "com.pubg.krmobile",
+    "com.pwrd.xsmdl.laohu",
+    "com.pwrd.xxajh.laohu",
+    "com.pwrd.xxajh.nearme.gamecenter",
+    "com.rekoo.pubgm",
+    "com.riotgames.internal.wildrift.test",
+    "com.riotgames.internal.wildrift.trunk",
+    "com.riotgames.league.wildrift",
+    "com.riotgames.league.wildrifttw",
+    "com.riotgames.league.wildriftvn",
+    "com.sgshd.nearme.gamecenter",
+    "com.supercell.brawlstars",
+    "com.tencent.af",
+    "com.tencent.cookie",
+    "com.tencent.ig",
+    "com.tencent.igce",
+    "com.tencent.iglite",
+    "com.tencent.jkchess",
+    "com.tencent.KiHan",
+    "com.tencent.lolm",
+    "com.tencent.mf.uam",
+    "com.tencent.qqspmi",
+    "com.tencent.tmgp.bairimeng.dmmdzz",
+    "com.tencent.tmgp.cf",
+    "com.tencent.tmgp.cod",
+    "com.tencent.tmgp.ef5",
+    "com.tencent.tmgp.eyou.blqx",
+    "com.tencent.tmgp.eyou.ygwu",
+    "com.tencent.tmgp.gnyx",
+    "com.tencent.tmgp.hqxy",
+    "com.tencent.tmgp.jddsaef",
+    "com.tencent.tmgp.kaopu.jzpaj",
+    "com.tencent.tmgp.KiHan",
+    "com.tencent.tmgp.projectg",
+    "com.tencent.tmgp.pubgmhd",
+    "com.tencent.tmgp.sgame",
+    "com.tencent.tmgp.sgamece",
+    "com.tencent.tmgp.speedmobile",
+    "com.tencent.tmgp.supercell.brawlstars",
+    "com.tencent.tmgp.wdsj666",
+    "com.tencent.tmgp.WePop",
+    "com.tencent.tmgp.xsmdl",
+    "com.tencent.tmgp.xxajh",
+    "com.tencent.tmgp.yongyong.lztg",
+    "com.tencent.tmgp.yqqskp",
+    "com.tencent.YiRen",
+    "com.vng.pubgmobile",
+    "com.volvapps.ef5.x.nearme.gamecenter",
+    "com.wepie.snake.nearme.gamecenter",
+    "com.xsmdl.nearme.gamecenter",
+    "com.yingxiong.dftk.nearme.gamecenter",
+    "com.youzu.bs",
+    "com.youzu.bs.nearme.gamecenter",
+    "com.yunbu.rehtona.nearme.gamecenter",
+    "com.ztgame.bob",
+    "com.ztgame.bob.op.nearme.gamecenter",
+    "nn4.nearme.gamecenter"
+   ]
+  },
+  "games_default_open": {
+   "file": "my_stock/priv-app/OplusGames/OplusGames.apk!assets/sys_gamespace_applist_whitelist_assets.xml",
+   "where": "default_open",
+   "packages": [
+    "air.com.hypah.io.slither",
+    "apps.youon.FindWords",
+    "bubbleshooter.orig",
+    "com.abcgame.sloperun",
+    "com.activision.callofduty.shooter",
+    "com.amanotes.beathopper",
+    "com.amanotes.pamadancingroad",
+    "com.ansangha.drdriving",
+    "com.appsomniacs.da2",
+    "com.archery.champ.king.bow",
+    "com.axlebolt.standoff2",
+    "com.azurgames.stackball",
+    "com.bandainamcoent.ninjavoltage_app",
+    "com.byril.seabattle2",
+    "com.colorup.game",
+    "com.com2us.smon.normal.freefull.google.kr.android.common",
+    "com.ction.playergames",
+    "com.diandian.gog",
+    "com.dingogames.tastyplanet4",
+    "com.dts.freefireth",
+    "com.dvloper.granny",
+    "com.ea.game.nfs14_row",
+    "com.ea.gp.fifamobile",
+    "com.ea.gp.nbamobile",
+    "com.eyu.piano",
+    "com.FDGEntertainment.redball4.gp",
+    "com.fingersoft.hillclimb",
+    "com.FireproofStudios.TheRoom4",
+    "com.frojo.moy6",
+    "com.fugo.wow",
+    "com.fullfat.bw",
+    "com.fungames.sniper3d",
+    "com.game5mobile.popular",
+    "com.gameloft.android.ANMP.GloftA8HM",
+    "com.gameloft.android.ANMP.GloftGGHM",
+    "com.gameloft.android.ANMP.GloftMOHM",
+    "com.garena.game.kgid",
+    "com.garena.game.kgsam",
+    "com.garena.game.kgth",
+    "com.garena.game.kgtw",
+    "com.garena.game.kgvn",
+    "com.h8games.helixjump",
+    "com.herocraft.game.free.redball3",
+    "com.imangi.templerun2",
+    "com.ironhidegames.android.kingdomrush4",
+    "com.kabam.marvelbattle",
+    "com.ketchapp.knifehit",
+    "com.kiloo.subwaysurf",
+    "com.king.candycrushsaga",
+    "com.king.candycrushsodasaga",
+    "com.king.farmheroessaga",
+    "com.kwalee.looper",
+    "com.ludo.king",
+    "com.mindy.grap1",
+    "com.miniclip.carrom",
+    "com.miniclip.eightballpool",
+    "com.mobile.legends",
+    "com.nekki.shadowfight",
+    "com.nekki.shadowfight3",
+    "com.netease.chiji",
+    "com.netease.ko",
+    "com.netmarble.lin2ws",
+    "com.netmarble.mherosgb",
+    "com.ngame.allstar.eu",
+    "com.nianticlabs.pokemongo",
+    "com.octro.teenpatti",
+    "com.outfit7.mytalkingangelafree",
+    "com.outfit7.mytalkingtom2",
+    "com.outfit7.mytalkingtomfree",
+    "com.parking.game",
+    "com.playgendary.kickthebuddy",
+    "com.playgendary.tanks",
+    "com.playgendary.tom",
+    "com.playrix.gardenscapes",
+    "com.playrix.homescapes",
+    "com.playrix.township",
+    "com.riseup.game",
+    "com.robtopx.geometryjumplite",
+    "com.secondarm.taptapdash",
+    "com.smallgiantgames.empires",
+    "com.supercell.brawlstars",
+    "com.supercell.clashofclans",
+    "com.supercell.clashroyale",
+    "com.supercell.hayday",
+    "com.tellurionmobile.realmcraft",
+    "com.tencent.ig",
+    "com.tencent.tmgp.cf",
+    "com.tencent.tmgp.pubgm",
+    "com.tencent.tmgp.pubgmhd",
+    "com.tencent.tmgp.sgame",
+    "com.tencent.tmgp.sgamece",
+    "com.tencent.tmgp.speedmobile",
+    "com.tocaboca.tocakitchen2",
+    "com.vng.mlbbvn",
+    "com.vng.pubgmobile",
+    "fi.twomenandadog.zombiecatchers",
+    "game.free.rise.hole.up.io.love.balls.toss.up",
+    "games.onebutton.golfbattle",
+    "gsn.game.zingplaynew1",
+    "io.teslatech.callbreak",
+    "io.voodoo.paper2",
+    "net.mobigame.zombietsunami",
+    "net.peakgames.amy",
+    "net.wargaming.wot.blitz",
+    "om.game5mobile.lineandwater",
+    "smellymoo.sand"
+   ]
+  },
+  "games_touch_response_supported_game": {
+   "file": "my_stock/priv-app/OplusGames/OplusGames.apk!assets/sys_gamespace_applist_whitelist_assets.xml",
+   "where": "touch_response_supported_game",
+   "packages": [
+    "com.pubg.krmobile",
+    "com.rekoo.pubgm",
+    "com.riotgames.league.wildrift",
+    "com.riotgames.league.wildrifttw",
+    "com.riotgames.league.wildriftvn",
+    "com.tencent.ig",
+    "com.vng.pubgmobile"
+   ]
+  },
+  "games_frame_insert_increase_fps_mode_supported_game": {
+   "file": "my_stock/priv-app/OplusGames/OplusGames.apk!assets/sys_gamespace_applist_whitelist_assets.xml",
+   "where": "frame_insert_increase_fps_mode_supported_game",
+   "packages": [
+    "com.dts.freefireth",
+    "com.mobile.legends",
+    "com.pubg.imobile",
+    "com.pubg.krmobile",
+    "com.rekoo.pubgm",
+    "com.riotgames.league.wildrift",
+    "com.riotgames.league.wildrifttw",
+    "com.riotgames.league.wildriftvn",
+    "com.tencent.ig",
+    "com.tencent.igce",
+    "com.tencent.lolm",
+    "com.vng.pubgmobile"
+   ]
+  },
+  "games_frame_insert_supported_game": {
+   "file": "my_stock/priv-app/OplusGames/OplusGames.apk!assets/sys_gamespace_applist_whitelist_assets.xml",
+   "where": "frame_insert_supported_game",
+   "packages": [
+    "com.dts.freefireth",
+    "com.mobile.legends",
+    "com.pubg.imobile"
+   ]
+  },
+  "games_osync_supported_game": {
+   "file": "my_stock/priv-app/OplusGames/OplusGames.apk!assets/sys_gamespace_applist_whitelist_assets.xml",
+   "where": "osync_supported_game",
+   "packages": [
+    "com.activision.callofduty.shooter",
+    "com.dts.freefiremax",
+    "com.dts.freefireth",
+    "com.garena.game.codm",
+    "com.garena.game.kgth",
+    "com.mobile.legends",
+    "com.pubg.imobile",
+    "com.riotgames.internal.wildrift.test",
+    "com.riotgames.league.wildrift",
+    "com.riotgames.league.wildrifttw",
+    "com.riotgames.league.wildriftvn",
+    "com.supercell.brawlstars",
+    "com.tencent.ig",
+    "com.tencent.qqspmi",
+    "com.tencent.tmgp.supercell.brawlstars",
+    "com.youzu.bs",
+    "com.youzu.bs.nearme.gamecenter"
+   ]
+  },
+  "games_osync_supported_game_3.0": {
+   "file": "my_stock/priv-app/OplusGames/OplusGames.apk!assets/sys_gamespace_applist_whitelist_assets.xml",
+   "where": "osync_supported_game_3.0",
+   "packages": [
+    "com.ea.gp.apexlegendsmobilefps",
+    "com.garena.game.codm",
+    "com.garena.game.kgvn",
+    "com.kitkagames.fallbuddies",
+    "com.levelinfinite.apexlegendsmobile",
+    "com.miHoYo.GenshinImpact",
+    "com.mojang.minecraftpe",
+    "com.roblox.client",
+    "com.tw.fivexgames.apexlegendsmobile",
+    "com.vng.pubgmobile",
+    "jp.konami.pesam"
+   ]
+  },
+  "games_gpu_vrs_supported_game": {
+   "file": "my_stock/priv-app/OplusGames/OplusGames.apk!assets/sys_gamespace_applist_whitelist_assets.xml",
+   "where": "gpu_vrs_supported_game",
+   "packages": [
+    "com.protopop.brightridge",
+    "com.sy.dldlhsdj.gw",
+    "com.tencent.tmgp.pubgmhd",
+    "com.tencent.tmgp.sgame",
+    "com.tencent.tmgp.speedmobile"
+   ]
+  },
+  "cosa_defaultGameList": {
+   "file": "my_stock/app/COSA/COSA.apk!assets/sys_gamespace_config.json",
+   "where": "defaultGameList",
+   "packages": [
+    "bubbleshooter.orig",
+    "com.block.juggle",
+    "com.citiesquiz.nearme.gamecenter",
+    "com.dreamgames.royalmatch",
+    "com.dts.freefiremax",
+    "com.dts.freefireth",
+    "com.dvloper.granny",
+    "com.ea.gp.fifamobile",
+    "com.fingersoft.hillclimb",
+    "com.firsttouchgames.dls7",
+    "com.football.soccer.league",
+    "com.footballgame.footballcup.nearme.gamecenter",
+    "com.fugo.wow",
+    "com.garena.game.codm",
+    "com.garena.game.kgth",
+    "com.garena.game.kgvn",
+    "com.iggame.combinefruit",
+    "com.katanlabs.bubblepop",
+    "com.ketchapp.knifehit",
+    "com.kiloo.subwaysurf",
+    "com.king.candycrushsaga",
+    "com.king.candycrushsodasaga",
+    "com.king.farmheroessaga",
+    "com.litatom.app",
+    "com.ludo.king",
+    "com.miniclip.eightballpool",
+    "com.mobile.legends",
+    "com.mojang.minecraftpe",
+    "com.moonactive.coinmaster",
+    "com.neptune.domino",
+    "com.outfit7.mytalkingangela2",
+    "com.outfit7.mytalkingangelafree",
+    "com.outfit7.mytalkingtom2",
+    "com.outfit7.mytalkingtomfree",
+    "com.outfit7.mytalkingtomfriends",
+    "com.pazugames.avatarworld",
+    "com.PlayMax.playergames",
+    "com.playrix.gardenscapes",
+    "com.playrix.homescapes",
+    "com.playrix.township",
+    "com.roblox.client",
+    "com.snake.unite.atf",
+    "com.supercell.brawlstars",
+    "com.supercell.clashofclans",
+    "com.supercell.clashroyale",
+    "com.supercell.hayday",
+    "com.tencent.ig",
+    "com.wildspike.wormszone",
+    "com.yalla.yallagames",
+    "fi.twomenandadog.zombiecatchers",
+    "games.spearmint.triplecrush",
+    "jp.garud.ssimulator",
+    "jp.konami.pesam"
+   ]
+  },
+  "cosa_defaultLightningStartGameList": {
+   "file": "my_stock/app/COSA/COSA.apk!assets/sys_gamespace_config.json",
+   "where": "defaultLightningStartGameList",
+   "packages": [
+    "com.dts.freefireth",
+    "com.garena.game.codm",
+    "com.mobile.legends",
+    "com.pubg.imobile",
+    "com.tencent.ig"
+   ]
+  },
+  "cosa_supportCoolex": {
+   "file": "my_stock/app/COSA/COSA.apk!assets/sys_gamespace_config.json",
+   "where": "supportCoolex",
+   "packages": [
+    "com.netease.dwrg",
+    "com.netease.onmyoji",
+    "com.tencent.ig",
+    "com.tencent.lolm",
+    "com.tencent.tmgp.pubgmhd",
+    "com.tencent.tmgp.sgame"
+   ]
+  },
+  "cosa_gameBlackList": {
+   "file": "my_stock/app/COSA/COSA.apk!assets/sys_gamespace_config.json",
+   "where": "gameBlackList",
+   "packages": [
+    "com.antutu.benchmark.full",
+    "com.antutu.benchmark.full.lite"
+   ]
+  },
+  "manager_frameQualityConfigMap": {
+   "file": "my_product/etc/extension/sys_game_manager_config.json",
+   "where": "feature/frameQuality/frameQualityConfigMap",
+   "packages": [
+    "com.activision.callofduty.shooter",
+    "com.dfjz.moba.nearme.gamecenter",
+    "com.dream11.fantasy.cricket.football.kabaddi",
+    "com.dts.freefiremax",
+    "com.dts.freefireth",
+    "com.ea.gp.fifamobile",
+    "com.garena.game.codm",
+    "com.garena.game.kgtw",
+    "com.levelinfinite.sgameGlobal",
+    "com.levelinfinite.sgameGlobal.midaspay",
+    "com.miHoYo.hkrpg",
+    "com.miHoYo.Yuanshen",
+    "com.mobile.legends",
+    "com.ngame.allstar.eu",
+    "com.nianticlabs.pokemongo",
+    "com.pubg.imobile",
+    "com.pubg.krmobile",
+    "com.rekoo.pubgm",
+    "com.supercell.brawlstars",
+    "com.tencent.ig",
+    "com.vng.pubgmobile"
+   ]
+  },
+  "manager_highRefreshRate": {
+   "file": "my_product/etc/extension/sys_game_manager_config.json",
+   "where": "feature/frameQuality/highRefreshRate",
+   "packages": [
+    "com.activision.callofduty.shooter",
+    "com.axlebolt.standoff2",
+    "com.casual.bloodstrike",
+    "com.ea.games.r3_row",
+    "com.garena.game.codm",
+    "com.kiloo.subwaysurfers",
+    "com.supercell.brawlstars",
+    "com.supercell.clashofclans"
+   ]
+  },
+  "manager_memcRefreshRate": {
+   "file": "my_product/etc/extension/sys_game_manager_config.json",
+   "where": "feature/frameQuality/memcRefreshRate",
+   "packages": [
+    "com.dfjz.moba.nearme.gamecenter",
+    "com.dts.freefiremax",
+    "com.dts.freefireth",
+    "com.levelinfinite.sgameGlobal",
+    "com.levelinfinite.sgameGlobal.midaspay",
+    "com.mobile.legends",
+    "com.pubg.imobile",
+    "com.pubg.krmobile",
+    "com.rekoo.pubgm",
+    "com.tencent.ig",
+    "com.vng.pubgmobile"
+   ]
+  },
+  "colorx_ofrc_1_0_white_list": {
+   "file": "my_product/etc/extension/sys_graphic_enhancement_config.json",
+   "where": "feature/colorx/ofrc_1_0_white_list",
+   "packages": [
+    "com.activision.callofduty.shooter",
+    "com.dts.freefiremax",
+    "com.dts.freefireth",
+    "com.garena.game.codm",
+    "com.garena.game.kgtw",
+    "com.levelinfinite.sgameGlobal",
+    "com.levelinfinite.sgameGlobal.kbinstaller",
+    "com.levelinfinite.sgameGlobal.midaspay",
+    "com.mobile.legends",
+    "com.ngame.allstar.eu",
+    "com.pubg.imobile",
+    "com.pubg.krmobile",
+    "com.rekoo.pubgm",
+    "com.tencent.ig",
+    "com.vng.pubgmobile",
+    "skydragon.honorofkings"
+   ]
+  },
+  "colorx_ofrc_2_0_white_list": {
+   "file": "my_product/etc/extension/sys_graphic_enhancement_config.json",
+   "where": "feature/colorx/ofrc_2_0_white_list",
+   "packages": [
+    "com.miHoYo.GenshinImpact"
+   ]
+  },
+  "colorx_edr3_white_list": {
+   "file": "my_product/etc/extension/sys_graphic_enhancement_config.json",
+   "where": "feature/colorx/edr3_white_list",
+   "packages": [
+    "com.dts.freefiremax",
+    "com.dts.freefireth",
+    "com.garena.game.kgtw",
+    "com.levelinfinite.sgameGlobal",
+    "com.levelinfinite.sgameGlobal.kbinstaller",
+    "com.levelinfinite.sgameGlobal.midaspay",
+    "com.mobile.legends",
+    "com.ngame.allstar.eu",
+    "com.pubg.imobile",
+    "com.pubg.krmobile",
+    "com.rekoo.pubgm",
+    "com.tencent.ig",
+    "com.vng.pubgmobile",
+    "skydragon.honorofkings"
+   ]
+  },
+  "colorx_edr3_white_list_v2": {
+   "file": "my_product/etc/extension/sys_graphic_enhancement_config.json",
+   "where": "feature/colorx/edr3_white_list_v2",
+   "packages": [
+    "com.dts.freefiremax",
+    "com.dts.freefireth",
+    "com.miHoYo.GenshinImpact"
+   ]
+  },
+  "gpp_app_list": {
+   "file": "system/system/etc/gpp_app_list",
+   "where": "lines",
+   "packages": [
+    "cn.herofight.classicblocks.nearme.gamecenter",
+    "cn.jj.log.nearme.gamecenter",
+    "com.bairimeng.dmmdzz",
+    "com.bairimeng.dmmdzz.nearme.gamecenter",
+    "com.bf.sgs.hdexp",
+    "com.bilibili.azurlane",
+    "com.bilibili.deadcells.mobile.nearme.gamecenter",
+    "com.bilibili.hunter3.nearme.gamecenter",
+    "com.brianbaek.popstar",
+    "com.carrot.carrotfantasy",
+    "com.carrot.iceworld",
+    "com.chengshijijiayingxiong.nearme.gamecenter",
+    "com.chengshiquanmin.nearme.gamecenter",
+    "com.cmcm.arrowio_cn.nearme.gamecenter",
+    "com.cmplay.tiles2_cn",
+    "com.crossgate.kuaishou.nearme.gamecenter",
+    "com.ea.simcitymobile.nearme.gamecenter",
+    "com.eyouz.ssgzslpd.nearme.gamecenter",
+    "com.fangzhenfeijijiashi5.nearme.gamecenter",
+    "com.feiyu.luobo4",
+    "com.feiyu.luobo4.nearme.gamecenter",
+    "com.fingertip.saolei.nearme.gamecenter",
+    "com.fy.ccdz.nearme.gamecenter",
+    "com.gzbnn.op.fkzxc.nearme.gamecenter",
+    "com.habby.danke.nearme.gamecenter",
+    "com.haishangshengcun.nearme.gamecenter",
+    "com.happyelements.AndroidAnimal",
+    "com.happyelements.AndroidClover.nearme.gamecenter",
+    "com.hc.sdbxp.nearme.gamecenter",
+    "com.hslx.xjslz.nearme.gamecenter",
+    "com.hypergryph.arknights",
+    "com.imangi.templerun2",
+    "com.jd.game.fruitsmasher.nearme.gamecenter",
+    "com.jd.game.popbear.nearme.gamecenter",
+    "com.junhai.yzjq.nearme.gamecenter",
+    "com.kiloo.subwaysurf",
+    "com.kurogame.haru.bilibili",
+    "com.kurogame.haru.hero",
+    "com.kurogame.haru.nearme.gamecenter",
+    "com.ledou.mhhy.nearme.gamecenter",
+    "com.leiting.aobi",
+    "com.leiting.aobi.nearme.gamecenter",
+    "com.lew.game.monster.nearme.gamecenter",
+    "com.lew.game.pianoblock.nearme.gamecenter",
+    "com.liuxinkeji.cooking.madness.nearme.gamecenter",
+    "com.mfp.jelly.oppo",
+    "com.miHoYo.bh3.bilibili",
+    "com.miHoYo.bh3.nearme.gamecenter",
+    "com.miHoYo.bh3.uc",
+    "com.miHoYo.enterprise.NGHSoD",
+    "com.miHoYo.GenshinImpact",
+    "com.miHoYo.hkrpg",
+    "com.miHoYo.ys.bilibili",
+    "com.miHoYo.ys.mi",
+    "com.miHoYo.Yuanshen",
+    "com.netease.aceracer",
+    "com.netease.aceracer.nearme.gamecenter",
+    "com.netease.dwrg",
+    "com.netease.dwrg.aligames",
+    "com.netease.dwrg.bili",
+    "com.netease.dwrg.downjoy",
+    "com.netease.dwrg.nearme.gamecenter",
+    "com.netease.g104.nearme.gamecenter",
+    "com.netease.g67.nearme.gamecenter",
+    "com.netease.hyxd.nearme.gamecenter",
+    "com.netease.jddsaef.nearme.gamecenter",
+    "com.netease.moba",
+    "com.netease.moba.aligames",
+    "com.netease.moba.bili",
+    "com.netease.moba.downjoy",
+    "com.netease.moba.nearme.gamecenter",
+    "com.netease.mrzh",
+    "com.netease.mrzh.aligames",
+    "com.netease.mrzh.bilibili",
+    "com.netease.mrzh.downjoy",
+    "com.netease.mrzh.nearme.gamecenter",
+    "com.netease.my",
+    "com.netease.my.nearme.gamecenter",
+    "com.netease.onmyoji",
+    "com.netease.onmyoji.bili",
+    "com.netease.onmyoji.downjoy",
+    "com.netease.onmyoji.nearme.gamecenter",
+    "com.netease.onmyoji.uc",
+    "com.netease.party",
+    "com.netease.party.nearme.gamecenter",
+    "com.netease.pes",
+    "com.netease.pes.aligames",
+    "com.netease.pes.downjoy",
+    "com.netease.pes.nearme.gamecenter",
+    "com.netease.pm02",
+    "com.netease.pm02.aligames",
+    "com.netease.pm02.bilibili",
+    "com.netease.pm02.dl",
+    "com.netease.pm02.nearme.gamecenter",
+    "com.netease.sky",
+    "com.netease.sky.aligames",
+    "com.netease.sky.nearme.gamecenter",
+    "com.netease.tom.nearme.gamecenter",
+    "com.outfit7.herodash.nearme.gamecenter",
+    "com.outfit7.talkingtomgoldrun.nearme.gamecenter",
+    "com.pandadastudio.ninjamustdie3",
+    "com.pandadastudio.ninjamustdie3.nearme.gamecenter",
+    "com.pdragon.new2048.nearme.gamecenter",
+    "com.playrix.township.chukong.nearme.gamecenter",
+    "com.pwrd.zsyj.aligames",
+    "com.pwrd.zsyj.bilibili",
+    "com.sgshd.nearme.gamecenter",
+    "com.sihai.lianxianlaile.nearme.gamecenter",
+    "com.sofunny.Sausage",
+    "com.supercell.boombeach.nearme.gamecenter",
+    "com.supercell.boombeach.uc",
+    "com.supercell.clashofclans.nearme.gamecenter",
+    "com.supercell.clashroyale.nearme.gamecenter",
+    "com.sy.dldlhsdj.nearme.gamecenter",
+    "com.sy.xxyg.nearme.gamecenter",
+    "com.tencent.af",
+    "com.tencent.dm",
+    "com.tencent.egame",
+    "com.tencent.fifamobile",
+    "com.tencent.hyrzol",
+    "com.tencent.jfcot",
+    "com.tencent.jkchess",
+    "com.tencent.KiHan",
+    "com.tencent.lolm",
+    "com.tencent.mf.uam",
+    "com.tencent.pao",
+    "com.tencent.peng",
+    "com.tencent.tmaoe",
+    "com.tencent.tmgp.bh3",
+    "com.tencent.tmgp.cf",
+    "com.tencent.tmgp.cod",
+    "com.tencent.tmgp.djsy",
+    "com.tencent.tmgp.dwrg",
+    "com.tencent.tmgp.eyou.tiyu",
+    "com.tencent.tmgp.g67",
+    "com.tencent.tmgp.kaopu.jzpaj",
+    "com.tencent.tmgp.NBA",
+    "com.tencent.tmgp.pubgm",
+    "com.tencent.tmgp.pubgmhd",
+    "com.tencent.tmgp.qmdgl",
+    "com.tencent.tmgp.sgame",
+    "com.tencent.tmgp.sgamece",
+    "com.tencent.tmgp.speedmobile",
+    "com.tencent.tmgp.supercell.clashofclans",
+    "com.tencent.tmgp.supercell.clashroyale",
+    "com.tencent.tmgp.WePop",
+    "com.tencent.tmgp.yongyong.mrzh",
+    "com.tencent.tmgp.yongyong.skzq",
+    "com.tencent.tmgp.yys.zqb",
+    "com.tencent.tmgp.zsyj",
+    "com.turbochilli.rollingsky_cn.nearme.gamecenter",
+    "com.tuyoo.fish3d.nearme.gamecenter",
+    "com.tuyoo.fish3d.official",
+    "com.ustwo.monumentvalleyzz",
+    "com.wedobest.HD1010.nearme.gamecenter",
+    "com.xmy.bxjqr.nearme.gamecenter",
+    "com.yodo1.rodeo.nearme.gamecenter",
+    "com.yyzy.nearme.gamecenter",
+    "com.yzy.jzhcr.nearme.gamecenter",
+    "com.zf.myds.nearme.gamecenter",
+    "com.zhuoqu.jiujiuxiaoxiongdi.nearme.gamecenter",
+    "com.zsyj.nearme.gamecenter",
+    "com.ztgame.yyzy",
+    "com.zthy.ncmnq2.nearme.gamecenter",
+    "com.zy.game.psdc.nearme.gamecenter",
+    "com.zyhy.tsmnq.nearme.gamecenter",
+    "mnlmdmx.xplay.kyx.nearme.gamecenter"
+   ]
+  },
+  "mpam_topApps": {
+   "file": "vendor/etc/mpam/config.json",
+   "where": "topApps[].packageName",
+   "packages": [
+    "com.HoYoverse.hkrpgoversea",
+    "com.miHoYo.GenshinImpact",
+    "com.miHoYo.Yuanshen"
+   ]
+  }
+ }
+}

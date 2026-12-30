@@ -3,6 +3,7 @@ import json,re,sys,datetime
 from pathlib import Path
 from urllib.parse import urlparse
 groups=json.loads(Path("docs/profiles.js").read_text(encoding="utf8").removeprefix("export default "))
+groups.update(json.loads(Path("docs/oneplus.js").read_text(encoding="utf8").removeprefix("export default ")))
 packages=set(sum(groups.values(),[]))
 source={}
 for filename in sys.argv[1:]:

@@ -26,7 +26,7 @@ export default {
   "fail": "Tidak dapat membuat salinan. Gunakan penyemak imbas baru dengan HTTPS dan periksa memori yang ada.",
   "support": "Hanya permainan dalam senarai yang disokong. Aplikasi lain mungkin tidak berfungsi.",
   "help": "Bagaimana profil berfungsi?",
-  "about": "Alat ini berfungsi pada peranti Android yang berbeza. Senarai di bawah datang dari firmware satu telefon.",
+  "about": "Alat ini berfungsi pada peranti Android yang berbeza. HyperOS · POCO X7 Pro, OxygenOS · OnePlus 15.",
   "limits": "Kumpulan ini tidak menjamin prestasi yang lebih tinggi atau suhu yang lebih rendah. Hasil bergantung pada firmware. Perlindungan haba tetap diaktifkan.",
   "groups": "Kumpulan haba",
   "power": "Tetapan prestasi",
