@@ -202,15 +202,18 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
             groups=json.loads(Path("docs/profiles.js").read_text(encoding="utf8")[15:])
             oneplus=json.loads(Path("docs/oneplus.js").read_text(encoding="utf8")[15:])
             pick=lambda source,*keys:set(sum((source[key] for key in keys),[]))
-            only={"HyperOS":["power_app_cfg","SUPER CORE","game_app_category_emotion","game_app_category_night","packageForNativeThread"],"OxygenOS":["Refresh Rate","ColorX"]}
-            lists={"games":{"HyperOS":pick(groups,"game","game2","pubg","yuanshen"),"OxygenOS":pick(oneplus,"thermal_control","Game Space")},
-                   "bench":{"HyperOS":pick(groups,"evaluation","arvr"),"OxygenOS":pick(oneplus,"bench")}}
+            only={"HyperOS":["power_app_cfg","SUPER CORE","game_app_category_emotion","game_app_category_night","packageForNativeThread"],"OxygenOS":["Game Space","Refresh Rate","ColorX"]}
+            lists={"games":{"HyperOS":pick(groups,"game","game2","pubg","yuanshen"),"OxygenOS":pick(oneplus,"thermal_control")},
+                   "bench":{"HyperOS":{name for name in pick(groups,"evaluation","arvr") if "speedtest" not in name},"OxygenOS":pick(oneplus,"bench")}}
             lists.update({key:{"HyperOS":set(groups[key])} for key in only["HyperOS"]})
             lists.update({key:{"OxygenOS":set(oneplus[key])} for key in only["OxygenOS"]})
             known={firmware:set().union(*(item.get(firmware,set()) for item in lists.values())) for firmware in only}
             both=known["HyperOS"]&known["OxygenOS"]
             popular={"com.mobile.legends","com.tencent.ig","com.activision.callofduty.shooter","com.kiloo.subwaysurf","com.miHoYo.GenshinImpact"}
             lists["quick"]={firmware:popular&known[firmware] for firmware in only}
+            pinned=set(json.loads(Path("oneplus-lists.json").read_text(encoding="utf8"))["lists"]["refresh_rate_2"]["packages"])
+            assert not pinned&known["OxygenOS"] and set(oneplus["60 Hz"])==pinned&(lists["games"]["HyperOS"]|lists["bench"]["HyperOS"])
+            assert not (lists["games"]["HyperOS"]|lists["bench"]["HyperOS"])&set(groups["list60"]+groups["list60_game"])
             assert "com.antutu.ABenchMark" in both and popular<=known["HyperOS"]|known["OxygenOS"]
             assert categories==["quick","custom","games","bench",*only["HyperOS"],*only["OxygenOS"]]
             assert page.locator("#category optgroup").count()==1
@@ -223,7 +226,9 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
                     page.select_option("#category",category)
                     options=page.locator("#profile option").evaluate_all("items=>items.map(x=>[x.value,x.text])")
                     ids=[package for package,_ in options]
-                    assert len(ids)==len(set(ids)) and set(ids)==set().union(*(lists[category].get(f,set()) for f in firmware)),category
+                    expected=set().union(*(lists[category].get(f,set()) for f in firmware))
+                    if "OxygenOS" in firmware and category in ["quick","games","bench"]:expected-=pinned
+                    assert len(ids)==len(set(ids)) and set(ids)==expected,category
                     order=[(package not in stars,dates.get(package,{}).get("date","9999")) for package in ids]
                     assert order==sorted(order) and not any(re.search(r'\d{4}-\d{2}',label) for _,label in options)
                     assert all((STAR if package in stars else "")+names.get(package,package)==label for package,label in options)
@@ -255,9 +260,10 @@ with tempfile.TemporaryDirectory() as tmp,sync_playwright() as pw:
             key="kekeke.last."+page.inner_text("#original")
             saved=page.evaluate("key=>localStorage.getItem(key)",key)
             dropped=next(package for package in groups["list60"] if package not in known["HyperOS"]|known["OxygenOS"])
-            for old,package,expected in [("OnePlus · bench","com.primatelabs.geekbench7","bench"),("list60",dropped,"custom")]:
+            for old,package,expected in [("OnePlus · bench","com.primatelabs.geekbench7","bench"),("list60",dropped,"custom"),("yuanshen","com.miHoYo.GenshinImpact","games")]:
                 page.evaluate("([key,value])=>localStorage.setItem(key,value)",[key,json.dumps({"target":package,"category":old})])
-                if page.is_checked("#oxygen"):page.uncheck("#oxygen")
+                # The pinned name is the opposite case: it must turn OxygenOS off.
+                page.set_checked("#oxygen",expected=="games")
                 page.evaluate("window.slowReads=2")
                 page.set_input_files("#file",str(upload))
                 page.wait_for_selector("#remembered:visible")

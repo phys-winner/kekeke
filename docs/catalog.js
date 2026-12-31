@@ -8,12 +8,15 @@ const popular=['com.mobile.legends','com.tencent.ig','com.activision.callofduty.
 const pick=(groups,...keys)=>[...new Set(keys.flatMap(key=>groups[key]))]
 // Every category keeps one list per firmware, so the switches can filter it.
 const lists={
-  games:{HyperOS:pick(hyper,'game','game2','pubg','yuanshen'),OxygenOS:pick(oxygen,'thermal_control','Game Space')},
-  bench:{HyperOS:pick(hyper,'evaluation','arvr'),OxygenOS:pick(oxygen,'bench')}
+  games:{HyperOS:pick(hyper,'game','game2','pubg','yuanshen'),OxygenOS:pick(oxygen,'thermal_control')},
+  // Speedtest measures the network, and OxygenOS limits its frame rate.
+  bench:{HyperOS:pick(hyper,'evaluation','arvr').filter(name=>!name.includes('speedtest')),OxygenOS:pick(oxygen,'bench')}
 }
 // Settings that exist in one firmware only.
-const rest=['power_app_cfg','SUPER CORE','game_app_category_emotion','game_app_category_night','packageForNativeThread','Refresh Rate','ColorX']
+const rest=['power_app_cfg','SUPER CORE','game_app_category_emotion','game_app_category_night','packageForNativeThread','Game Space','Refresh Rate','ColorX']
 for(const key of rest)lists[key]=oxygen[key]?{OxygenOS:oxygen[key]}:{HyperOS:hyper[key]}
+// OxygenOS pins these HyperOS names to 60 Hz.
+const capped=new Set(oxygen['60 Hz'])
 const known={}
 for(const os of ['HyperOS','OxygenOS'])known[os]=new Set(Object.values(lists).flatMap(list=>list[os]||[]))
 lists.quick={}
@@ -37,7 +40,10 @@ export function bindCatalog({category,profile,target,remembered,defaultProfile,r
     refresh()
   }
   const all=()=>boxes.every(box=>box.checked)
-  const visible=key=>[...new Set(Object.keys(filters).flatMap(os=>filters[os].checked&&lists[key]?.[os]||[]))]
+  function visible(key){
+    const list=[...new Set(Object.keys(filters).flatMap(os=>filters[os].checked&&lists[key]?.[os]||[]))]
+    return filters.OxygenOS.checked&&!rest.includes(key)?list.filter(name=>!capped.has(name)):list
+  }
   const starred=name=>all()&&known.HyperOS.has(name)&&known.OxygenOS.has(name)
   function order(a,b){
     const first=dates[a]?.date||'9999', second=dates[b]?.date||'9999'
@@ -77,7 +83,8 @@ export function bindCatalog({category,profile,target,remembered,defaultProfile,r
       // The lists were regrouped. An update still needs the name saved under an old category.
       if(key!=='custom' && !has(key))key=Object.keys(lists).find(has)||'custom'
       if(key!=='custom' && !visible(key).includes(saved.target)){
-        for(const box of Object.values(filters))box.checked=true
+        filters.HyperOS.checked=true
+        filters.OxygenOS.checked=!capped.has(saved.target)
         categories(text)
       }
       category.value=key

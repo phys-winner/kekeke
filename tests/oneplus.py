@@ -58,6 +58,7 @@ add("refresh_rate_7",path,'item rateId="7-…"',rate("7-"))
 add("refresh_rate_4",path,'item rateId="4-…"',rate("4-"))
 add("refresh_rate_3_locked",path,'item rateId="3-…" disableViewOverride="true"',rate("3-",True))
 add("refresh_rate_3",path,'item rateId="3-…"',rate("3-",False))
+add("refresh_rate_2",path,'item rateId="2-…"',rate("2-"))
 add("extremeHighRate",path,"extremeHighRate",[i.get("package") for i in rates.findall("extremeHighRate")])
 
 path,data=read("my_product/etc/oplus_vrr_config.json")
@@ -98,11 +99,14 @@ shown={
     "Refresh Rate":["refresh_rate_7","refresh_rate_4","refresh_rate_3_locked"],
     "ColorX":["colorx_ofrc_1_0_white_list","colorx_ofrc_2_0_white_list","colorx_edr3_white_list","colorx_edr3_white_list_v2"],
 }
-out={k:sorted(set(sum((lists[i]["packages"] for i in v),[])),key=str.lower) for k,v in shown.items()}
-Path("docs/oneplus.js").write_text("export default "+json.dumps(out,indent=2,ensure_ascii=False)+"\n",encoding="utf8",newline="\n")
+# Code 2 pins an app to 60 Hz, so these IDs are useless for a port.
+capped=set(lists["refresh_rate_2"]["packages"])
+out={k:sorted(set(sum((lists[i]["packages"] for i in v),[]))-capped,key=str.lower) for k,v in shown.items()}
+hyper=json.loads(Path("docs/profiles.js").read_text(encoding="utf8").removeprefix("export default "))
+shared=set(sum((hyper[k] for k in ["game","game2","pubg","yuanshen","evaluation","arvr"]),[]))
+Path("docs/oneplus.js").write_text("export default "+json.dumps({**out,"60 Hz":sorted(capped&shared,key=str.lower)},indent=2,ensure_ascii=False)+"\n",encoding="utf8",newline="\n")
 Path("oneplus-lists.json").write_text(json.dumps({"files":files,"thermal":thermal,"lists":lists},indent=1,ensure_ascii=False)+"\n",encoding="utf8",newline="\n")
 
-hyper=json.loads(Path("docs/profiles.js").read_text(encoding="utf8").removeprefix("export default "))
 def compare(title,a,b):
     a,b=set(a),set(b)
     print(f"{title}: HyperOS {len(a)}, OnePlus {len(b)}, common {len(a&b)}, only HyperOS {len(a-b)}, only OnePlus {len(b-a)}")

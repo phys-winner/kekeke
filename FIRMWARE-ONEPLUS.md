@@ -62,13 +62,24 @@ SQLiteGlobal.getDefaultSyncMode возвращает OFF для com.antutu.ABenc
 
 | Категория | HyperOS | OxygenOS |
 |---|---|---|
-| Игры | game, game2, pubg, yuanshen | thermal_control (ограничение CPU со ступени 12), Game Space (OplusGames.apk, default_open) |
+| Игры | game, game2, pubg, yuanshen | thermal_control (ограничение CPU со ступени 12) |
 | Бенчмарки и тесты | evaluation, arvr | профили бенчмарков из sys_thermal_control_config.xml |
-| Прочее | power_app_cfg, SUPER CORE, Display, packageForNativeThread | Refresh Rate, ColorX (sys_graphic_enhancement_config.json, списки ofrc и edr3) |
+| Прочее | power_app_cfg, SUPER CORE, Display, packageForNativeThread | Game Space (OplusGames.apk, default_open), Refresh Rate, ColorX (sys_graphic_enhancement_config.json, списки ofrc и edr3) |
 
 Refresh Rate объединяет 160 пакетов refresh_rate_config.xml: 78 с rateId="7-…", 17 с rateId="4-…" и 65 с rateId="3-…" и disableViewOverride="true". Списки SmartFPS (list60, list60_game) из HyperOS убраны из меню. Их пакеты не добавлены в Refresh Rate: это другая настройка другой прошивки.
 
-Пока включены оба переключателя, 62 общих ID отмечены ⭐ и стоят первыми.
+### Что исключено
+
+Проверка 31.12.2026. Код 2 в refresh_rate_config.xml означает 60 Гц, если он стоит в rateId первым, это режим «авто». Таких ID на уровне пакета 532, они сохранены в oneplus-lists.json как refresh_rate_2.
+
+- Game Space перенесён из «Игр» в «Прочее». Это список приложений, для которых игровой режим включён сразу, а не температурный профиль. 36 из 106 его ID закреплены на 60 Гц и убраны, осталось 70.
+- По той же причине из thermal_control убран com.bairimeng.dmmdzz.nearme.gamecenter, а из ColorX — com.miHoYo.GenshinImpact и com.ngame.allstar.eu.
+- 8 игр есть в температурных группах HyperOS, но OxygenOS держит их на 60 Гц: com.garena.game.kgid, com.garena.game.kgth, com.happyelements.AndroidAnimal.qq, com.miHoYo.GenshinImpact, com.miHoYo.hkrpg, com.miHoYo.Yuanshen, com.ngame.allstar.eu, com.tencent.af. В общих категориях они видны, только когда OxygenOS выключен. На HyperOS такого ограничения для них не найдено.
+- Два пакета Speedtest убраны из бенчмарков. Это проверка сети, а OxygenOS ограничивает для них CPU со ступени 6 и частоту кадров до 60 со ступени 3.
+
+В list60 и list60_game из HyperOS нет ни одного ID из общих категорий. Остальные диагностические приложения из evaluation оставлены: HyperOS относит их к той же температурной группе, что и AnTuTu. Код 1 (90 Гц), например у Fortnite, причиной для исключения не считался.
+
+Пока включены оба переключателя, 53 общих ID отмечены ⭐ и стоят первыми.
 
 Легенда refresh_rate_config.xml описывает только коды 0–3, код 3 означает 120 Гц. Коды 4 и 7 в ней не расшифрованы. Группы частоты экрана не говорят о тактовых частотах процессора. Остальные списки, в том числе gpp_app_list на 167 пакетов от Qualcomm, сохранены только в oneplus-lists.json.
 
@@ -81,7 +92,7 @@ HyperOS — POCO X7 Pro, OS4.0.2.0.XOJMIXM, Android 17, MediaTek. OnePlus 15 —
 | Бенчмарки, с обоими списками плагина | 64 | 22 | 15 | 49 | 7 |
 | Игры с температурным профилем: game, game2, pubg, yuanshen против thermal_control | 56 | 32 | 10 | 46 | 22 |
 | Все пакеты температурных профилей | 350 | 215 | 69 | 281 | 146 |
-| Доступные в меню | 226 | 268 | 62 | 164 | 206 |
+| Доступные в меню | 224 | 230 | 53 | 171 | 177 |
 | Все извлечённые списки | 513 | 734 | 153 | 360 | 581 |
 
 Общие бенчмарки: com.andromeda.androbench2, com.antutu.ABenchMark, com.antutu.ABenchMark.lite, com.antutu.benchmark.full, com.futuremark.dmandroid.application, com.glbenchmark.glbenchmark27, com.ludashi.aibench, com.ludashi.benchmark, com.ludashi.benchmark2, com.primatelabs.geekbench, com.primatelabs.geekbench5, com.primatelabs.geekbench5.corporate, com.primatelabs.geekbench6, com.primatelabs.geekbench6.corporate, org.benchmark.demo.
